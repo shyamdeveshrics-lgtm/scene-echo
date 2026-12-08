@@ -1,0 +1,4047 @@
+[
+  {
+    "id": "chr_001_po",
+    "name": "Po",
+    "movieId": "mov_kung_fu_panda",
+    "description": "An enthusiastic panda who discovers that true strength comes from embracing who you are.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0001",
+      "quo_0002"
+    ]
+  },
+  {
+    "id": "chr_002_master_shifu",
+    "name": "Master Shifu",
+    "movieId": "mov_kung_fu_panda",
+    "description": "A disciplined kung fu master who learns patience and trust through teaching Po.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0003"
+    ]
+  },
+  {
+    "id": "chr_003_master_oogway",
+    "name": "Master Oogway",
+    "movieId": "mov_kung_fu_panda",
+    "description": "A wise tortoise sage whose calm perspective turns fear into inner peace.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0004",
+      "quo_0005"
+    ]
+  },
+  {
+    "id": "chr_004_tigress",
+    "name": "Tigress",
+    "movieId": "mov_kung_fu_panda_2",
+    "description": "A fierce, loyal warrior whose quiet strength protects those she cares about.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0006"
+    ]
+  },
+  {
+    "id": "chr_005_li_shan",
+    "name": "Li Shan",
+    "movieId": "mov_kung_fu_panda_3",
+    "description": "Po's devoted father who teaches the joy of community and belonging.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0007",
+      "quo_0008"
+    ]
+  },
+  {
+    "id": "chr_006_zhen",
+    "name": "Zhen",
+    "movieId": "mov_kung_fu_panda_4",
+    "description": "A clever fox learning that past mistakes do not define future character.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0009"
+    ]
+  },
+  {
+    "id": "chr_007_baymax",
+    "name": "Baymax",
+    "movieId": "mov_big_hero_6",
+    "description": "A gentle healthcare companion robot dedicated to healing both body and heart.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0010",
+      "quo_0011"
+    ]
+  },
+  {
+    "id": "chr_008_hiro_hamada",
+    "name": "Hiro Hamada",
+    "movieId": "mov_big_hero_6",
+    "description": "A young robotics prodigy who channels grief into helping others.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0012"
+    ]
+  },
+  {
+    "id": "chr_009_tadashi_hamada",
+    "name": "Tadashi Hamada",
+    "movieId": "mov_big_hero_6",
+    "description": "An inspiring older brother whose kindness lives on through his invention.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0013",
+      "quo_0014"
+    ]
+  },
+  {
+    "id": "chr_010_simba",
+    "name": "Simba",
+    "movieId": "mov_the_lion_king",
+    "description": "A young lion who learns to face his past and step into his responsibility.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0015"
+    ]
+  },
+  {
+    "id": "chr_011_mufasa",
+    "name": "Mufasa",
+    "movieId": "mov_the_lion_king",
+    "description": "A noble king who teaches respect for the circle of life and true leadership.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0016",
+      "quo_0017"
+    ]
+  },
+  {
+    "id": "chr_012_rafiki",
+    "name": "Rafiki",
+    "movieId": "mov_the_lion_king",
+    "description": "A wise mandrill guide who reminds Simba that the past can teach, not trap.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0018"
+    ]
+  },
+  {
+    "id": "chr_013_marlin",
+    "name": "Marlin",
+    "movieId": "mov_finding_nemo",
+    "description": "An overprotective clownfish who crosses the ocean out of love for his son.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0019",
+      "quo_0020"
+    ]
+  },
+  {
+    "id": "chr_014_dory",
+    "name": "Dory",
+    "movieId": "mov_finding_nemo",
+    "description": "An optimistic regal blue tang whose spirit keeps hope alive in dark waters.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0021"
+    ]
+  },
+  {
+    "id": "chr_015_nemo",
+    "name": "Nemo",
+    "movieId": "mov_finding_nemo",
+    "description": "A brave young fish who proves small fins can overcome big challenges.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0022",
+      "quo_0023"
+    ]
+  },
+  {
+    "id": "chr_016_hank",
+    "name": "Hank",
+    "movieId": "mov_finding_dory",
+    "description": "A guarded octopus who discovers the value of friendship and trust.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0024"
+    ]
+  },
+  {
+    "id": "chr_017_joy",
+    "name": "Joy",
+    "movieId": "mov_inside_out",
+    "description": "An energetic emotion who learns that sadness has an essential place in healing.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0025",
+      "quo_0026"
+    ]
+  },
+  {
+    "id": "chr_018_sadness",
+    "name": "Sadness",
+    "movieId": "mov_inside_out",
+    "description": "A quiet, empathetic emotion who brings connection when someone needs comfort.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0027"
+    ]
+  },
+  {
+    "id": "chr_019_anxiety",
+    "name": "Anxiety",
+    "movieId": "mov_inside_out_2",
+    "description": "An overthinking emotion learning to let go so the present moment can breathe.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0028",
+      "quo_0029"
+    ]
+  },
+  {
+    "id": "chr_020_remy",
+    "name": "Remy",
+    "movieId": "mov_ratatouille",
+    "description": "A gifted rat who proves greatness can come from anywhere when you dare to create.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0030"
+    ]
+  },
+  {
+    "id": "chr_021_chef_gusteau",
+    "name": "Chef Gusteau",
+    "movieId": "mov_ratatouille",
+    "description": "A warm culinary visionary whose spirit champions fearless curiosity.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0031",
+      "quo_0032"
+    ]
+  },
+  {
+    "id": "chr_022_carl_fredricksen",
+    "name": "Carl Fredricksen",
+    "movieId": "mov_up",
+    "description": "A grieving widower who discovers that new adventures still await.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0033"
+    ]
+  },
+  {
+    "id": "chr_023_russell",
+    "name": "Russell",
+    "movieId": "mov_up",
+    "description": "An eager young Wilderness Explorer whose kindness melts guarded hearts.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0034",
+      "quo_0035"
+    ]
+  },
+  {
+    "id": "chr_024_woody",
+    "name": "Woody",
+    "movieId": "mov_toy_story",
+    "description": "A devoted cowboy doll who learns to share leadership with humility.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0036"
+    ]
+  },
+  {
+    "id": "chr_025_buzz_lightyear",
+    "name": "Buzz Lightyear",
+    "movieId": "mov_toy_story",
+    "description": "A bold space ranger who discovers purpose beyond pride.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0037",
+      "quo_0038"
+    ]
+  },
+  {
+    "id": "chr_026_jessie",
+    "name": "Jessie",
+    "movieId": "mov_toy_story_2",
+    "description": "A spirited cowgirl who finds courage to trust again.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0039"
+    ]
+  },
+  {
+    "id": "chr_027_andy_davis",
+    "name": "Andy Davis",
+    "movieId": "mov_toy_story_3",
+    "description": "A growing young adult who honors childhood memories while stepping forward.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0040",
+      "quo_0041"
+    ]
+  },
+  {
+    "id": "chr_028_bo_peep",
+    "name": "Bo Peep",
+    "movieId": "mov_toy_story_4",
+    "description": "An independent shepherdess who embraces change with resourcefulness.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0042"
+    ]
+  },
+  {
+    "id": "chr_029_miguel_rivera",
+    "name": "Miguel Rivera",
+    "movieId": "mov_coco",
+    "description": "A passionate young guitarist balancing family roots with personal dreams.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0043",
+      "quo_0044"
+    ]
+  },
+  {
+    "id": "chr_030_hector",
+    "name": "Hector",
+    "movieId": "mov_coco",
+    "description": "A heartfelt musician whose deepest wish is simply to be remembered with love.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0045"
+    ]
+  },
+  {
+    "id": "chr_031_joe_gardner",
+    "name": "Joe Gardner",
+    "movieId": "mov_soul",
+    "description": "A jazz pianist who realizes life's spark lives in everyday moments.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0046",
+      "quo_0047"
+    ]
+  },
+  {
+    "id": "chr_032_22",
+    "name": "22",
+    "movieId": "mov_soul",
+    "description": "A skeptical soul who discovers wonder in small sensory joys on Earth.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0048"
+    ]
+  },
+  {
+    "id": "chr_033_judy_hopps",
+    "name": "Judy Hopps",
+    "movieId": "mov_zootopia",
+    "description": "A determined rabbit officer who refuses to let bias limit her dream.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0049",
+      "quo_0050"
+    ]
+  },
+  {
+    "id": "chr_034_nick_wilde",
+    "name": "Nick Wilde",
+    "movieId": "mov_zootopia",
+    "description": "A sharp fox who sheds cynicism when someone believes in him.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0051"
+    ]
+  },
+  {
+    "id": "chr_035_hiccup",
+    "name": "Hiccup",
+    "movieId": "mov_how_to_train_your_dragon",
+    "description": "A thoughtful Viking inventor who chooses understanding over fear.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0052",
+      "quo_0053"
+    ]
+  },
+  {
+    "id": "chr_036_toothless",
+    "name": "Toothless",
+    "movieId": "mov_how_to_train_your_dragon",
+    "description": "A loyal Night Fury whose trust bridges two divided worlds.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0054"
+    ]
+  },
+  {
+    "id": "chr_037_stoick_the_vast",
+    "name": "Stoick the Vast",
+    "movieId": "mov_how_to_train_your_dragon_2",
+    "description": "A protective chieftain who learns to honor his son's gentler strength.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0055",
+      "quo_0056"
+    ]
+  },
+  {
+    "id": "chr_038_astrid",
+    "name": "Astrid",
+    "movieId": "mov_how_to_train_your_dragon_the_hidden_world",
+    "description": "A fearless warrior who stands beside Hiccup with wisdom and courage.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0057"
+    ]
+  },
+  {
+    "id": "chr_039_wall_e",
+    "name": "WALL-E",
+    "movieId": "mov_wall_e",
+    "description": "A small waste-collecting robot whose curiosity and tenderness reawaken humanity.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0058",
+      "quo_0059"
+    ]
+  },
+  {
+    "id": "chr_040_eve",
+    "name": "EVE",
+    "movieId": "mov_wall_e",
+    "description": "A sleek probe who discovers that care matters as much as her directive.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0060"
+    ]
+  },
+  {
+    "id": "chr_041_lightning_mcqueen",
+    "name": "Lightning McQueen",
+    "movieId": "mov_cars",
+    "description": "A flashy racecar who learns that friendship outlasts trophies.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0061",
+      "quo_0062"
+    ]
+  },
+  {
+    "id": "chr_042_doc_hudson",
+    "name": "Doc Hudson",
+    "movieId": "mov_cars",
+    "description": "A quiet mentor whose past teaches respect for the road.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0063"
+    ]
+  },
+  {
+    "id": "chr_043_mater",
+    "name": "Mater",
+    "movieId": "mov_cars_2",
+    "description": "A warm-hearted tow truck whose honesty makes him a true friend.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0064",
+      "quo_0065"
+    ]
+  },
+  {
+    "id": "chr_044_cruz_ramirez",
+    "name": "Cruz Ramirez",
+    "movieId": "mov_cars_3",
+    "description": "A gifted trainer who finally steps onto the starting line with confidence.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0066"
+    ]
+  },
+  {
+    "id": "chr_045_sulley",
+    "name": "Sulley",
+    "movieId": "mov_monsters_inc",
+    "description": "A gentle giant who discovers laughter is far stronger than fear.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0067",
+      "quo_0068"
+    ]
+  },
+  {
+    "id": "chr_046_mike_wazowski",
+    "name": "Mike Wazowski",
+    "movieId": "mov_monsters_inc",
+    "description": "A witty, loyal best friend who never gives up on his team.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0069"
+    ]
+  },
+  {
+    "id": "chr_047_dean_hardscrabble",
+    "name": "Dean Hardscrabble",
+    "movieId": "mov_monsters_university",
+    "description": "A strict leader who respects authentic effort and character.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0070",
+      "quo_0071"
+    ]
+  },
+  {
+    "id": "chr_048_elsa",
+    "name": "Elsa",
+    "movieId": "mov_frozen",
+    "description": "A queen who learns that love, not fear, unlocks her true strength.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0072"
+    ]
+  },
+  {
+    "id": "chr_049_anna",
+    "name": "Anna",
+    "movieId": "mov_frozen",
+    "description": "A fearless, warm-hearted sister whose loyalty never wavers.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0073",
+      "quo_0074"
+    ]
+  },
+  {
+    "id": "chr_050_olaf",
+    "name": "Olaf",
+    "movieId": "mov_frozen",
+    "description": "An innocent snowman who reminds everyone why warm hugs matter.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0075"
+    ]
+  },
+  {
+    "id": "chr_051_kristoff",
+    "name": "Kristoff",
+    "movieId": "mov_frozen_2",
+    "description": "A steady companion who supports without needing the spotlight.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0076",
+      "quo_0077"
+    ]
+  },
+  {
+    "id": "chr_052_mirabel_madrigal",
+    "name": "Mirabel Madrigal",
+    "movieId": "mov_encanto",
+    "description": "An ordinary sister whose empathy heals her entire family.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0078"
+    ]
+  },
+  {
+    "id": "chr_053_luisa_madrigal",
+    "name": "Luisa Madrigal",
+    "movieId": "mov_encanto",
+    "description": "A strong protector who learns it is okay to set down heavy burdens.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0079",
+      "quo_0080"
+    ]
+  },
+  {
+    "id": "chr_054_bob_parr",
+    "name": "Bob Parr",
+    "movieId": "mov_the_incredibles",
+    "description": "A father who learns his greatest heroism is showing up for his family.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0081"
+    ]
+  },
+  {
+    "id": "chr_055_helen_parr",
+    "name": "Helen Parr",
+    "movieId": "mov_the_incredibles",
+    "description": "A resourceful leader holding her family together with grace.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0082",
+      "quo_0083"
+    ]
+  },
+  {
+    "id": "chr_056_violet_parr",
+    "name": "Violet Parr",
+    "movieId": "mov_incredibles_2",
+    "description": "A shy teen growing into confident self-assurance.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0084"
+    ]
+  },
+  {
+    "id": "chr_057_moana",
+    "name": "Moana",
+    "movieId": "mov_moana",
+    "description": "A brave wayfinder who answers the ocean's call to restore her people's future.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0085",
+      "quo_0086"
+    ]
+  },
+  {
+    "id": "chr_058_maui",
+    "name": "Maui",
+    "movieId": "mov_moana",
+    "description": "A legendary demigod who learns true worth does not depend on magic hooks.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0087"
+    ]
+  },
+  {
+    "id": "chr_059_merida",
+    "name": "Merida",
+    "movieId": "mov_brave",
+    "description": "A spirited archer who learns to mend pride with compassion.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0088",
+      "quo_0089"
+    ]
+  },
+  {
+    "id": "chr_060_luca_paguro",
+    "name": "Luca Paguro",
+    "movieId": "mov_luca",
+    "description": "A curious sea monster boy who overcomes fear to explore the world.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0090"
+    ]
+  },
+  {
+    "id": "chr_061_alberto_scorfano",
+    "name": "Alberto Scorfano",
+    "movieId": "mov_luca",
+    "description": "A bold friend who teaches Luca to silence inner doubt.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0091",
+      "quo_0092"
+    ]
+  },
+  {
+    "id": "chr_062_mei_lee",
+    "name": "Mei Lee",
+    "movieId": "mov_turning_red",
+    "description": "An energetic teen who learns to honor both her roots and her own voice.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0093"
+    ]
+  },
+  {
+    "id": "chr_063_ember_lumen",
+    "name": "Ember Lumen",
+    "movieId": "mov_elemental",
+    "description": "A fiery artisan discovering her own passion beyond family expectations.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0094",
+      "quo_0095"
+    ]
+  },
+  {
+    "id": "chr_064_wade_ripple",
+    "name": "Wade Ripple",
+    "movieId": "mov_elemental",
+    "description": "An empathetic water inspector who isn't afraid to feel deeply.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0096"
+    ]
+  },
+  {
+    "id": "chr_065_ian_lightfoot",
+    "name": "Ian Lightfoot",
+    "movieId": "mov_onward",
+    "description": "A shy younger brother who realizes his older brother was his guide all along.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0097",
+      "quo_0098"
+    ]
+  },
+  {
+    "id": "chr_066_ralph",
+    "name": "Ralph",
+    "movieId": "mov_wreck_it_ralph",
+    "description": "A misunderstood arcade giant who proves character is chosen, not programmed.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0099"
+    ]
+  },
+  {
+    "id": "chr_067_vanellope_von_schweetz",
+    "name": "Vanellope von Schweetz",
+    "movieId": "mov_wreck_it_ralph",
+    "description": "A glitchy racer who turns her flaw into her greatest strength.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0100",
+      "quo_0101"
+    ]
+  },
+  {
+    "id": "chr_068_shank",
+    "name": "Shank",
+    "movieId": "mov_ralph_breaks_the_internet",
+    "description": "A grounded racer who reminds friends that healthy bonds allow growth.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0102"
+    ]
+  },
+  {
+    "id": "chr_069_arlo",
+    "name": "Arlo",
+    "movieId": "mov_the_good_dinosaur",
+    "description": "A timid dinosaur who discovers courage by walking through fear.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0103",
+      "quo_0104"
+    ]
+  },
+  {
+    "id": "chr_070_flik",
+    "name": "Flik",
+    "movieId": "mov_a_bug_s_life",
+    "description": "An inventive ant whose unconventional ideas unite the colony.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0105"
+    ]
+  },
+  {
+    "id": "chr_071_gru",
+    "name": "Gru",
+    "movieId": "mov_despicable_me",
+    "description": "A former villain whose guarded heart is transformed by fatherhood.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0106",
+      "quo_0107"
+    ]
+  },
+  {
+    "id": "chr_072_lucy_wilde",
+    "name": "Lucy Wilde",
+    "movieId": "mov_despicable_me_2",
+    "description": "An energetic agent who brings warmth and teamwork into Gru's life.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0108"
+    ]
+  },
+  {
+    "id": "chr_073_agnes_gru",
+    "name": "Agnes Gru",
+    "movieId": "mov_despicable_me_3",
+    "description": "A cheerful child whose pure heart sees good in everyone.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0109",
+      "quo_0110"
+    ]
+  },
+  {
+    "id": "chr_074_margo_gru",
+    "name": "Margo Gru",
+    "movieId": "mov_despicable_me_4",
+    "description": "A thoughtful big sister stepping up when change arrives.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0111"
+    ]
+  },
+  {
+    "id": "chr_075_kevin",
+    "name": "Kevin",
+    "movieId": "mov_minions",
+    "description": "A resourceful Minion who steps forward to lead his friends.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0112",
+      "quo_0113"
+    ]
+  },
+  {
+    "id": "chr_076_eep_crood",
+    "name": "Eep Crood",
+    "movieId": "mov_the_croods",
+    "description": "A curious explorer urging her family out of the cave toward the sun.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0114"
+    ]
+  },
+  {
+    "id": "chr_077_grug_crood",
+    "name": "Grug Crood",
+    "movieId": "mov_the_croods_a_new_age",
+    "description": "A protective father who learns that embracing change keeps family strong.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0115",
+      "quo_0116"
+    ]
+  },
+  {
+    "id": "chr_078_megamind",
+    "name": "Megamind",
+    "movieId": "mov_megamind",
+    "description": "A brilliant outcast who realizes he can choose to become a hero.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0117"
+    ]
+  },
+  {
+    "id": "chr_079_jack_frost",
+    "name": "Jack Frost",
+    "movieId": "mov_rise_of_the_guardians",
+    "description": "A playful spirit who discovers his true center is bringing joy to others.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0118",
+      "quo_0119"
+    ]
+  },
+  {
+    "id": "chr_080_alex",
+    "name": "Alex",
+    "movieId": "mov_madagascar",
+    "description": "A charismatic lion who learns loyalty outweighs applause.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0120"
+    ]
+  },
+  {
+    "id": "chr_081_marty",
+    "name": "Marty",
+    "movieId": "mov_madagascar_escape_2_africa",
+    "description": "A spirited zebra searching for what makes him uniquely himself.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0121",
+      "quo_0122"
+    ]
+  },
+  {
+    "id": "chr_082_skipper",
+    "name": "Skipper",
+    "movieId": "mov_madagascar_3_europe_s_most_wanted",
+    "description": "A decisive penguin leader who improvises under any pressure.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0123"
+    ]
+  },
+  {
+    "id": "chr_083_mr_wolf",
+    "name": "Mr. Wolf",
+    "movieId": "mov_the_bad_guys",
+    "description": "A suave trickster who discovers how good it feels to be genuinely trusted.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0124",
+      "quo_0125"
+    ]
+  },
+  {
+    "id": "chr_084_kitty_softpaws",
+    "name": "Kitty Softpaws",
+    "movieId": "mov_puss_in_boots",
+    "description": "A nimble feline who values loyalty and mutual respect.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0126"
+    ]
+  },
+  {
+    "id": "chr_085_puss_in_boots",
+    "name": "Puss in Boots",
+    "movieId": "mov_puss_in_boots_the_last_wish",
+    "description": "A legendary hero who learns that one well-lived life is enough.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0127",
+      "quo_0128"
+    ]
+  },
+  {
+    "id": "chr_086_perrito",
+    "name": "Perrito",
+    "movieId": "mov_puss_in_boots_the_last_wish",
+    "description": "An endlessly kind therapy dog who heals cynicism with simple presence.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0129"
+    ]
+  },
+  {
+    "id": "chr_087_shrek",
+    "name": "Shrek",
+    "movieId": "mov_shrek",
+    "description": "A guarded ogre who learns not to judge himself or others by appearances.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0130",
+      "quo_0131"
+    ]
+  },
+  {
+    "id": "chr_088_donkey",
+    "name": "Donkey",
+    "movieId": "mov_shrek",
+    "description": "An optimistic companion who refuses to let friends isolate themselves.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0132"
+    ]
+  },
+  {
+    "id": "chr_089_princess_fiona",
+    "name": "Princess Fiona",
+    "movieId": "mov_shrek_2",
+    "description": "A fierce princess who chooses authenticity over fairy-tale illusions.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0133",
+      "quo_0134"
+    ]
+  },
+  {
+    "id": "chr_090_arthur_pendragon",
+    "name": "Arthur Pendragon",
+    "movieId": "mov_shrek_the_third",
+    "description": "A hesitant teen who learns leadership starts with self-respect.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0135"
+    ]
+  },
+  {
+    "id": "chr_091_gingy",
+    "name": "Gingy",
+    "movieId": "mov_shrek_forever_after",
+    "description": "A spirited cookie who reminds friends never to give up.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0136",
+      "quo_0137"
+    ]
+  },
+  {
+    "id": "chr_092_roz",
+    "name": "Roz",
+    "movieId": "mov_the_wild_robot",
+    "description": "A stranded robot who learns that kindness can rewrite any programming.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0138"
+    ]
+  },
+  {
+    "id": "chr_093_brightbill",
+    "name": "Brightbill",
+    "movieId": "mov_the_wild_robot",
+    "description": "A small gosling who proves different wings can still soar.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0139",
+      "quo_0140"
+    ]
+  },
+  {
+    "id": "chr_094_miles_morales",
+    "name": "Miles Morales",
+    "movieId": "mov_spider_man_into_the_spider_verse",
+    "description": "A creative teen who learns anyone can wear the mask when they take a leap of faith.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0141"
+    ]
+  },
+  {
+    "id": "chr_095_peter_b_parker",
+    "name": "Peter B. Parker",
+    "movieId": "mov_spider_man_into_the_spider_verse",
+    "description": "A weary mentor who rediscovers hope by guiding Miles.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0142",
+      "quo_0143"
+    ]
+  },
+  {
+    "id": "chr_096_gwen_stacy",
+    "name": "Gwen Stacy",
+    "movieId": "mov_spider_man_across_the_spider_verse",
+    "description": "A resilient hero finding her voice and standing up for her friends.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0144"
+    ]
+  },
+  {
+    "id": "chr_097_emmet_brickowski",
+    "name": "Emmet Brickowski",
+    "movieId": "mov_the_lego_movie",
+    "description": "An ordinary builder who proves everyone carries something extraordinary.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0145",
+      "quo_0146"
+    ]
+  },
+  {
+    "id": "chr_098_moses",
+    "name": "Moses",
+    "movieId": "mov_the_prince_of_egypt",
+    "description": "A reluctant leader who finds courage to stand for justice.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0147"
+    ]
+  },
+  {
+    "id": "chr_099_spirit",
+    "name": "Spirit",
+    "movieId": "mov_spirit_stallion_of_the_cimarron",
+    "description": "An untamed mustang whose dignity cannot be broken by captivity.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0148",
+      "quo_0149"
+    ]
+  },
+  {
+    "id": "chr_100_the_iron_giant",
+    "name": "The Iron Giant",
+    "movieId": "mov_the_iron_giant",
+    "description": "A towering machine who chooses compassion over destruction.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0150"
+    ]
+  },
+  {
+    "id": "chr_101_hogarth_hughes",
+    "name": "Hogarth Hughes",
+    "movieId": "mov_the_iron_giant",
+    "description": "A thoughtful boy who teaches a giant what it means to have a soul.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0151",
+      "quo_0152"
+    ]
+  },
+  {
+    "id": "chr_102_max",
+    "name": "Max",
+    "movieId": "mov_the_secret_life_of_pets",
+    "description": "A devoted terrier who learns to share home and kindness.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0153"
+    ]
+  },
+  {
+    "id": "chr_103_buster_moon",
+    "name": "Buster Moon",
+    "movieId": "mov_sing",
+    "description": "An optimistic theater owner who refuses to let his dream fade.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0154",
+      "quo_0155"
+    ]
+  },
+  {
+    "id": "chr_104_johnny",
+    "name": "Johnny",
+    "movieId": "mov_sing",
+    "description": "A gentle gorilla pursuing music with quiet determination.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0156"
+    ]
+  },
+  {
+    "id": "chr_105_katie_mitchell",
+    "name": "Katie Mitchell",
+    "movieId": "mov_the_mitchells_vs_the_machines",
+    "description": "An eccentric young filmmaker whose quirks save the day.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0157",
+      "quo_0158"
+    ]
+  },
+  {
+    "id": "chr_106_coraline_jones",
+    "name": "Coraline Jones",
+    "movieId": "mov_coraline",
+    "description": "An observant girl who learns courage is acting even when afraid.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0159"
+    ]
+  },
+  {
+    "id": "chr_107_kubo",
+    "name": "Kubo",
+    "movieId": "mov_kubo_and_the_two_strings",
+    "description": "A young storyteller whose memories of love give him strength.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0160",
+      "quo_0161"
+    ]
+  },
+  {
+    "id": "chr_108_jack_skellington",
+    "name": "Jack Skellington",
+    "movieId": "mov_the_nightmare_before_christmas",
+    "description": "A curious dreamer who learns to value his own true gift.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0162"
+    ]
+  },
+  {
+    "id": "chr_109_totoro",
+    "name": "Totoro",
+    "movieId": "mov_my_neighbor_totoro",
+    "description": "A gentle forest spirit who brings calm comfort during uncertain times.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0163",
+      "quo_0164"
+    ]
+  },
+  {
+    "id": "chr_110_mei_kusakabe",
+    "name": "Mei Kusakabe",
+    "movieId": "mov_my_neighbor_totoro",
+    "description": "A fearless young child whose wonder sees magic everywhere.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0165"
+    ]
+  },
+  {
+    "id": "chr_111_chihiro_ogino",
+    "name": "Chihiro Ogino",
+    "movieId": "mov_spirited_away",
+    "description": "A young girl whose courage and kindness carry her through an unfamiliar world.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0166",
+      "quo_0167"
+    ]
+  },
+  {
+    "id": "chr_112_haku",
+    "name": "Haku",
+    "movieId": "mov_spirited_away",
+    "description": "A river spirit who reminds Chihiro never to forget who she truly is.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0168"
+    ]
+  },
+  {
+    "id": "chr_113_sophie_hatter",
+    "name": "Sophie Hatter",
+    "movieId": "mov_howl_s_moving_castle",
+    "description": "A quiet hatmaker who discovers fearless grace under a curse.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0169",
+      "quo_0170"
+    ]
+  },
+  {
+    "id": "chr_114_howl",
+    "name": "Howl",
+    "movieId": "mov_howl_s_moving_castle",
+    "description": "A gifted wizard who learns to stand up for what he loves.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0171"
+    ]
+  },
+  {
+    "id": "chr_115_ashitaka",
+    "name": "Ashitaka",
+    "movieId": "mov_princess_mononoke",
+    "description": "A compassionate prince seeking harmony without hatred.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0172",
+      "quo_0173"
+    ]
+  },
+  {
+    "id": "chr_116_san",
+    "name": "San",
+    "movieId": "mov_princess_mononoke",
+    "description": "A fierce protector of the forest defending life with all her heart.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0174"
+    ]
+  },
+  {
+    "id": "chr_117_kiki",
+    "name": "Kiki",
+    "movieId": "mov_kiki_s_delivery_service",
+    "description": "A young witch navigating self-doubt to rediscover her joy in flying.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0175",
+      "quo_0176"
+    ]
+  },
+  {
+    "id": "chr_118_ponyo",
+    "name": "Ponyo",
+    "movieId": "mov_ponyo",
+    "description": "An exuberant goldfish who embraces curiosity and pure affection.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0177"
+    ]
+  },
+  {
+    "id": "chr_119_mahito_maki",
+    "name": "Mahito Maki",
+    "movieId": "mov_the_boy_and_the_heron",
+    "description": "A reflective boy learning to rebuild life after loss.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0178",
+      "quo_0179"
+    ]
+  },
+  {
+    "id": "chr_120_princess_kaguya",
+    "name": "Princess Kaguya",
+    "movieId": "mov_the_tale_of_the_princess_kaguya",
+    "description": "A radiant spirit who treasures simple human joy over gilded cages.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0180"
+    ]
+  },
+  {
+    "id": "chr_121_jiro_horikoshi",
+    "name": "Jiro Horikoshi",
+    "movieId": "mov_the_wind_rises",
+    "description": "A devoted dreamer who keeps sketching even when winds turn harsh.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0181",
+      "quo_0182"
+    ]
+  },
+  {
+    "id": "chr_122_makoto_konno",
+    "name": "Makoto Konno",
+    "movieId": "mov_the_girl_who_leapt_through_time",
+    "description": "A spirited student who learns that every moment matters once.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0183"
+    ]
+  },
+  {
+    "id": "chr_123_mario",
+    "name": "Mario",
+    "movieId": "mov_the_super_mario_bros_movie",
+    "description": "A persistent plumber who never quits when his brother needs him.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0184",
+      "quo_0185"
+    ]
+  },
+  {
+    "id": "chr_124_nedumaaran_rajangam",
+    "name": "Nedumaaran Rajangam",
+    "movieId": "mov_soorarai_pottru",
+    "description": "A relentless dreamer determined to make flying accessible to ordinary people.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0186",
+      "quo_0187"
+    ]
+  },
+  {
+    "id": "chr_125_bommi",
+    "name": "Bommi",
+    "movieId": "mov_soorarai_pottru",
+    "description": "A self-made entrepreneur whose partnership is built on equality and grit.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0188",
+      "quo_0189"
+    ]
+  },
+  {
+    "id": "chr_126_advocate_chandru",
+    "name": "Advocate Chandru",
+    "movieId": "mov_jai_bhim",
+    "description": "A principled lawyer who stands unwaveringly for the voiceless.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0190",
+      "quo_0191"
+    ]
+  },
+  {
+    "id": "chr_127_sengeni",
+    "name": "Sengeni",
+    "movieId": "mov_jai_bhim",
+    "description": "A courageous mother whose dignity refuses to bow to injustice.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0192",
+      "quo_0193"
+    ]
+  },
+  {
+    "id": "chr_128_nallasivam",
+    "name": "Nallasivam",
+    "movieId": "mov_anbe_sivam",
+    "description": "A scarred idealist who sees love and service as the truest form of divinity.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0194",
+      "quo_0195"
+    ]
+  },
+  {
+    "id": "chr_129_anbarasu",
+    "name": "Anbarasu",
+    "movieId": "mov_anbe_sivam",
+    "description": "A cynical traveler whose worldview softens through Nallasivam's grace.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0196",
+      "quo_0197"
+    ]
+  },
+  {
+    "id": "chr_130_krishnan",
+    "name": "Krishnan",
+    "movieId": "mov_vaaranam_aayiram",
+    "description": "A devoted father whose warmth becomes his son's lifelong compass.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0198",
+      "quo_0199"
+    ]
+  },
+  {
+    "id": "chr_131_surya_krishnan",
+    "name": "Surya Krishnan",
+    "movieId": "mov_vaaranam_aayiram",
+    "description": "A son who rises from heartbreak through discipline and love.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0200",
+      "quo_0201"
+    ]
+  },
+  {
+    "id": "chr_132_panchavan_parivendan",
+    "name": "Panchavan Parivendan",
+    "movieId": "mov_nanban",
+    "description": "A brilliant free thinker who inspires friends to learn for joy, not fear.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0202",
+      "quo_0203"
+    ]
+  },
+  {
+    "id": "chr_133_ramachandran",
+    "name": "Ramachandran",
+    "movieId": "mov_96",
+    "description": "A gentle photographer who carries memories with quiet respect.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0204",
+      "quo_0205"
+    ]
+  },
+  {
+    "id": "chr_134_janaki_devi",
+    "name": "Janaki Devi",
+    "movieId": "mov_96",
+    "description": "A graceful soul who honors the past while living with dignity.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0206",
+      "quo_0207"
+    ]
+  },
+  {
+    "id": "chr_135_meiyazhagan",
+    "name": "Meiyazhagan",
+    "movieId": "mov_meiyazhagan",
+    "description": "A pure-hearted relative whose unconditional warmth heals unspoken wounds.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0208",
+      "quo_0209"
+    ]
+  },
+  {
+    "id": "chr_136_thiru",
+    "name": "Thiru",
+    "movieId": "mov_thiruchitrambalam",
+    "description": "An ordinary delivery rider who discovers love was standing right beside him.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0210",
+      "quo_0211"
+    ]
+  },
+  {
+    "id": "chr_137_shobana",
+    "name": "Shobana",
+    "movieId": "mov_thiruchitrambalam",
+    "description": "A loyal best friend whose steady presence keeps everyone anchored.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0212",
+      "quo_0213"
+    ]
+  },
+  {
+    "id": "chr_138_mohan",
+    "name": "Mohan",
+    "movieId": "mov_good_night",
+    "description": "An earnest young man learning that insecurity fades when love listens.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0214",
+      "quo_0215"
+    ]
+  },
+  {
+    "id": "chr_139_karthik",
+    "name": "Karthik",
+    "movieId": "mov_mozhi",
+    "description": "A patient musician who learns that love speaks beyond words.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0216",
+      "quo_0217"
+    ]
+  },
+  {
+    "id": "chr_140_archana",
+    "name": "Archana",
+    "movieId": "mov_mozhi",
+    "description": "An independent woman who refuses pity and chooses respect.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0218",
+      "quo_0219"
+    ]
+  },
+  {
+    "id": "chr_141_raghuram",
+    "name": "Raghuram",
+    "movieId": "mov_abhiyum_naanum",
+    "description": "A loving father learning to trust his daughter's wings.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0220",
+      "quo_0221"
+    ]
+  },
+  {
+    "id": "chr_142_mayandi",
+    "name": "Mayandi",
+    "movieId": "mov_kadaisi_vivasayi",
+    "description": "An elderly farmer whose quiet devotion to the soil embodies timeless wisdom.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0222",
+      "quo_0223"
+    ]
+  },
+  {
+    "id": "chr_143_krishna",
+    "name": "Krishna",
+    "movieId": "mov_deiva_thirumagal",
+    "description": "A gentle father whose boundless love transcends every limitation.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0224",
+      "quo_0225"
+    ]
+  },
+  {
+    "id": "chr_144_anbukkarasu",
+    "name": "Anbukkarasu",
+    "movieId": "mov_pasanga",
+    "description": "A spirited boy learning friendship and forgiveness in rural school days.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0226",
+      "quo_0227"
+    ]
+  },
+  {
+    "id": "chr_145_dr_tamizh_nadan",
+    "name": "Dr. Tamizh Nadan",
+    "movieId": "mov_pasanga_2",
+    "description": "A compassionate mentor helping children shine in their own way.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0228",
+      "quo_0229"
+    ]
+  },
+  {
+    "id": "chr_146_amudhavan",
+    "name": "Amudhavan",
+    "movieId": "mov_peranbu",
+    "description": "A father whose quiet patience discovers beauty in every human life.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0230",
+      "quo_0231"
+    ]
+  },
+  {
+    "id": "chr_147_kalyani",
+    "name": "Kalyani",
+    "movieId": "mov_thanga_meenkal",
+    "description": "A loving father who defends his daughter's self-worth against narrow measures.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0232",
+      "quo_0233"
+    ]
+  },
+  {
+    "id": "chr_148_prabhakar",
+    "name": "Prabhakar",
+    "movieId": "mov_kattradhu_thamizh",
+    "description": "A scholar deeply devoted to the beauty of Tamil literature.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0234",
+      "quo_0235"
+    ]
+  },
+  {
+    "id": "chr_149_senthil",
+    "name": "Senthil",
+    "movieId": "mov_autograph",
+    "description": "A filmmaker looking back with gratitude on everyone who shaped his journey.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0236",
+      "quo_0237"
+    ]
+  },
+  {
+    "id": "chr_150_karthikeyan",
+    "name": "Karthikeyan",
+    "movieId": "mov_rhythm",
+    "description": "A quiet soul who finds gentle renewal through shared grief.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0238",
+      "quo_0239"
+    ]
+  },
+  {
+    "id": "chr_151_divya",
+    "name": "Divya",
+    "movieId": "mov_mouna_ragam",
+    "description": "A young woman learning that patience can open new chapters of affection.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0240",
+      "quo_0241"
+    ]
+  },
+  {
+    "id": "chr_152_karthik_varadarajan",
+    "name": "Karthik Varadarajan",
+    "movieId": "mov_alaipayuthey",
+    "description": "A passionate young man learning that real love thrives in daily patience.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0242",
+      "quo_0243"
+    ]
+  },
+  {
+    "id": "chr_153_karthik_sivakumar",
+    "name": "Karthik Sivakumar",
+    "movieId": "mov_vinnaithaandi_varuvaayaa",
+    "description": "An aspiring filmmaker turning unspoken feelings into art.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0244",
+      "quo_0245"
+    ]
+  },
+  {
+    "id": "chr_154_gowtham",
+    "name": "Gowtham",
+    "movieId": "mov_sillunu_oru_kaadhal",
+    "description": "A devoted husband whose integrity honors both past and present.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0246",
+      "quo_0247"
+    ]
+  },
+  {
+    "id": "chr_155_adi",
+    "name": "Adi",
+    "movieId": "mov_ok_kanmani",
+    "description": "A spirited game designer discovering commitment deepens freedom.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0248",
+      "quo_0249"
+    ]
+  },
+  {
+    "id": "chr_156_john",
+    "name": "John",
+    "movieId": "mov_raja_rani",
+    "description": "A kind-hearted husband who learns that empathy heals old scars.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0250",
+      "quo_0251"
+    ]
+  },
+  {
+    "id": "chr_157_dr_maaran",
+    "name": "Dr. Maaran",
+    "movieId": "mov_mersal",
+    "description": "A dedicated doctor serving communities with accessible care.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0252",
+      "quo_0253"
+    ]
+  },
+  {
+    "id": "chr_158_dr_vaseegaran",
+    "name": "Dr. Vaseegaran",
+    "movieId": "mov_enthiran",
+    "description": "A visionary scientist reminded that technology must serve humanity.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0254",
+      "quo_0255"
+    ]
+  },
+  {
+    "id": "chr_159_sivaji_arumugam",
+    "name": "Sivaji Arumugam",
+    "movieId": "mov_sivaji",
+    "description": "An ambitious idealist striving to build schools and hospitals.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0256",
+      "quo_0257"
+    ]
+  },
+  {
+    "id": "chr_160_ramanujam",
+    "name": "Ramanujam",
+    "movieId": "mov_anniyan",
+    "description": "An idealistic lawyer yearning for an honest, disciplined society.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0258",
+      "quo_0259"
+    ]
+  },
+  {
+    "id": "chr_161_sanjay_ramaswamy",
+    "name": "Sanjay Ramaswamy",
+    "movieId": "mov_ghajini",
+    "description": "A man holding onto purpose even when memory fades.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0260",
+      "quo_0261"
+    ]
+  },
+  {
+    "id": "chr_162_jagadish_dhanapal",
+    "name": "Jagadish Dhanapal",
+    "movieId": "mov_thuppakki",
+    "description": "A calm, strategic officer who stays composed under pressure.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0262",
+      "quo_0263"
+    ]
+  },
+  {
+    "id": "chr_163_kathiresan",
+    "name": "Kathiresan",
+    "movieId": "mov_kaththi",
+    "description": "A clever survivor awakened to stand beside struggling farmers.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0264",
+      "quo_0265"
+    ]
+  },
+  {
+    "id": "chr_164_john_durairaj",
+    "name": "John Durairaj",
+    "movieId": "mov_master",
+    "description": "A flawed professor who finds purpose by protecting young lives.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0266",
+      "quo_0267"
+    ]
+  },
+  {
+    "id": "chr_165_vikram",
+    "name": "Vikram",
+    "movieId": "mov_vikram",
+    "description": "A seasoned commander driven by quiet resolve to protect his family.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0268",
+      "quo_0269"
+    ]
+  },
+  {
+    "id": "chr_166_dilli",
+    "name": "Dilli",
+    "movieId": "mov_kaithi",
+    "description": "A determined father fighting through the night just to meet his daughter.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0270",
+      "quo_0271"
+    ]
+  },
+  {
+    "id": "chr_167_sundeep",
+    "name": "Sundeep",
+    "movieId": "mov_maanagaram",
+    "description": "An ordinary young newcomer finding humanity in a bustling city.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0272",
+      "quo_0273"
+    ]
+  },
+  {
+    "id": "chr_168_gandhi_mahaan",
+    "name": "Gandhi Mahaan",
+    "movieId": "mov_mahaan",
+    "description": "A man grappling with identity, rules, and personal freedom.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0274",
+      "quo_0275"
+    ]
+  },
+  {
+    "id": "chr_169_chakravarthi",
+    "name": "Chakravarthi",
+    "movieId": "mov_don",
+    "description": "A restless student who discovers his father's quiet sacrifices.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0276",
+      "quo_0277"
+    ]
+  },
+  {
+    "id": "chr_170_dr_varun",
+    "name": "Dr. Varun",
+    "movieId": "mov_doctor",
+    "description": "A deadpan surgeon who solves crises with calm focus.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0278",
+      "quo_0279"
+    ]
+  },
+  {
+    "id": "chr_171_raghuvaran",
+    "name": "Raghuvaran",
+    "movieId": "mov_vip",
+    "description": "An unemployed graduate who refuses to compromise his self-respect.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0280",
+      "quo_0281"
+    ]
+  },
+  {
+    "id": "chr_172_maara",
+    "name": "Maara",
+    "movieId": "mov_maara",
+    "description": "A wandering artist who leaves beauty wherever he travels.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0282",
+      "quo_0283"
+    ]
+  },
+  {
+    "id": "chr_173_amudha",
+    "name": "Amudha",
+    "movieId": "mov_kannathil_muthamittal",
+    "description": "A young girl searching for truth and finding boundless adoptive love.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0284",
+      "quo_0285"
+    ]
+  },
+  {
+    "id": "chr_174_suyambulingam",
+    "name": "Suyambulingam",
+    "movieId": "mov_papanasam",
+    "description": "A humble cable operator who protects his family with quiet wit.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0286",
+      "quo_0287"
+    ]
+  },
+  {
+    "id": "chr_175_pandi",
+    "name": "Pandi",
+    "movieId": "mov_visaranai",
+    "description": "An honest worker enduring hardship with unbreakable dignity.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0288",
+      "quo_0289"
+    ]
+  },
+  {
+    "id": "chr_176_nelson_mandela",
+    "name": "Nelson Mandela",
+    "movieId": "mov_mandela",
+    "description": "A humble barber who discovers the power of a single honest vote.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0290",
+      "quo_0291"
+    ]
+  },
+  {
+    "id": "chr_177_veerayi",
+    "name": "Veerayi",
+    "movieId": "mov_maamannan",
+    "description": "A principled representative standing firm for dignity.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0292",
+      "quo_0293"
+    ]
+  },
+  {
+    "id": "chr_178_eshwar",
+    "name": "Eshwar",
+    "movieId": "mov_parking",
+    "description": "A young homeowner learning how quickly ego escalates small disputes.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0294",
+      "quo_0295"
+    ]
+  },
+  {
+    "id": "chr_179_gethu",
+    "name": "Gethu",
+    "movieId": "mov_lubber_pandhu",
+    "description": "A seasoned street cricketer whose pride softens into respect.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0296",
+      "quo_0297"
+    ]
+  },
+  {
+    "id": "chr_180_major_mukund_varadarajan",
+    "name": "Major Mukund Varadarajan",
+    "movieId": "mov_amaran",
+    "description": "A courageous leader remembered for selflessness and devotion.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0298",
+      "quo_0299"
+    ]
+  },
+  {
+    "id": "chr_181_dharmadas",
+    "name": "Dharmadas",
+    "movieId": "mov_tourist_family",
+    "description": "A warm-hearted father whose kindness wins over an entire neighborhood.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0300",
+      "quo_0301"
+    ]
+  },
+  {
+    "id": "chr_182_gunasingam",
+    "name": "Gunasingam",
+    "movieId": "mov_kadaikutty_singam",
+    "description": "A proud farmer who cherishes family unity above all.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0302",
+      "quo_0303"
+    ]
+  },
+  {
+    "id": "chr_183_arumpon",
+    "name": "Arumpon",
+    "movieId": "mov_namma_veettu_pillai",
+    "description": "A protective brother who holds extended family bonds together.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0304",
+      "quo_0305"
+    ]
+  },
+  {
+    "id": "chr_184_seenu",
+    "name": "Seenu",
+    "movieId": "mov_thozha",
+    "description": "A carefree caretaker who brings laughter back into a quiet mansion.",
+    "imageReference": null,
+    "language": "Bilingual",
+    "relatedQuoteIds": [
+      "quo_0306",
+      "quo_0307"
+    ]
+  },
+  {
+    "id": "chr_185_chris_gardner",
+    "name": "Chris Gardner",
+    "movieId": "mov_the_pursuit_of_happyness",
+    "description": "A determined father who refuses to surrender his dream despite homelessness.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0308",
+      "quo_0309"
+    ]
+  },
+  {
+    "id": "chr_186_forrest_gump",
+    "name": "Forrest Gump",
+    "movieId": "mov_forrest_gump",
+    "description": "A gentle soul whose sincerity carries him through extraordinary history.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0310"
+    ]
+  },
+  {
+    "id": "chr_187_rocky_balboa",
+    "name": "Rocky Balboa",
+    "movieId": "mov_rocky",
+    "description": "An underdog fighter who measures victory by going the distance.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0311",
+      "quo_0312"
+    ]
+  },
+  {
+    "id": "chr_188_andy_dufresne",
+    "name": "Andy Dufresne",
+    "movieId": "mov_the_shawshank_redemption",
+    "description": "A quiet banker who keeps hope alive behind prison walls.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0313"
+    ]
+  },
+  {
+    "id": "chr_189_ellis_boyd_redding",
+    "name": "Ellis Boyd Redding",
+    "movieId": "mov_the_shawshank_redemption",
+    "description": "A reflective friend who learns to believe in freedom again.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0314",
+      "quo_0315"
+    ]
+  },
+  {
+    "id": "chr_190_joseph_cooper",
+    "name": "Joseph Cooper",
+    "movieId": "mov_interstellar",
+    "description": "An astronaut father driven across galaxies by love and curiosity.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0316"
+    ]
+  },
+  {
+    "id": "chr_191_murphy_cooper",
+    "name": "Murphy Cooper",
+    "movieId": "mov_interstellar",
+    "description": "A brilliant scientist who solves the equation of hope.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0317",
+      "quo_0318"
+    ]
+  },
+  {
+    "id": "chr_192_john_keating",
+    "name": "John Keating",
+    "movieId": "mov_dead_poets_society",
+    "description": "An inspiring teacher who urges students to think for themselves.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0319"
+    ]
+  },
+  {
+    "id": "chr_193_ben_whittaker",
+    "name": "Ben Whittaker",
+    "movieId": "mov_the_intern",
+    "description": "A gracious seventy-year-old intern proving purpose never retires.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0320",
+      "quo_0321"
+    ]
+  },
+  {
+    "id": "chr_194_sean_maguire",
+    "name": "Sean Maguire",
+    "movieId": "mov_good_will_hunting",
+    "description": "A compassionate therapist who helps genius heal from past pain.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0322"
+    ]
+  },
+  {
+    "id": "chr_195_will_hunting",
+    "name": "Will Hunting",
+    "movieId": "mov_good_will_hunting",
+    "description": "A gifted young man learning to risk vulnerability and trust.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0323",
+      "quo_0324"
+    ]
+  },
+  {
+    "id": "chr_196_john_coffey",
+    "name": "John Coffey",
+    "movieId": "mov_the_green_mile",
+    "description": "A gentle giant whose empathy feels the weight of the world.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0325"
+    ]
+  },
+  {
+    "id": "chr_197_walter_mitty",
+    "name": "Walter Mitty",
+    "movieId": "mov_the_secret_life_of_walter_mitty",
+    "description": "A quiet daydreamer who steps into the real world to live boldly.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0326",
+      "quo_0327"
+    ]
+  },
+  {
+    "id": "chr_198_mark_watney",
+    "name": "Mark Watney",
+    "movieId": "mov_the_martian",
+    "description": "A stranded botanist who survives Mars one solved problem at a time.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0328"
+    ]
+  },
+  {
+    "id": "chr_199_truman_burbank",
+    "name": "Truman Burbank",
+    "movieId": "mov_the_truman_show",
+    "description": "A kind man who chooses authentic freedom over a comfortable illusion.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0329",
+      "quo_0330"
+    ]
+  },
+  {
+    "id": "chr_200_carter_chambers",
+    "name": "Carter Chambers",
+    "movieId": "mov_the_bucket_list",
+    "description": "A wise mechanic who teaches a billionaire how to savor life.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0331"
+    ]
+  },
+  {
+    "id": "chr_201_eduardo_saverin",
+    "name": "Eduardo Saverin",
+    "movieId": "mov_the_social_network",
+    "description": "A loyal co-founder reminding us that trust matters in success.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0332",
+      "quo_0333"
+    ]
+  },
+  {
+    "id": "chr_202_michael_oher",
+    "name": "Michael Oher",
+    "movieId": "mov_the_blind_side",
+    "description": "A quiet athlete who flourishes when given safety and belief.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0334"
+    ]
+  },
+  {
+    "id": "chr_203_john_nash",
+    "name": "John Nash",
+    "movieId": "mov_a_beautiful_mind",
+    "description": "A brilliant mathematician who perseveres with love and courage.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0335",
+      "quo_0336"
+    ]
+  },
+  {
+    "id": "chr_204_homer_hickam",
+    "name": "Homer Hickam",
+    "movieId": "mov_october_sky",
+    "description": "A coal-town teen who builds rockets to reach beyond expectations.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0337"
+    ]
+  },
+  {
+    "id": "chr_205_ken_carter",
+    "name": "Ken Carter",
+    "movieId": "mov_coach_carter",
+    "description": "A principled coach who demands excellence in life, not just basketball.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0338",
+      "quo_0339"
+    ]
+  },
+  {
+    "id": "chr_206_herman_boone",
+    "name": "Herman Boone",
+    "movieId": "mov_remember_the_titans",
+    "description": "A resolute coach uniting a divided team through mutual respect.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0340"
+    ]
+  },
+  {
+    "id": "chr_207_king_george_vi",
+    "name": "King George VI",
+    "movieId": "mov_the_king_s_speech",
+    "description": "A hesitant monarch who finds his voice in a moment of crisis.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0341",
+      "quo_0342"
+    ]
+  },
+  {
+    "id": "chr_208_lionel_logue",
+    "name": "Lionel Logue",
+    "movieId": "mov_the_king_s_speech",
+    "description": "An unconventional therapist who builds confidence through trust.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0343"
+    ]
+  },
+  {
+    "id": "chr_209_stephen_hawking",
+    "name": "Stephen Hawking",
+    "movieId": "mov_the_theory_of_everything",
+    "description": "A physicist whose wonder at the cosmos never dimmed.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0344",
+      "quo_0345"
+    ]
+  },
+  {
+    "id": "chr_210_pi_patel",
+    "name": "Pi Patel",
+    "movieId": "mov_life_of_pi",
+    "description": "A young survivor who finds meaning and grace across a vast ocean.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0346"
+    ]
+  },
+  {
+    "id": "chr_211_chuck_noland",
+    "name": "Chuck Noland",
+    "movieId": "mov_cast_away",
+    "description": "A survivor who learns tomorrow always brings new tides.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0347",
+      "quo_0348"
+    ]
+  },
+  {
+    "id": "chr_212_viktor_navorski",
+    "name": "Viktor Navorski",
+    "movieId": "mov_the_terminal",
+    "description": "A patient traveler whose warmth turns an airport into a community.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0349"
+    ]
+  },
+  {
+    "id": "chr_213_p_t_barnum",
+    "name": "P.T. Barnum",
+    "movieId": "mov_the_greatest_showman",
+    "description": "A dreamer reminded that true wealth is the people who love you.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0350",
+      "quo_0351"
+    ]
+  },
+  {
+    "id": "chr_214_alan_turing",
+    "name": "Alan Turing",
+    "movieId": "mov_the_imitation_game",
+    "description": "A visionary mathematician whose quiet work changed history.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0352"
+    ]
+  },
+  {
+    "id": "chr_215_billy_beane",
+    "name": "Billy Beane",
+    "movieId": "mov_moneyball",
+    "description": "A bold manager who trusts evidence over outdated tradition.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0353",
+      "quo_0354"
+    ]
+  },
+  {
+    "id": "chr_216_manoj_kumar_sharma",
+    "name": "Manoj Kumar Sharma",
+    "movieId": "mov_12th_fail",
+    "description": "A relentless student who restarts from zero with unwavering honesty.",
+    "imageReference": null,
+    "language": "Hindi",
+    "relatedQuoteIds": [
+      "quo_0355"
+    ]
+  },
+  {
+    "id": "chr_217_andrew_neiman",
+    "name": "Andrew Neiman",
+    "movieId": "mov_whiplash",
+    "description": "An intense drummer testing the cost of relentless ambition.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0356",
+      "quo_0357"
+    ]
+  },
+  {
+    "id": "chr_218_dick_mcdonald",
+    "name": "Dick McDonald",
+    "movieId": "mov_the_founder",
+    "description": "An innovator focused on craft and genuine quality.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0358"
+    ]
+  },
+  {
+    "id": "chr_219_andy_sachs",
+    "name": "Andy Sachs",
+    "movieId": "mov_the_devil_wears_prada",
+    "description": "A young journalist learning to succeed without losing herself.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0359",
+      "quo_0360"
+    ]
+  },
+  {
+    "id": "chr_220_jerry_maguire",
+    "name": "Jerry Maguire",
+    "movieId": "mov_jerry_maguire",
+    "description": "A sports agent rediscovering that people matter more than contracts.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0361"
+    ]
+  },
+  {
+    "id": "chr_221_carl_allen",
+    "name": "Carl Allen",
+    "movieId": "mov_yes_man",
+    "description": "A guarded man whose life blooms when he welcomes new experiences.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0362",
+      "quo_0363"
+    ]
+  },
+  {
+    "id": "chr_222_michael_newman",
+    "name": "Michael Newman",
+    "movieId": "mov_click",
+    "description": "A busy father who learns never to fast-forward through life's small joys.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0364"
+    ]
+  },
+  {
+    "id": "chr_223_edward_bloom",
+    "name": "Edward Bloom",
+    "movieId": "mov_big_fish",
+    "description": "A joyful storyteller who sees magic in every chapter of life.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0365",
+      "quo_0366"
+    ]
+  },
+  {
+    "id": "chr_224_driss",
+    "name": "Driss",
+    "movieId": "mov_the_intouchables",
+    "description": "A spirited caretaker who brings vitality and honesty without pity.",
+    "imageReference": null,
+    "language": "French",
+    "relatedQuoteIds": [
+      "quo_0367"
+    ]
+  },
+  {
+    "id": "chr_225_philippe",
+    "name": "Philippe",
+    "movieId": "mov_the_intouchables",
+    "description": "A thoughtful aristocrat who rediscovers laughter through true friendship.",
+    "imageReference": null,
+    "language": "French",
+    "relatedQuoteIds": [
+      "quo_0368",
+      "quo_0369"
+    ]
+  },
+  {
+    "id": "chr_226_auggie_pullman",
+    "name": "Auggie Pullman",
+    "movieId": "mov_wonder",
+    "description": "A brave boy whose kindness teaches an entire school empathy.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0370"
+    ]
+  },
+  {
+    "id": "chr_227_mr_miyagi",
+    "name": "Mr. Miyagi",
+    "movieId": "mov_the_karate_kid",
+    "description": "A wise sensei teaching that martial arts begin with inner balance.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0371",
+      "quo_0372"
+    ]
+  },
+  {
+    "id": "chr_228_daniel_larusso",
+    "name": "Daniel LaRusso",
+    "movieId": "mov_the_karate_kid",
+    "description": "A determined student learning patience through daily practice.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0373"
+    ]
+  },
+  {
+    "id": "chr_229_erin_gruwell",
+    "name": "Erin Gruwell",
+    "movieId": "mov_freedom_writers",
+    "description": "A dedicated teacher who helps students believe their stories matter.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0374",
+      "quo_0375"
+    ]
+  },
+  {
+    "id": "chr_230_katherine_johnson",
+    "name": "Katherine Johnson",
+    "movieId": "mov_hidden_figures",
+    "description": "A trailblazing mathematician whose precision guided humanity to orbit.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0376"
+    ]
+  },
+  {
+    "id": "chr_231_william_kamkwamba",
+    "name": "William Kamkwamba",
+    "movieId": "mov_the_boy_who_harnessed_the_wind",
+    "description": "A resourceful teenager who builds a windmill from scrap to save his village.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0377",
+      "quo_0378"
+    ]
+  },
+  {
+    "id": "chr_232_zak",
+    "name": "Zak",
+    "movieId": "mov_the_peanut_butter_falcon",
+    "description": "A spirited dreamer proving labels never define a person's heart.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0379"
+    ]
+  },
+  {
+    "id": "chr_233_owen",
+    "name": "Owen",
+    "movieId": "mov_the_way_way_back",
+    "description": "A quiet teen who finds his voice through a kind mentor.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0380",
+      "quo_0381"
+    ]
+  },
+  {
+    "id": "chr_234_tim_lake",
+    "name": "Tim Lake",
+    "movieId": "mov_about_time",
+    "description": "A thoughtful young man who learns to live every ordinary day fully.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0382"
+    ]
+  },
+  {
+    "id": "chr_235_adaline_bowman",
+    "name": "Adaline Bowman",
+    "movieId": "mov_the_age_of_adaline",
+    "description": "A timeless soul learning that living fully requires letting love in.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0383",
+      "quo_0384"
+    ]
+  },
+  {
+    "id": "chr_236_benjamin_button",
+    "name": "Benjamin Button",
+    "movieId": "mov_the_curious_case_of_benjamin_button",
+    "description": "A gentle observer who learns it is never too late to become who you might be.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0385"
+    ]
+  },
+  {
+    "id": "chr_237_charlie_kelmeckis",
+    "name": "Charlie Kelmeckis",
+    "movieId": "mov_the_perks_of_being_a_wallflower",
+    "description": "A sensitive writer discovering friendship and self-acceptance.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0386",
+      "quo_0387"
+    ]
+  },
+  {
+    "id": "chr_238_olive_hoover",
+    "name": "Olive Hoover",
+    "movieId": "mov_little_miss_sunshine",
+    "description": "A joyful young girl who shines simply by being herself.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0388"
+    ]
+  },
+  {
+    "id": "chr_239_the_narrator",
+    "name": "The Narrator",
+    "movieId": "mov_the_secret",
+    "description": "A reflective voice exploring optimism and intentional living.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0389",
+      "quo_0390"
+    ]
+  },
+  {
+    "id": "chr_240_bethany_hamilton",
+    "name": "Bethany Hamilton",
+    "movieId": "mov_soul_surfer",
+    "description": "A resilient surfer who returns to the waves with unbreakable spirit.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0391"
+    ]
+  },
+  {
+    "id": "chr_241_eddie_edwards",
+    "name": "Eddie Edwards",
+    "movieId": "mov_eddie_the_eagle",
+    "description": "An Olympic dreamer who shows that heartfelt effort is its own triumph.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0392",
+      "quo_0393"
+    ]
+  },
+  {
+    "id": "chr_242_katsumoto",
+    "name": "Katsumoto",
+    "movieId": "mov_the_last_samurai",
+    "description": "A noble samurai honoring tradition, discipline, and quiet reflection.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0394"
+    ]
+  },
+  {
+    "id": "chr_243_wladyslaw_szpilman",
+    "name": "Wladyslaw Szpilman",
+    "movieId": "mov_the_pianist",
+    "description": "A gifted musician whose love of art sustains hope through darkness.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0395",
+      "quo_0396"
+    ]
+  },
+  {
+    "id": "chr_244_evan_treborn",
+    "name": "Evan Treborn",
+    "movieId": "mov_the_butterfly_effect",
+    "description": "A young man discovering how deeply small choices ripple outward.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0397"
+    ]
+  },
+  {
+    "id": "chr_245_doraemon",
+    "name": "Doraemon",
+    "movieId": "mov_doraemon",
+    "description": "A kind robotic cat from the future who teaches that gadgets can't replace effort.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0398",
+      "quo_0399"
+    ]
+  },
+  {
+    "id": "chr_246_nobita_nobi",
+    "name": "Nobita Nobi",
+    "movieId": "mov_doraemon",
+    "description": "A clumsy yet big-hearted boy learning responsibility step by step.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0400"
+    ]
+  },
+  {
+    "id": "chr_247_shinnosuke_nohara",
+    "name": "Shinnosuke Nohara",
+    "movieId": "mov_shinchan",
+    "description": "A mischievous five-year-old whose honesty cuts straight to the heart.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0401",
+      "quo_0402"
+    ]
+  },
+  {
+    "id": "chr_248_tom_cat",
+    "name": "Tom Cat",
+    "movieId": "mov_tom_and_jerry",
+    "description": "A persistent cat who never stops trying no matter how wild the chase.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0403"
+    ]
+  },
+  {
+    "id": "chr_249_jerry_mouse",
+    "name": "Jerry Mouse",
+    "movieId": "mov_tom_and_jerry",
+    "description": "A quick-thinking mouse proving wit outsmarts brute force.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0404",
+      "quo_0405"
+    ]
+  },
+  {
+    "id": "chr_250_spongebob_squarepants",
+    "name": "SpongeBob SquarePants",
+    "movieId": "mov_spongebob_squarepants",
+    "description": "An endlessly cheerful sea sponge who brings enthusiasm to simple work.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0406"
+    ]
+  },
+  {
+    "id": "chr_251_patrick_star",
+    "name": "Patrick Star",
+    "movieId": "mov_spongebob_squarepants",
+    "description": "A loyal best friend whose simple heart values friendship first.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0407",
+      "quo_0408"
+    ]
+  },
+  {
+    "id": "chr_252_oggy",
+    "name": "Oggy",
+    "movieId": "mov_oggy_and_the_cockroaches",
+    "description": "A gentle blue cat who keeps his spirit resilient through daily chaos.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0409"
+    ]
+  },
+  {
+    "id": "chr_253_ben_tennyson",
+    "name": "Ben Tennyson",
+    "movieId": "mov_ben_10",
+    "description": "A resourceful kid who learns true heroism is character, not the watch.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0410",
+      "quo_0411"
+    ]
+  },
+  {
+    "id": "chr_254_grandpa_max",
+    "name": "Grandpa Max",
+    "movieId": "mov_ben_10",
+    "description": "A wise mentor guiding his grandchildren with calm experience.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0412"
+    ]
+  },
+  {
+    "id": "chr_255_ash_ketchum",
+    "name": "Ash Ketchum",
+    "movieId": "mov_pok_mon",
+    "description": "A determined trainer who treats every setback as a step toward mastery.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0413",
+      "quo_0414"
+    ]
+  },
+  {
+    "id": "chr_256_pikachu",
+    "name": "Pikachu",
+    "movieId": "mov_pok_mon",
+    "description": "A loyal electric partner whose bond with Ash sparks courage.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0415"
+    ]
+  },
+  {
+    "id": "chr_257_uncle_iroh",
+    "name": "Uncle Iroh",
+    "movieId": "mov_avatar_the_last_airbender",
+    "description": "A gentle tea-loving mentor whose wisdom turns pain into grace.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0416",
+      "quo_0417"
+    ]
+  },
+  {
+    "id": "chr_258_aang",
+    "name": "Aang",
+    "movieId": "mov_avatar_the_last_airbender",
+    "description": "A playful young Avatar who seeks peace without losing his compassion.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0418"
+    ]
+  },
+  {
+    "id": "chr_259_zuko",
+    "name": "Zuko",
+    "movieId": "mov_avatar_the_last_airbender",
+    "description": "A conflicted prince whose redemption proves anyone can choose a better path.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0419",
+      "quo_0420"
+    ]
+  },
+  {
+    "id": "chr_260_korra",
+    "name": "Korra",
+    "movieId": "mov_the_legend_of_korra",
+    "description": "A fearless Avatar who discovers true strength includes humility and healing.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0421"
+    ]
+  },
+  {
+    "id": "chr_261_finn_the_human",
+    "name": "Finn the Human",
+    "movieId": "mov_adventure_time",
+    "description": "A brave adventurer learning that growing up means caring deeply.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0422",
+      "quo_0423"
+    ]
+  },
+  {
+    "id": "chr_262_jake_the_dog",
+    "name": "Jake the Dog",
+    "movieId": "mov_adventure_time",
+    "description": "A laid-back brother whose wisdom reminds you not to rush.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0424"
+    ]
+  },
+  {
+    "id": "chr_263_phineas_flynn",
+    "name": "Phineas Flynn",
+    "movieId": "mov_phineas_and_ferb",
+    "description": "An inventive optimist who turns every ordinary day into possibility.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0425",
+      "quo_0426"
+    ]
+  },
+  {
+    "id": "chr_264_dipper_pines",
+    "name": "Dipper Pines",
+    "movieId": "mov_gravity_falls",
+    "description": "A curious mystery-solver learning courage alongside his twin.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0427"
+    ]
+  },
+  {
+    "id": "chr_265_mabel_pines",
+    "name": "Mabel Pines",
+    "movieId": "mov_gravity_falls",
+    "description": "A bright, creative sister whose kindness keeps everyone together.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0428",
+      "quo_0429"
+    ]
+  },
+  {
+    "id": "chr_266_gumball_watterson",
+    "name": "Gumball Watterson",
+    "movieId": "mov_the_amazing_world_of_gumball",
+    "description": "An imaginative kid who bounces back from every wild misadventure.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0430"
+    ]
+  },
+  {
+    "id": "chr_267_mordecai",
+    "name": "Mordecai",
+    "movieId": "mov_regular_show",
+    "description": "A laid-back friend learning accountability in everyday life.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0431",
+      "quo_0432"
+    ]
+  },
+  {
+    "id": "chr_268_grizz",
+    "name": "Grizz",
+    "movieId": "mov_we_bare_bears",
+    "description": "An enthusiastic older bear brother who brings everyone together.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0433"
+    ]
+  },
+  {
+    "id": "chr_269_ice_bear",
+    "name": "Ice Bear",
+    "movieId": "mov_we_bare_bears",
+    "description": "A calm, capable bear of few words and deep loyalty.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0434",
+      "quo_0435"
+    ]
+  },
+  {
+    "id": "chr_270_blossom",
+    "name": "Blossom",
+    "movieId": "mov_the_powerpuff_girls",
+    "description": "A thoughtful leader balancing intelligence with compassion.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0436"
+    ]
+  },
+  {
+    "id": "chr_271_dexter",
+    "name": "Dexter",
+    "movieId": "mov_dexter_s_laboratory",
+    "description": "A boy genius discovering that curiosity thrives with patience.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0437",
+      "quo_0438"
+    ]
+  },
+  {
+    "id": "chr_272_courage",
+    "name": "Courage",
+    "movieId": "mov_courage_the_cowardly_dog",
+    "description": "A fearful little dog who faces every monster out of pure love for his family.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0439"
+    ]
+  },
+  {
+    "id": "chr_273_scooby_doo",
+    "name": "Scooby-Doo",
+    "movieId": "mov_scooby_doo",
+    "description": "A lovable dog who proves even scared friends can solve big mysteries together.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0440",
+      "quo_0441"
+    ]
+  },
+  {
+    "id": "chr_274_bugs_bunny",
+    "name": "Bugs Bunny",
+    "movieId": "mov_looney_tunes",
+    "description": "A calm, quick-witted rabbit who stays cool under any pressure.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0442"
+    ]
+  },
+  {
+    "id": "chr_275_fred_flintstone",
+    "name": "Fred Flintstone",
+    "movieId": "mov_the_flintstones",
+    "description": "A spirited family man whose loyalty always shines through.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0443",
+      "quo_0444"
+    ]
+  },
+  {
+    "id": "chr_276_george_jetson",
+    "name": "George Jetson",
+    "movieId": "mov_the_jetsons",
+    "description": "A busy dad learning that human warmth matters in any century.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0445"
+    ]
+  },
+  {
+    "id": "chr_277_popeye",
+    "name": "Popeye",
+    "movieId": "mov_popeye",
+    "description": "A humble sailor who stands up for the weak with honest grit.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0446",
+      "quo_0447"
+    ]
+  },
+  {
+    "id": "chr_278_mr_bean",
+    "name": "Mr. Bean",
+    "movieId": "mov_mr_bean_the_animated_series",
+    "description": "An eccentric problem-solver who finds inventive joy in quiet moments.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0448"
+    ]
+  },
+  {
+    "id": "chr_279_baloo",
+    "name": "Baloo",
+    "movieId": "mov_the_jungle_book_animated_series",
+    "description": "A relaxed bear mentor who teaches the simple necessities of life.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0449",
+      "quo_0450"
+    ]
+  },
+  {
+    "id": "chr_280_tintin",
+    "name": "Tintin",
+    "movieId": "mov_the_adventures_of_tintin",
+    "description": "A principled young reporter whose curiosity uncovers truth worldwide.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0451"
+    ]
+  },
+  {
+    "id": "chr_281_ord",
+    "name": "Ord",
+    "movieId": "mov_dragon_tales",
+    "description": "A gentle blue dragon learning to face fears alongside friends.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0452",
+      "quo_0453"
+    ]
+  },
+  {
+    "id": "chr_282_johnny_bravo",
+    "name": "Johnny Bravo",
+    "movieId": "mov_johnny_bravo",
+    "description": "An endlessly confident character reminding us to laugh at ourselves.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0454"
+    ]
+  },
+  {
+    "id": "chr_283_edd",
+    "name": "Edd",
+    "movieId": "mov_ed_edd_n_eddy",
+    "description": "A thoughtful, polite inventor trying to keep his friends grounded.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0455",
+      "quo_0456"
+    ]
+  },
+  {
+    "id": "chr_284_kim_possible",
+    "name": "Kim Possible",
+    "movieId": "mov_kim_possible",
+    "description": "A resourceful hero proving balance and preparation make anything possible.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0457"
+    ]
+  },
+  {
+    "id": "chr_285_luz_noceda",
+    "name": "Luz Noceda",
+    "movieId": "mov_the_owl_house",
+    "description": "An imaginative teen who finds a home by embracing her true self.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0458",
+      "quo_0459"
+    ]
+  },
+  {
+    "id": "chr_286_hilda",
+    "name": "Hilda",
+    "movieId": "mov_hilda",
+    "description": "A fearless adventurer who approaches the unknown with curiosity and kindness.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0460"
+    ]
+  },
+  {
+    "id": "chr_287_bandit_heeler",
+    "name": "Bandit Heeler",
+    "movieId": "mov_bluey",
+    "description": "A playful, attentive dad who turns everyday games into life lessons.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0461",
+      "quo_0462"
+    ]
+  },
+  {
+    "id": "chr_288_bluey_heeler",
+    "name": "Bluey Heeler",
+    "movieId": "mov_bluey",
+    "description": "An imaginative pup learning empathy through joyful play.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0463"
+    ]
+  },
+  {
+    "id": "chr_289_samurai_jack",
+    "name": "Samurai Jack",
+    "movieId": "mov_samurai_jack",
+    "description": "A disciplined warrior whose quiet resolve never wavers on a long road.",
+    "imageReference": null,
+    "language": "English",
+    "relatedQuoteIds": [
+      "quo_0464",
+      "quo_0465"
+    ]
+  },
+  {
+    "id": "chr_290_naruto_uzumaki",
+    "name": "Naruto Uzumaki",
+    "movieId": "mov_naruto",
+    "description": "A spirited ninja who turns loneliness into unbreakable determination.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0466"
+    ]
+  },
+  {
+    "id": "chr_291_kakashi_hatake",
+    "name": "Kakashi Hatake",
+    "movieId": "mov_naruto",
+    "description": "A calm mentor who values teamwork above individual glory.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0467",
+      "quo_0468"
+    ]
+  },
+  {
+    "id": "chr_292_itachi_uchiha",
+    "name": "Itachi Uchiha",
+    "movieId": "mov_naruto_shippuden",
+    "description": "A tragic protector who carried silent burdens for peace.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0469"
+    ]
+  },
+  {
+    "id": "chr_293_jiraiya",
+    "name": "Jiraiya",
+    "movieId": "mov_naruto_shippuden",
+    "description": "A wise teacher who believed deeply in humanity's capacity for understanding.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0470",
+      "quo_0471"
+    ]
+  },
+  {
+    "id": "chr_294_monkey_d_luffy",
+    "name": "Monkey D. Luffy",
+    "movieId": "mov_one_piece",
+    "description": "A fearless captain whose loyalty and joy inspire his crew to chase impossible seas.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0472"
+    ]
+  },
+  {
+    "id": "chr_295_roronoa_zoro",
+    "name": "Roronoa Zoro",
+    "movieId": "mov_one_piece",
+    "description": "A disciplined swordsman whose dedication to his promise never bends.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0473",
+      "quo_0474"
+    ]
+  },
+  {
+    "id": "chr_296_tanjiro_kamado",
+    "name": "Tanjiro Kamado",
+    "movieId": "mov_demon_slayer",
+    "description": "A gentle-hearted swordsman whose empathy remains intact even in fierce battles.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0475"
+    ]
+  },
+  {
+    "id": "chr_297_kyojuro_rengoku",
+    "name": "Kyojuro Rengoku",
+    "movieId": "mov_demon_slayer",
+    "description": "A blazing pillar of courage who inspires others to set their hearts ablaze.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0476",
+      "quo_0477"
+    ]
+  },
+  {
+    "id": "chr_298_levi_ackerman",
+    "name": "Levi Ackerman",
+    "movieId": "mov_attack_on_titan",
+    "description": "A resolute captain who makes hard choices without regretting his duty.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0478"
+    ]
+  },
+  {
+    "id": "chr_299_armin_arlert",
+    "name": "Armin Arlert",
+    "movieId": "mov_attack_on_titan",
+    "description": "A thoughtful strategist who sees beyond walls through curiosity and hope.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0479",
+      "quo_0480"
+    ]
+  },
+  {
+    "id": "chr_300_l_lawliet",
+    "name": "L Lawliet",
+    "movieId": "mov_death_note",
+    "description": "A brilliant detective reminding us that unchecked power corrupts judgment.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0481"
+    ]
+  },
+  {
+    "id": "chr_301_yuji_itadori",
+    "name": "Yuji Itadori",
+    "movieId": "mov_jujutsu_kaisen",
+    "description": "A compassionate fighter determined to help people have a dignified life.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0482",
+      "quo_0483"
+    ]
+  },
+  {
+    "id": "chr_302_satoru_gojo",
+    "name": "Satoru Gojo",
+    "movieId": "mov_jujutsu_kaisen",
+    "description": "A confident mentor cultivating a stronger, kinder next generation.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0484"
+    ]
+  },
+  {
+    "id": "chr_303_izuku_midoriya",
+    "name": "Izuku Midoriya",
+    "movieId": "mov_my_hero_academia",
+    "description": "A devoted hero-in-training who earns his strength through heart and study.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0485",
+      "quo_0486"
+    ]
+  },
+  {
+    "id": "chr_304_all_might",
+    "name": "All Might",
+    "movieId": "mov_my_hero_academia",
+    "description": "A symbol of peace whose smile reassures others in dark moments.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0487"
+    ]
+  },
+  {
+    "id": "chr_305_gon_freecss",
+    "name": "Gon Freecss",
+    "movieId": "mov_hunter_x_hunter",
+    "description": "An earnest adventurer who discovers detours hold what we truly seek.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0488",
+      "quo_0489"
+    ]
+  },
+  {
+    "id": "chr_306_killua_zoldyck",
+    "name": "Killua Zoldyck",
+    "movieId": "mov_hunter_x_hunter",
+    "description": "A loyal friend breaking free from fear to choose his own path.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0490"
+    ]
+  },
+  {
+    "id": "chr_307_shoyo_hinata",
+    "name": "Shoyo Hinata",
+    "movieId": "mov_haikyuu",
+    "description": "A small spiker whose relentless leap proves height cannot measure heart.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0491",
+      "quo_0492"
+    ]
+  },
+  {
+    "id": "chr_308_tobio_kageyama",
+    "name": "Tobio Kageyama",
+    "movieId": "mov_haikyuu",
+    "description": "A gifted setter learning that trust elevates the whole team.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0493"
+    ]
+  },
+  {
+    "id": "chr_309_edward_elric",
+    "name": "Edward Elric",
+    "movieId": "mov_fullmetal_alchemist_brotherhood",
+    "description": "A resilient alchemist learning that human connection outweighs any formula.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0494",
+      "quo_0495"
+    ]
+  },
+  {
+    "id": "chr_310_alphonse_elric",
+    "name": "Alphonse Elric",
+    "movieId": "mov_fullmetal_alchemist_brotherhood",
+    "description": "A gentle soul whose patience keeps hope steady.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0496"
+    ]
+  },
+  {
+    "id": "chr_311_saitama",
+    "name": "Saitama",
+    "movieId": "mov_one_punch_man",
+    "description": "An ordinary hero who built extraordinary strength through daily consistency.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0497",
+      "quo_0498"
+    ]
+  },
+  {
+    "id": "chr_312_mumen_rider",
+    "name": "Mumen Rider",
+    "movieId": "mov_one_punch_man",
+    "description": "A humble cyclist who stands up for others regardless of odds.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0499"
+    ]
+  },
+  {
+    "id": "chr_313_thorfinn",
+    "name": "Thorfinn",
+    "movieId": "mov_vinland_saga",
+    "description": "A weary warrior who discovers true strength means having no enemies.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0500",
+      "quo_0501"
+    ]
+  },
+  {
+    "id": "chr_314_asta",
+    "name": "Asta",
+    "movieId": "mov_black_clover",
+    "description": "A magicless boy whose sheer refusal to quit inspires everyone around him.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0502"
+    ]
+  },
+  {
+    "id": "chr_315_ichigo_kurosaki",
+    "name": "Ichigo Kurosaki",
+    "movieId": "mov_bleach",
+    "description": "A protector who steps forward whenever those he loves are threatened.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0503",
+      "quo_0504"
+    ]
+  },
+  {
+    "id": "chr_316_goku",
+    "name": "Goku",
+    "movieId": "mov_dragon_ball_z",
+    "description": "A joyful martial artist who treats every rival as a chance to grow.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0505"
+    ]
+  },
+  {
+    "id": "chr_317_vegeta",
+    "name": "Vegeta",
+    "movieId": "mov_dragon_ball_z",
+    "description": "A proud warrior who learns love and discipline surpass raw pride.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0506",
+      "quo_0507"
+    ]
+  },
+  {
+    "id": "chr_318_whis",
+    "name": "Whis",
+    "movieId": "mov_dragon_ball_super",
+    "description": "A serene mentor teaching calm awareness beyond frantic effort.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0508"
+    ]
+  },
+  {
+    "id": "chr_319_ken_kaneki",
+    "name": "Ken Kaneki",
+    "movieId": "mov_tokyo_ghoul",
+    "description": "A gentle reader navigating two worlds to protect those he loves.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0509",
+      "quo_0510"
+    ]
+  },
+  {
+    "id": "chr_320_mitsuha_miyamizu",
+    "name": "Mitsuha Miyamizu",
+    "movieId": "mov_your_name",
+    "description": "A spirited young woman reaching across time to protect what she loves.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0511"
+    ]
+  },
+  {
+    "id": "chr_321_taki_tachibana",
+    "name": "Taki Tachibana",
+    "movieId": "mov_your_name",
+    "description": "A determined student refusing to let an unspoken bond fade.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0512",
+      "quo_0513"
+    ]
+  },
+  {
+    "id": "chr_322_shoya_ishida",
+    "name": "Shoya Ishida",
+    "movieId": "mov_a_silent_voice",
+    "description": "A remorseful young man learning to lift his eyes and seek forgiveness.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0514"
+    ]
+  },
+  {
+    "id": "chr_323_shoko_nishimiya",
+    "name": "Shoko Nishimiya",
+    "movieId": "mov_a_silent_voice",
+    "description": "A gentle soul whose quiet strength teaches compassion.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0515",
+      "quo_0516"
+    ]
+  },
+  {
+    "id": "chr_324_hodaka_morishima",
+    "name": "Hodaka Morishima",
+    "movieId": "mov_weathering_with_you",
+    "description": "A runaway youth finding light in human connection.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0517"
+    ]
+  },
+  {
+    "id": "chr_325_seita",
+    "name": "Seita",
+    "movieId": "mov_grave_of_the_fireflies",
+    "description": "A devoted brother holding onto tenderness in the hardest of times.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0518",
+      "quo_0519"
+    ]
+  },
+  {
+    "id": "chr_326_sakura_yamauchi",
+    "name": "Sakura Yamauchi",
+    "movieId": "mov_i_want_to_eat_your_pancreas",
+    "description": "A radiant spirit who teaches how to live every day meaningfully.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0520"
+    ]
+  },
+  {
+    "id": "chr_327_takaki_tono",
+    "name": "Takaki Tono",
+    "movieId": "mov_5_centimeters_per_second",
+    "description": "A reflective soul learning to let memory become gentle gratitude.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0521",
+      "quo_0522"
+    ]
+  },
+  {
+    "id": "chr_328_takao_akizuki",
+    "name": "Takao Akizuki",
+    "movieId": "mov_the_garden_of_words",
+    "description": "A young shoemaker finding patience and direction on rainy mornings.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0523"
+    ]
+  },
+  {
+    "id": "chr_329_violet_evergarden",
+    "name": "Violet Evergarden",
+    "movieId": "mov_violet_evergarden",
+    "description": "A former soldier learning the tender meaning of human words and love.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0524",
+      "quo_0525"
+    ]
+  },
+  {
+    "id": "chr_330_kousei_arima",
+    "name": "Kousei Arima",
+    "movieId": "mov_your_lie_in_april",
+    "description": "A quiet pianist rediscovering color in music and life.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0526"
+    ]
+  },
+  {
+    "id": "chr_331_kaori_miyazono",
+    "name": "Kaori Miyazono",
+    "movieId": "mov_your_lie_in_april",
+    "description": "A fearless violinist who inspires others to play from the heart.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0527",
+      "quo_0528"
+    ]
+  },
+  {
+    "id": "chr_332_satoru_fujinuma",
+    "name": "Satoru Fujinuma",
+    "movieId": "mov_erased",
+    "description": "A quiet artist given a second chance to protect a friend.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0529"
+    ]
+  },
+  {
+    "id": "chr_333_rintaro_okabe",
+    "name": "Rintaro Okabe",
+    "movieId": "mov_steins_gate",
+    "description": "An eccentric scientist whose devotion to his friends anchors him across timelines.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0530",
+      "quo_0531"
+    ]
+  },
+  {
+    "id": "chr_334_shigeo_kageyama",
+    "name": "Shigeo Kageyama",
+    "movieId": "mov_mob_psycho_100",
+    "description": "A gentle psychic who values kindness and personal effort over power.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0532"
+    ]
+  },
+  {
+    "id": "chr_335_reigen_arataka",
+    "name": "Reigen Arataka",
+    "movieId": "mov_mob_psycho_100",
+    "description": "A sharp mentor who reminds Mob that ordinary people are special too.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0533",
+      "quo_0534"
+    ]
+  },
+  {
+    "id": "chr_336_senku_ishigami",
+    "name": "Senku Ishigami",
+    "movieId": "mov_dr_stone",
+    "description": "A brilliant scientist rebuilding civilization step by step with patience.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0535"
+    ]
+  },
+  {
+    "id": "chr_337_anya_forger",
+    "name": "Anya Forger",
+    "movieId": "mov_spy_x_family",
+    "description": "A cheerful young telepath whose simple wish is a loving family.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0536",
+      "quo_0537"
+    ]
+  },
+  {
+    "id": "chr_338_loid_forger",
+    "name": "Loid Forger",
+    "movieId": "mov_spy_x_family",
+    "description": "A composed agent learning that real warmth can't be faked.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0538"
+    ]
+  },
+  {
+    "id": "chr_339_tohru_honda",
+    "name": "Tohru Honda",
+    "movieId": "mov_fruits_basket",
+    "description": "An endlessly gentle soul whose empathy melts generational wounds.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0539",
+      "quo_0540"
+    ]
+  },
+  {
+    "id": "chr_340_yoichi_isagi",
+    "name": "Yoichi Isagi",
+    "movieId": "mov_blue_lock",
+    "description": "An observant striker who adapts his vision to evolve on the pitch.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0541"
+    ]
+  },
+  {
+    "id": "chr_341_tetsuya_kuroko",
+    "name": "Tetsuya Kuroko",
+    "movieId": "mov_kuroko_s_basketball",
+    "description": "A quiet phantom sixth player proving teamwork multiplies talent.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0542",
+      "quo_0543"
+    ]
+  },
+  {
+    "id": "chr_342_hanamichi_sakuragi",
+    "name": "Hanamichi Sakuragi",
+    "movieId": "mov_slam_dunk",
+    "description": "A hot-headed beginner who falls in love with basketball through hard fundamentals.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0544"
+    ]
+  },
+  {
+    "id": "chr_343_ippo_makunouchi",
+    "name": "Ippo Makunouchi",
+    "movieId": "mov_hajime_no_ippo",
+    "description": "A polite, hardworking boxer discovering what it truly means to be strong.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0545",
+      "quo_0546"
+    ]
+  },
+  {
+    "id": "chr_344_lelouch_lamperouge",
+    "name": "Lelouch Lamperouge",
+    "movieId": "mov_code_geass",
+    "description": "A brilliant tactician learning the weight of every choice.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0547"
+    ]
+  },
+  {
+    "id": "chr_345_koro_sensei",
+    "name": "Koro-sensei",
+    "movieId": "mov_assassination_classroom",
+    "description": "An unforgettable teacher who nurtures every student's hidden gift.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0548",
+      "quo_0549"
+    ]
+  },
+  {
+    "id": "chr_346_mari_tamaki",
+    "name": "Mari Tamaki",
+    "movieId": "mov_a_place_further_than_the_universe",
+    "description": "A hesitant student taking one bold step toward Antarctica.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0550"
+    ]
+  },
+  {
+    "id": "chr_347_kyuta",
+    "name": "Kyuta",
+    "movieId": "mov_the_boy_and_the_beast",
+    "description": "A young apprentice discovering inner calm alongside an unlikely teacher.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0551",
+      "quo_0552"
+    ]
+  },
+  {
+    "id": "chr_348_hana",
+    "name": "Hana",
+    "movieId": "mov_wolf_children",
+    "description": "A resilient mother who raises her children with unwavering love and patience.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0553"
+    ]
+  },
+  {
+    "id": "chr_349_suzume_iwato",
+    "name": "Suzume Iwato",
+    "movieId": "mov_suzume",
+    "description": "A brave teenager learning to close doors of grief and step into tomorrow.",
+    "imageReference": null,
+    "language": "Japanese",
+    "relatedQuoteIds": [
+      "quo_0554",
+      "quo_0555"
+    ]
+  }
+]

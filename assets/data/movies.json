@@ -1,0 +1,4624 @@
+[
+  {
+    "id": "mov_kung_fu_panda",
+    "title": "Kung Fu Panda",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2008) exploring themes of martial arts, self-belief.",
+    "releaseYear": 2008,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "martial arts",
+      "self-belief"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kung_fu_panda_2",
+    "title": "Kung Fu Panda 2",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2011) exploring themes of inner peace, identity.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "inner peace",
+      "identity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kung_fu_panda_3",
+    "title": "Kung Fu Panda 3",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2016) exploring themes of mentorship, purpose.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "mentorship",
+      "purpose"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kung_fu_panda_4",
+    "title": "Kung Fu Panda 4",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2024) exploring themes of change, leadership.",
+    "releaseYear": 2024,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "change",
+      "leadership"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_big_hero_6",
+    "title": "Big Hero 6",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2014) exploring themes of grief, compassion, innovation.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "grief",
+      "compassion",
+      "innovation"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_lion_king",
+    "title": "The Lion King",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (1994) exploring themes of responsibility, courage.",
+    "releaseYear": 1994,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "responsibility",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_finding_nemo",
+    "title": "Finding Nemo",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2003) exploring themes of family, perseverance.",
+    "releaseYear": 2003,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "family",
+      "perseverance"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_finding_dory",
+    "title": "Finding Dory",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2016) exploring themes of memory, belonging.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "memory",
+      "belonging"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_inside_out",
+    "title": "Inside Out",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2015) exploring themes of emotions, growth.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "emotions",
+      "growth"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_inside_out_2",
+    "title": "Inside Out 2",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2024) exploring themes of anxiety, self-acceptance.",
+    "releaseYear": 2024,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "anxiety",
+      "self-acceptance"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_ratatouille",
+    "title": "Ratatouille",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2007) exploring themes of creativity, passion.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "creativity",
+      "passion"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_up",
+    "title": "Up",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2009) exploring themes of adventure, love.",
+    "releaseYear": 2009,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "adventure",
+      "love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_toy_story",
+    "title": "Toy Story",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (1995) exploring themes of friendship, loyalty.",
+    "releaseYear": 1995,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "friendship",
+      "loyalty"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_toy_story_2",
+    "title": "Toy Story 2",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (1999) exploring themes of purpose, friendship.",
+    "releaseYear": 1999,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "purpose",
+      "friendship"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_toy_story_3",
+    "title": "Toy Story 3",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2010) exploring themes of growing up, gratitude.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "growing up",
+      "gratitude"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_toy_story_4",
+    "title": "Toy Story 4",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2019) exploring themes of freedom, purpose.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "freedom",
+      "purpose"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_coco",
+    "title": "Coco",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2017) exploring themes of family, music, memory.",
+    "releaseYear": 2017,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "family",
+      "music",
+      "memory"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_soul",
+    "title": "Soul",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2020) exploring themes of mindfulness, life.",
+    "releaseYear": 2020,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "mindfulness",
+      "life"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_zootopia",
+    "title": "Zootopia",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2016) exploring themes of perseverance, justice.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "perseverance",
+      "justice"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_how_to_train_your_dragon",
+    "title": "How to Train Your Dragon",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2010) exploring themes of empathy, friendship.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "empathy",
+      "friendship"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_how_to_train_your_dragon_2",
+    "title": "How to Train Your Dragon 2",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2014) exploring themes of leadership, peace.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "leadership",
+      "peace"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_how_to_train_your_dragon_the_hidden_world",
+    "title": "How to Train Your Dragon: The Hidden World",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2019) exploring themes of letting go, love.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "letting go",
+      "love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_wall_e",
+    "title": "WALL-E",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2008) exploring themes of hope, stewardship.",
+    "releaseYear": 2008,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "hope",
+      "stewardship"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_cars",
+    "title": "Cars",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2006) exploring themes of humility, community.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "humility",
+      "community"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_cars_2",
+    "title": "Cars 2",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2011) exploring themes of friendship, authenticity.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "friendship",
+      "authenticity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_cars_3",
+    "title": "Cars 3",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2017) exploring themes of mentorship, legacy.",
+    "releaseYear": 2017,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "mentorship",
+      "legacy"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_monsters_inc",
+    "title": "Monsters, Inc.",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2001) exploring themes of kindness, courage.",
+    "releaseYear": 2001,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "kindness",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_monsters_university",
+    "title": "Monsters University",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2013) exploring themes of resilience, teamwork.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "resilience",
+      "teamwork"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_frozen",
+    "title": "Frozen",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2013) exploring themes of self-acceptance, sisterhood.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "self-acceptance",
+      "sisterhood"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_frozen_2",
+    "title": "Frozen 2",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2019) exploring themes of courage, truth.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "courage",
+      "truth"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_encanto",
+    "title": "Encanto",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2021) exploring themes of family, worth.",
+    "releaseYear": 2021,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "family",
+      "worth"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_incredibles",
+    "title": "The Incredibles",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2004) exploring themes of family, purpose.",
+    "releaseYear": 2004,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "family",
+      "purpose"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_incredibles_2",
+    "title": "Incredibles 2",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2018) exploring themes of balance, trust.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "balance",
+      "trust"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_moana",
+    "title": "Moana",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2016) exploring themes of courage, calling.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "courage",
+      "calling"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_brave",
+    "title": "Brave",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2012) exploring themes of courage, understanding.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "courage",
+      "understanding"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_luca",
+    "title": "Luca",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2021) exploring themes of friendship, wonder.",
+    "releaseYear": 2021,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "friendship",
+      "wonder"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_turning_red",
+    "title": "Turning Red",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2022) exploring themes of identity, emotions.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "identity",
+      "emotions"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_elemental",
+    "title": "Elemental",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2023) exploring themes of love, empathy.",
+    "releaseYear": 2023,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "love",
+      "empathy"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_onward",
+    "title": "Onward",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2020) exploring themes of brotherhood, gratitude.",
+    "releaseYear": 2020,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "brotherhood",
+      "gratitude"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_wreck_it_ralph",
+    "title": "Wreck-It Ralph",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2012) exploring themes of identity, kindness.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "identity",
+      "kindness"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_ralph_breaks_the_internet",
+    "title": "Ralph Breaks the Internet",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2018) exploring themes of friendship, growth.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "friendship",
+      "growth"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_good_dinosaur",
+    "title": "The Good Dinosaur",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2015) exploring themes of bravery, fear.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "bravery",
+      "fear"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_a_bug_s_life",
+    "title": "A Bug's Life",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (1998) exploring themes of community, creativity.",
+    "releaseYear": 1998,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "community",
+      "creativity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_despicable_me",
+    "title": "Despicable Me",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2010) exploring themes of family, change.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "family",
+      "change"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_despicable_me_2",
+    "title": "Despicable Me 2",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2013) exploring themes of love, loyalty.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "love",
+      "loyalty"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_despicable_me_3",
+    "title": "Despicable Me 3",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2017) exploring themes of family, humor.",
+    "releaseYear": 2017,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "family",
+      "humor"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_despicable_me_4",
+    "title": "Despicable Me 4",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2024) exploring themes of adaptability, family.",
+    "releaseYear": 2024,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "adaptability",
+      "family"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_minions",
+    "title": "Minions",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2015) exploring themes of teamwork, joy.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "teamwork",
+      "joy"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_croods",
+    "title": "The Croods",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2013) exploring themes of curiosity, family.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "curiosity",
+      "family"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_croods_a_new_age",
+    "title": "The Croods: A New Age",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2020) exploring themes of openness, community.",
+    "releaseYear": 2020,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "openness",
+      "community"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_megamind",
+    "title": "Megamind",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2010) exploring themes of destiny, choice.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "destiny",
+      "choice"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_rise_of_the_guardians",
+    "title": "Rise of the Guardians",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2012) exploring themes of hope, belief.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "hope",
+      "belief"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_madagascar",
+    "title": "Madagascar",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2005) exploring themes of friendship, adaptability.",
+    "releaseYear": 2005,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "friendship",
+      "adaptability"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_madagascar_escape_2_africa",
+    "title": "Madagascar: Escape 2 Africa",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2008) exploring themes of roots, identity.",
+    "releaseYear": 2008,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "roots",
+      "identity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_madagascar_3_europe_s_most_wanted",
+    "title": "Madagascar 3: Europe's Most Wanted",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2012) exploring themes of home, courage.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "home",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_bad_guys",
+    "title": "The Bad Guys",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2022) exploring themes of redemption, trust.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "redemption",
+      "trust"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_puss_in_boots",
+    "title": "Puss in Boots",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2011) exploring themes of honor, redemption.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "honor",
+      "redemption"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_puss_in_boots_the_last_wish",
+    "title": "Puss in Boots: The Last Wish",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2022) exploring themes of gratitude, life.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "gratitude",
+      "life"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_shrek",
+    "title": "Shrek",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2001) exploring themes of self-worth, layers.",
+    "releaseYear": 2001,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "self-worth",
+      "layers"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_shrek_2",
+    "title": "Shrek 2",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2004) exploring themes of authenticity, love.",
+    "releaseYear": 2004,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "authenticity",
+      "love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_shrek_the_third",
+    "title": "Shrek the Third",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2007) exploring themes of responsibility, confidence.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "responsibility",
+      "confidence"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_shrek_forever_after",
+    "title": "Shrek Forever After",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2010) exploring themes of gratitude, perspective.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "gratitude",
+      "perspective"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_wild_robot",
+    "title": "The Wild Robot",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2024) exploring themes of kindness, nature, motherhood.",
+    "releaseYear": 2024,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "kindness",
+      "nature",
+      "motherhood"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_spider_man_into_the_spider_verse",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2018) exploring themes of leap of faith, courage.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "leap of faith",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_spider_man_across_the_spider_verse",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2023) exploring themes of agency, destiny.",
+    "releaseYear": 2023,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "agency",
+      "destiny"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_lego_movie",
+    "title": "The Lego Movie",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2014) exploring themes of creativity, belief.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "creativity",
+      "belief"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_prince_of_egypt",
+    "title": "The Prince of Egypt",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (1998) exploring themes of faith, freedom.",
+    "releaseYear": 1998,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "faith",
+      "freedom"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_spirit_stallion_of_the_cimarron",
+    "title": "Spirit: Stallion of the Cimarron",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2002) exploring themes of freedom, resilience.",
+    "releaseYear": 2002,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "freedom",
+      "resilience"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_iron_giant",
+    "title": "The Iron Giant",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (1999) exploring themes of choice, compassion.",
+    "releaseYear": 1999,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "choice",
+      "compassion"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_secret_life_of_pets",
+    "title": "The Secret Life of Pets",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2016) exploring themes of loyalty, friendship.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "loyalty",
+      "friendship"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_sing",
+    "title": "Sing",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2016) exploring themes of dreams, courage.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "dreams",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_mitchells_vs_the_machines",
+    "title": "The Mitchells vs. the Machines",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2021) exploring themes of family, uniqueness.",
+    "releaseYear": 2021,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "family",
+      "uniqueness"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_coraline",
+    "title": "Coraline",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2009) exploring themes of bravery, gratitude.",
+    "releaseYear": 2009,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "bravery",
+      "gratitude"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kubo_and_the_two_strings",
+    "title": "Kubo and the Two Strings",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2016) exploring themes of memory, storytelling.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "memory",
+      "storytelling"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_nightmare_before_christmas",
+    "title": "The Nightmare Before Christmas",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (1993) exploring themes of authenticity, wonder.",
+    "releaseYear": 1993,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "authenticity",
+      "wonder"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_my_neighbor_totoro",
+    "title": "My Neighbor Totoro",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (1988) exploring themes of wonder, childhood.",
+    "releaseYear": 1988,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "wonder",
+      "childhood"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_spirited_away",
+    "title": "Spirited Away",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (2001) exploring themes of courage, identity.",
+    "releaseYear": 2001,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "courage",
+      "identity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_howl_s_moving_castle",
+    "title": "Howl's Moving Castle",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (2004) exploring themes of compassion, self-worth.",
+    "releaseYear": 2004,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "compassion",
+      "self-worth"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_princess_mononoke",
+    "title": "Princess Mononoke",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (1997) exploring themes of balance, empathy.",
+    "releaseYear": 1997,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "balance",
+      "empathy"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kiki_s_delivery_service",
+    "title": "Kiki's Delivery Service",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (1989) exploring themes of independence, creativity.",
+    "releaseYear": 1989,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "independence",
+      "creativity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_ponyo",
+    "title": "Ponyo",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (2008) exploring themes of joy, innocence.",
+    "releaseYear": 2008,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "joy",
+      "innocence"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_boy_and_the_heron",
+    "title": "The Boy and the Heron",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (2023) exploring themes of grief, renewal.",
+    "releaseYear": 2023,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "grief",
+      "renewal"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_tale_of_the_princess_kaguya",
+    "title": "The Tale of the Princess Kaguya",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (2013) exploring themes of freedom, simplicity.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "freedom",
+      "simplicity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_wind_rises",
+    "title": "The Wind Rises",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (2013) exploring themes of dreams, perseverance.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "dreams",
+      "perseverance"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_girl_who_leapt_through_time",
+    "title": "The Girl Who Leapt Through Time",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies",
+      "anime"
+    ],
+    "description": "A memorable animated movies film (2006) exploring themes of time, responsibility.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "time",
+      "responsibility"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_super_mario_bros_movie",
+    "title": "The Super Mario Bros. Movie",
+    "collection": "animated_movies",
+    "collections": [
+      "animated_movies"
+    ],
+    "description": "A memorable animated movies film (2023) exploring themes of brotherhood, perseverance.",
+    "releaseYear": 2023,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "brotherhood",
+      "perseverance"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_soorarai_pottru",
+    "title": "Soorarai Pottru",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2020) exploring themes of dreams, persistence.",
+    "releaseYear": 2020,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "dreams",
+      "persistence"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_jai_bhim",
+    "title": "Jai Bhim",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2021) exploring themes of justice, courage.",
+    "releaseYear": 2021,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "justice",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_anbe_sivam",
+    "title": "Anbe Sivam",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2003) exploring themes of humanity, compassion.",
+    "releaseYear": 2003,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "humanity",
+      "compassion"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_vaaranam_aayiram",
+    "title": "Vaaranam Aayiram",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2008) exploring themes of fatherhood, resilience.",
+    "releaseYear": 2008,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "fatherhood",
+      "resilience"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_nanban",
+    "title": "Nanban",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2012) exploring themes of friendship, learning.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "friendship",
+      "learning"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_96",
+    "title": "96",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2018) exploring themes of nostalgia, grace.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "nostalgia",
+      "grace"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_meiyazhagan",
+    "title": "Meiyazhagan",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2024) exploring themes of kindness, roots.",
+    "releaseYear": 2024,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "kindness",
+      "roots"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_thiruchitrambalam",
+    "title": "Thiruchitrambalam",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2022) exploring themes of friendship, healing.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "friendship",
+      "healing"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_good_night",
+    "title": "Good Night",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2023) exploring themes of love, acceptance.",
+    "releaseYear": 2023,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "love",
+      "acceptance"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_mozhi",
+    "title": "Mozhi",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2007) exploring themes of empathy, communication.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "empathy",
+      "communication"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_abhiyum_naanum",
+    "title": "Abhiyum Naanum",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2008) exploring themes of fatherhood, letting go.",
+    "releaseYear": 2008,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "fatherhood",
+      "letting go"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kadaisi_vivasayi",
+    "title": "Kadaisi Vivasayi",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2022) exploring themes of earth, simplicity.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "earth",
+      "simplicity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_deiva_thirumagal",
+    "title": "Deiva Thirumagal",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2011) exploring themes of love, innocence.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "love",
+      "innocence"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_pasanga",
+    "title": "Pasanga",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2009) exploring themes of childhood, growth.",
+    "releaseYear": 2009,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "childhood",
+      "growth"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_pasanga_2",
+    "title": "Pasanga 2",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2015) exploring themes of understanding, parenting.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "understanding",
+      "parenting"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_peranbu",
+    "title": "Peranbu",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2019) exploring themes of patience, parenthood.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "patience",
+      "parenthood"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_thanga_meenkal",
+    "title": "Thanga Meenkal",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2013) exploring themes of worth, love.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "worth",
+      "love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kattradhu_thamizh",
+    "title": "Kattradhu Thamizh",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2007) exploring themes of language, identity.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "language",
+      "identity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_autograph",
+    "title": "Autograph",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2004) exploring themes of memories, gratitude.",
+    "releaseYear": 2004,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "memories",
+      "gratitude"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_rhythm",
+    "title": "Rhythm",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2000) exploring themes of healing, companionship.",
+    "releaseYear": 2000,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "healing",
+      "companionship"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_mouna_ragam",
+    "title": "Mouna Ragam",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (1986) exploring themes of understanding, love.",
+    "releaseYear": 1986,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "understanding",
+      "love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_alaipayuthey",
+    "title": "Alaipayuthey",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2000) exploring themes of love, maturity.",
+    "releaseYear": 2000,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "love",
+      "maturity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_vinnaithaandi_varuvaayaa",
+    "title": "Vinnaithaandi Varuvaayaa",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2010) exploring themes of passion, art.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "passion",
+      "art"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_sillunu_oru_kaadhal",
+    "title": "Sillunu Oru Kaadhal",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2006) exploring themes of trust, love.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "trust",
+      "love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_ok_kanmani",
+    "title": "OK Kanmani",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2015) exploring themes of companionship, modern love.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "companionship",
+      "modern love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_raja_rani",
+    "title": "Raja Rani",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2013) exploring themes of second chances, healing.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "second chances",
+      "healing"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_mersal",
+    "title": "Mersal",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2017) exploring themes of service, compassion.",
+    "releaseYear": 2017,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "service",
+      "compassion"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_enthiran",
+    "title": "Enthiran",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2010) exploring themes of science, ethics.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "science",
+      "ethics"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_sivaji",
+    "title": "Sivaji",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2007) exploring themes of resilience, vision.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "resilience",
+      "vision"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_anniyan",
+    "title": "Anniyan",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2005) exploring themes of integrity, civic duty.",
+    "releaseYear": 2005,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "integrity",
+      "civic duty"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_ghajini",
+    "title": "Ghajini",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2005) exploring themes of memory, love.",
+    "releaseYear": 2005,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "memory",
+      "love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_thuppakki",
+    "title": "Thuppakki",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2012) exploring themes of strategy, duty.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "strategy",
+      "duty"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kaththi",
+    "title": "Kaththi",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2014) exploring themes of farmers, justice.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "farmers",
+      "justice"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_master",
+    "title": "Master",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2021) exploring themes of redemption, mentorship.",
+    "releaseYear": 2021,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "redemption",
+      "mentorship"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_vikram",
+    "title": "Vikram",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2022) exploring themes of duty, resolve.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "duty",
+      "resolve"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kaithi",
+    "title": "Kaithi",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2019) exploring themes of fatherhood, courage.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "fatherhood",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_maanagaram",
+    "title": "Maanagaram",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2017) exploring themes of kindness, city life.",
+    "releaseYear": 2017,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "kindness",
+      "city life"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_mahaan",
+    "title": "Mahaan",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2022) exploring themes of freedom, choice.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "freedom",
+      "choice"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_don",
+    "title": "Don",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2022) exploring themes of passion, fatherhood.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "passion",
+      "fatherhood"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_doctor",
+    "title": "Doctor",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2021) exploring themes of calm, teamwork.",
+    "releaseYear": 2021,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "calm",
+      "teamwork"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_vip",
+    "title": "VIP",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2014) exploring themes of perseverance, dignity.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "perseverance",
+      "dignity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_maara",
+    "title": "Maara",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2021) exploring themes of art, wonder.",
+    "releaseYear": 2021,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "art",
+      "wonder"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kannathil_muthamittal",
+    "title": "Kannathil Muthamittal",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2002) exploring themes of love, peace.",
+    "releaseYear": 2002,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "love",
+      "peace"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_papanasam",
+    "title": "Papanasam",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2015) exploring themes of family, devotion.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "family",
+      "devotion"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_visaranai",
+    "title": "Visaranai",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2015) exploring themes of truth, rights.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "truth",
+      "rights"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_mandela",
+    "title": "Mandela",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2021) exploring themes of democracy, dignity.",
+    "releaseYear": 2021,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "democracy",
+      "dignity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_maamannan",
+    "title": "Maamannan",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2023) exploring themes of equality, self-respect.",
+    "releaseYear": 2023,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "equality",
+      "self-respect"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_parking",
+    "title": "Parking",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2023) exploring themes of humility, patience.",
+    "releaseYear": 2023,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "humility",
+      "patience"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_lubber_pandhu",
+    "title": "Lubber Pandhu",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2024) exploring themes of sportsmanship, respect.",
+    "releaseYear": 2024,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "sportsmanship",
+      "respect"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_amaran",
+    "title": "Amaran",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2024) exploring themes of valor, love.",
+    "releaseYear": 2024,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "valor",
+      "love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_tourist_family",
+    "title": "Tourist Family",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2025) exploring themes of community, warmth.",
+    "releaseYear": 2025,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "community",
+      "warmth"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_kadaikutty_singam",
+    "title": "Kadaikutty Singam",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2018) exploring themes of family, farming.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "family",
+      "farming"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_namma_veettu_pillai",
+    "title": "Namma Veettu Pillai",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2019) exploring themes of family, forgiveness.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "family",
+      "forgiveness"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_thozha",
+    "title": "Thozha",
+    "collection": "tamil_cinema",
+    "collections": [
+      "tamil_cinema"
+    ],
+    "description": "A memorable tamil cinema film (2016) exploring themes of friendship, joy.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "Bilingual",
+    "tags": [
+      "friendship",
+      "joy"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_pursuit_of_happyness",
+    "title": "The Pursuit of Happyness",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2006) exploring themes of perseverance, fatherhood.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "perseverance",
+      "fatherhood"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_forrest_gump",
+    "title": "Forrest Gump",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1994) exploring themes of kindness, simplicity.",
+    "releaseYear": 1994,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "kindness",
+      "simplicity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_rocky",
+    "title": "Rocky",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1976) exploring themes of grit, heart.",
+    "releaseYear": 1976,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "grit",
+      "heart"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_shawshank_redemption",
+    "title": "The Shawshank Redemption",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1994) exploring themes of hope, patience.",
+    "releaseYear": 1994,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "hope",
+      "patience"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_interstellar",
+    "title": "Interstellar",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2014) exploring themes of love, exploration.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "love",
+      "exploration"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_dead_poets_society",
+    "title": "Dead Poets Society",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1989) exploring themes of seize the day, poetry.",
+    "releaseYear": 1989,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "seize the day",
+      "poetry"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_intern",
+    "title": "The Intern",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2015) exploring themes of wisdom, kindness.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "wisdom",
+      "kindness"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_good_will_hunting",
+    "title": "Good Will Hunting",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1997) exploring themes of healing, potential.",
+    "releaseYear": 1997,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "healing",
+      "potential"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_green_mile",
+    "title": "The Green Mile",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1999) exploring themes of compassion, humanity.",
+    "releaseYear": 1999,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "compassion",
+      "humanity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_secret_life_of_walter_mitty",
+    "title": "The Secret Life of Walter Mitty",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2013) exploring themes of courage, adventure.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "courage",
+      "adventure"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_martian",
+    "title": "The Martian",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2015) exploring themes of problem solving, optimism.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "problem solving",
+      "optimism"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_truman_show",
+    "title": "The Truman Show",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1998) exploring themes of truth, freedom.",
+    "releaseYear": 1998,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "truth",
+      "freedom"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_bucket_list",
+    "title": "The Bucket List",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2007) exploring themes of joy, friendship.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "joy",
+      "friendship"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_social_network",
+    "title": "The Social Network",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2010) exploring themes of ambition, consequences.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "ambition",
+      "consequences"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_blind_side",
+    "title": "The Blind Side",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2009) exploring themes of belonging, potential.",
+    "releaseYear": 2009,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "belonging",
+      "potential"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_a_beautiful_mind",
+    "title": "A Beautiful Mind",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2001) exploring themes of resilience, love.",
+    "releaseYear": 2001,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "resilience",
+      "love"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_october_sky",
+    "title": "October Sky",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1999) exploring themes of dreams, science.",
+    "releaseYear": 1999,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "dreams",
+      "science"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_coach_carter",
+    "title": "Coach Carter",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2005) exploring themes of discipline, education.",
+    "releaseYear": 2005,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "discipline",
+      "education"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_remember_the_titans",
+    "title": "Remember the Titans",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2000) exploring themes of unity, leadership.",
+    "releaseYear": 2000,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "unity",
+      "leadership"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_king_s_speech",
+    "title": "The King's Speech",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2010) exploring themes of courage, voice.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "courage",
+      "voice"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_theory_of_everything",
+    "title": "The Theory of Everything",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2014) exploring themes of curiosity, hope.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "curiosity",
+      "hope"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_life_of_pi",
+    "title": "Life of Pi",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2012) exploring themes of faith, survival.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "faith",
+      "survival"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_cast_away",
+    "title": "Cast Away",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2000) exploring themes of endurance, perspective.",
+    "releaseYear": 2000,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "endurance",
+      "perspective"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_terminal",
+    "title": "The Terminal",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2004) exploring themes of patience, kindness.",
+    "releaseYear": 2004,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "patience",
+      "kindness"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_greatest_showman",
+    "title": "The Greatest Showman",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2017) exploring themes of inclusion, dreams.",
+    "releaseYear": 2017,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "inclusion",
+      "dreams"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_imitation_game",
+    "title": "The Imitation Game",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2014) exploring themes of brilliance, courage.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "brilliance",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_moneyball",
+    "title": "Moneyball",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2011) exploring themes of innovation, conviction.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "innovation",
+      "conviction"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_12th_fail",
+    "title": "12th Fail",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2023) exploring themes of perseverance, integrity.",
+    "releaseYear": 2023,
+    "posterReference": null,
+    "language": "Hindi",
+    "tags": [
+      "perseverance",
+      "integrity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_whiplash",
+    "title": "Whiplash",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2014) exploring themes of discipline, passion.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "discipline",
+      "passion"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_founder",
+    "title": "The Founder",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2016) exploring themes of persistence, ethics.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "persistence",
+      "ethics"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_devil_wears_prada",
+    "title": "The Devil Wears Prada",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2006) exploring themes of integrity, growth.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "integrity",
+      "growth"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_jerry_maguire",
+    "title": "Jerry Maguire",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1996) exploring themes of purpose, loyalty.",
+    "releaseYear": 1996,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "purpose",
+      "loyalty"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_yes_man",
+    "title": "Yes Man",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2008) exploring themes of openness, joy.",
+    "releaseYear": 2008,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "openness",
+      "joy"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_click",
+    "title": "Click",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2006) exploring themes of presence, family.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "presence",
+      "family"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_big_fish",
+    "title": "Big Fish",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2003) exploring themes of storytelling, fatherhood.",
+    "releaseYear": 2003,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "storytelling",
+      "fatherhood"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_intouchables",
+    "title": "The Intouchables",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2011) exploring themes of friendship, dignity.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "French",
+    "tags": [
+      "friendship",
+      "dignity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_wonder",
+    "title": "Wonder",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2017) exploring themes of kindness, courage.",
+    "releaseYear": 2017,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "kindness",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_karate_kid",
+    "title": "The Karate Kid",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (1984) exploring themes of discipline, balance.",
+    "releaseYear": 1984,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "discipline",
+      "balance"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_freedom_writers",
+    "title": "Freedom Writers",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2007) exploring themes of education, voice.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "education",
+      "voice"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_hidden_figures",
+    "title": "Hidden Figures",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2016) exploring themes of brilliance, courage.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "brilliance",
+      "courage"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_boy_who_harnessed_the_wind",
+    "title": "The Boy Who Harnessed the Wind",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2019) exploring themes of ingenuity, hope.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "ingenuity",
+      "hope"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_peanut_butter_falcon",
+    "title": "The Peanut Butter Falcon",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2019) exploring themes of friendship, freedom.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "friendship",
+      "freedom"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_way_way_back",
+    "title": "The Way Way Back",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2013) exploring themes of confidence, mentorship.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "confidence",
+      "mentorship"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_about_time",
+    "title": "About Time",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2013) exploring themes of gratitude, present.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "gratitude",
+      "present"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_age_of_adaline",
+    "title": "The Age of Adaline",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2015) exploring themes of love, time.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "love",
+      "time"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_curious_case_of_benjamin_button",
+    "title": "The Curious Case of Benjamin Button",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2008) exploring themes of time, grace.",
+    "releaseYear": 2008,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "time",
+      "grace"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_perks_of_being_a_wallflower",
+    "title": "The Perks of Being a Wallflower",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2012) exploring themes of belonging, healing.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "belonging",
+      "healing"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_little_miss_sunshine",
+    "title": "Little Miss Sunshine",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2006) exploring themes of family, authenticity.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "family",
+      "authenticity"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_secret",
+    "title": "The Secret",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2006) exploring themes of mindset, gratitude.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "mindset",
+      "gratitude"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_soul_surfer",
+    "title": "Soul Surfer",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2011) exploring themes of courage, faith.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "courage",
+      "faith"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_eddie_the_eagle",
+    "title": "Eddie the Eagle",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2016) exploring themes of joy, persistence.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "joy",
+      "persistence"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_last_samurai",
+    "title": "The Last Samurai",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2003) exploring themes of honor, mindfulness.",
+    "releaseYear": 2003,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "honor",
+      "mindfulness"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_pianist",
+    "title": "The Pianist",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2002) exploring themes of art, survival.",
+    "releaseYear": 2002,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "art",
+      "survival"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_butterfly_effect",
+    "title": "The Butterfly Effect",
+    "collection": "hollywood",
+    "collections": [
+      "hollywood"
+    ],
+    "description": "A memorable hollywood film (2004) exploring themes of choices, reflection.",
+    "releaseYear": 2004,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "choices",
+      "reflection"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_doraemon",
+    "title": "Doraemon",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1979) exploring themes of friendship, imagination.",
+    "releaseYear": 1979,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "friendship",
+      "imagination"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_shinchan",
+    "title": "Shinchan",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1992) exploring themes of humor, family.",
+    "releaseYear": 1992,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "humor",
+      "family"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_tom_and_jerry",
+    "title": "Tom and Jerry",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1940) exploring themes of resilience, wit.",
+    "releaseYear": 1940,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "resilience",
+      "wit"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_spongebob_squarepants",
+    "title": "SpongeBob SquarePants",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1999) exploring themes of optimism, joy.",
+    "releaseYear": 1999,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "optimism",
+      "joy"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_oggy_and_the_cockroaches",
+    "title": "Oggy and the Cockroaches",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1998) exploring themes of patience, humor.",
+    "releaseYear": 1998,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "patience",
+      "humor"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_ben_10",
+    "title": "Ben 10",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2005) exploring themes of responsibility, heroism.",
+    "releaseYear": 2005,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "responsibility",
+      "heroism"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_pok_mon",
+    "title": "Pokémon",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons",
+      "anime"
+    ],
+    "description": "A memorable cartoons series (1997) exploring themes of friendship, dreams.",
+    "releaseYear": 1997,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "friendship",
+      "dreams"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_avatar_the_last_airbender",
+    "title": "Avatar: The Last Airbender",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2005) exploring themes of wisdom, peace, growth.",
+    "releaseYear": 2005,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "wisdom",
+      "peace",
+      "growth"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_the_legend_of_korra",
+    "title": "The Legend of Korra",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2012) exploring themes of resilience, balance.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "resilience",
+      "balance"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_adventure_time",
+    "title": "Adventure Time",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2010) exploring themes of growth, friendship.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "growth",
+      "friendship"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_phineas_and_ferb",
+    "title": "Phineas and Ferb",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2007) exploring themes of creativity, summer.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "creativity",
+      "summer"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_gravity_falls",
+    "title": "Gravity Falls",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2012) exploring themes of curiosity, family.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "curiosity",
+      "family"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_the_amazing_world_of_gumball",
+    "title": "The Amazing World of Gumball",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2011) exploring themes of imagination, family.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "imagination",
+      "family"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_regular_show",
+    "title": "Regular Show",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2010) exploring themes of friendship, work.",
+    "releaseYear": 2010,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "friendship",
+      "work"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_we_bare_bears",
+    "title": "We Bare Bears",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2015) exploring themes of brotherhood, belonging.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "brotherhood",
+      "belonging"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_the_powerpuff_girls",
+    "title": "The Powerpuff Girls",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1998) exploring themes of teamwork, courage.",
+    "releaseYear": 1998,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "teamwork",
+      "courage"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_dexter_s_laboratory",
+    "title": "Dexter's Laboratory",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1996) exploring themes of curiosity, science.",
+    "releaseYear": 1996,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "curiosity",
+      "science"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_courage_the_cowardly_dog",
+    "title": "Courage the Cowardly Dog",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1999) exploring themes of bravery, love.",
+    "releaseYear": 1999,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "bravery",
+      "love"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_scooby_doo",
+    "title": "Scooby-Doo",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1969) exploring themes of teamwork, courage.",
+    "releaseYear": 1969,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "teamwork",
+      "courage"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_looney_tunes",
+    "title": "Looney Tunes",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1930) exploring themes of wit, confidence.",
+    "releaseYear": 1930,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "wit",
+      "confidence"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_the_flintstones",
+    "title": "The Flintstones",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1960) exploring themes of family, humor.",
+    "releaseYear": 1960,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "family",
+      "humor"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_the_jetsons",
+    "title": "The Jetsons",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1962) exploring themes of future, family.",
+    "releaseYear": 1962,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "future",
+      "family"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_popeye",
+    "title": "Popeye",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1933) exploring themes of integrity, strength.",
+    "releaseYear": 1933,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "integrity",
+      "strength"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_mr_bean_the_animated_series",
+    "title": "Mr. Bean: The Animated Series",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2002) exploring themes of creativity, humor.",
+    "releaseYear": 2002,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "creativity",
+      "humor"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_the_jungle_book_animated_series",
+    "title": "The Jungle Book: Animated Series",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1989) exploring themes of nature, wisdom.",
+    "releaseYear": 1989,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "nature",
+      "wisdom"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_the_adventures_of_tintin",
+    "title": "The Adventures of Tintin",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1991) exploring themes of curiosity, justice.",
+    "releaseYear": 1991,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "curiosity",
+      "justice"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_dragon_tales",
+    "title": "Dragon Tales",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1999) exploring themes of encouragement, childhood.",
+    "releaseYear": 1999,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "encouragement",
+      "childhood"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_johnny_bravo",
+    "title": "Johnny Bravo",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1997) exploring themes of confidence, humor.",
+    "releaseYear": 1997,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "confidence",
+      "humor"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_ed_edd_n_eddy",
+    "title": "Ed, Edd n Eddy",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (1999) exploring themes of friendship, imagination.",
+    "releaseYear": 1999,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "friendship",
+      "imagination"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_kim_possible",
+    "title": "Kim Possible",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2002) exploring themes of capability, teamwork.",
+    "releaseYear": 2002,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "capability",
+      "teamwork"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_the_owl_house",
+    "title": "The Owl House",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2020) exploring themes of belonging, creativity.",
+    "releaseYear": 2020,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "belonging",
+      "creativity"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_hilda",
+    "title": "Hilda",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2018) exploring themes of wonder, empathy.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "wonder",
+      "empathy"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_bluey",
+    "title": "Bluey",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2018) exploring themes of play, family.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "play",
+      "family"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_samurai_jack",
+    "title": "Samurai Jack",
+    "collection": "cartoons",
+    "collections": [
+      "cartoons"
+    ],
+    "description": "A memorable cartoons series (2001) exploring themes of discipline, honor.",
+    "releaseYear": 2001,
+    "posterReference": null,
+    "language": "English",
+    "tags": [
+      "discipline",
+      "honor"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_naruto",
+    "title": "Naruto",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2002) exploring themes of perseverance, belonging.",
+    "releaseYear": 2002,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "perseverance",
+      "belonging"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_naruto_shippuden",
+    "title": "Naruto Shippuden",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2007) exploring themes of peace, bonds.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "peace",
+      "bonds"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_one_piece",
+    "title": "One Piece",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (1999) exploring themes of dreams, freedom.",
+    "releaseYear": 1999,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "dreams",
+      "freedom"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_demon_slayer",
+    "title": "Demon Slayer",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2019) exploring themes of compassion, effort.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "compassion",
+      "effort"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_attack_on_titan",
+    "title": "Attack on Titan",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2013) exploring themes of courage, freedom.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "courage",
+      "freedom"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_death_note",
+    "title": "Death Note",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2006) exploring themes of justice, hubris.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "justice",
+      "hubris"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_jujutsu_kaisen",
+    "title": "Jujutsu Kaisen",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2020) exploring themes of purpose, courage.",
+    "releaseYear": 2020,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "purpose",
+      "courage"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_my_hero_academia",
+    "title": "My Hero Academia",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2016) exploring themes of heroism, effort.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "heroism",
+      "effort"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_hunter_x_hunter",
+    "title": "Hunter x Hunter",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2011) exploring themes of friendship, journey.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "friendship",
+      "journey"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_haikyuu",
+    "title": "Haikyuu!!",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2014) exploring themes of teamwork, growth.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "teamwork",
+      "growth"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_fullmetal_alchemist_brotherhood",
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2009) exploring themes of sacrifice, perseverance.",
+    "releaseYear": 2009,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "sacrifice",
+      "perseverance"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_one_punch_man",
+    "title": "One Punch Man",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2015) exploring themes of discipline, humility.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "discipline",
+      "humility"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_vinland_saga",
+    "title": "Vinland Saga",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2019) exploring themes of peace, redemption.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "peace",
+      "redemption"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_black_clover",
+    "title": "Black Clover",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2017) exploring themes of grit, rivalry.",
+    "releaseYear": 2017,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "grit",
+      "rivalry"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_bleach",
+    "title": "Bleach",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2004) exploring themes of protection, courage.",
+    "releaseYear": 2004,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "protection",
+      "courage"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_dragon_ball_z",
+    "title": "Dragon Ball Z",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (1989) exploring themes of growth, effort.",
+    "releaseYear": 1989,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "growth",
+      "effort"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_dragon_ball_super",
+    "title": "Dragon Ball Super",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2015) exploring themes of limits, mastery.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "limits",
+      "mastery"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_tokyo_ghoul",
+    "title": "Tokyo Ghoul",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2014) exploring themes of empathy, identity.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "empathy",
+      "identity"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_your_name",
+    "title": "Your Name",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (2016) exploring themes of connection, memory.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "connection",
+      "memory"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_a_silent_voice",
+    "title": "A Silent Voice",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (2016) exploring themes of forgiveness, empathy.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "forgiveness",
+      "empathy"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_weathering_with_you",
+    "title": "Weathering With You",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (2019) exploring themes of choice, hope.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "choice",
+      "hope"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_grave_of_the_fireflies",
+    "title": "Grave of the Fireflies",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (1988) exploring themes of compassion, peace.",
+    "releaseYear": 1988,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "compassion",
+      "peace"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_i_want_to_eat_your_pancreas",
+    "title": "I Want to Eat Your Pancreas",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (2018) exploring themes of present, connection.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "present",
+      "connection"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_5_centimeters_per_second",
+    "title": "5 Centimeters per Second",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (2007) exploring themes of distance, acceptance.",
+    "releaseYear": 2007,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "distance",
+      "acceptance"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_the_garden_of_words",
+    "title": "The Garden of Words",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (2013) exploring themes of solitude, craft.",
+    "releaseYear": 2013,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "solitude",
+      "craft"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_violet_evergarden",
+    "title": "Violet Evergarden",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2018) exploring themes of healing, empathy.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "healing",
+      "empathy"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_your_lie_in_april",
+    "title": "Your Lie in April",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2014) exploring themes of music, courage.",
+    "releaseYear": 2014,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "music",
+      "courage"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_erased",
+    "title": "Erased",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2016) exploring themes of courage, care.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "courage",
+      "care"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_steins_gate",
+    "title": "Steins;Gate",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2011) exploring themes of loyalty, persistence.",
+    "releaseYear": 2011,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "loyalty",
+      "persistence"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_mob_psycho_100",
+    "title": "Mob Psycho 100",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2016) exploring themes of humility, self-growth.",
+    "releaseYear": 2016,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "humility",
+      "self-growth"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_dr_stone",
+    "title": "Dr. Stone",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2019) exploring themes of science, curiosity.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "science",
+      "curiosity"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_spy_x_family",
+    "title": "Spy x Family",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2022) exploring themes of family, warmth.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "family",
+      "warmth"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_fruits_basket",
+    "title": "Fruits Basket",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2019) exploring themes of kindness, healing.",
+    "releaseYear": 2019,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "kindness",
+      "healing"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_blue_lock",
+    "title": "Blue Lock",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2022) exploring themes of ambition, confidence.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "ambition",
+      "confidence"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_kuroko_s_basketball",
+    "title": "Kuroko's Basketball",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2012) exploring themes of teamwork, trust.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "teamwork",
+      "trust"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_slam_dunk",
+    "title": "Slam Dunk",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (1993) exploring themes of fundamentals, grit.",
+    "releaseYear": 1993,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "fundamentals",
+      "grit"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_hajime_no_ippo",
+    "title": "Hajime no Ippo",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2000) exploring themes of discipline, courage.",
+    "releaseYear": 2000,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "discipline",
+      "courage"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_code_geass",
+    "title": "Code Geass",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2006) exploring themes of strategy, conviction.",
+    "releaseYear": 2006,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "strategy",
+      "conviction"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_assassination_classroom",
+    "title": "Assassination Classroom",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2015) exploring themes of mentorship, potential.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "mentorship",
+      "potential"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_a_place_further_than_the_universe",
+    "title": "A Place Further Than the Universe",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime series (2018) exploring themes of youth, adventure.",
+    "releaseYear": 2018,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "youth",
+      "adventure"
+    ],
+    "isSeries": true
+  },
+  {
+    "id": "mov_the_boy_and_the_beast",
+    "title": "The Boy and the Beast",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (2015) exploring themes of mentorship, strength.",
+    "releaseYear": 2015,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "mentorship",
+      "strength"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_wolf_children",
+    "title": "Wolf Children",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (2012) exploring themes of motherhood, choice.",
+    "releaseYear": 2012,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "motherhood",
+      "choice"
+    ],
+    "isSeries": false
+  },
+  {
+    "id": "mov_suzume",
+    "title": "Suzume",
+    "collection": "anime",
+    "collections": [
+      "anime"
+    ],
+    "description": "A memorable anime film (2022) exploring themes of healing, hope.",
+    "releaseYear": 2022,
+    "posterReference": null,
+    "language": "Japanese",
+    "tags": [
+      "healing",
+      "hope"
+    ],
+    "isSeries": false
+  }
+]

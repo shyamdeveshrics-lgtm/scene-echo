@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="seTealGold" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F5C5C"/>
+      <stop offset="65%" stop-color="#177A7A"/>
+      <stop offset="100%" stop-color="#C69749"/>
+    </linearGradient>
+    <linearGradient id="seGold" x1="40" y1="40" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFB871"/>
+      <stop offset="100%" stop-color="#B88332"/>
+    </linearGradient>
+  </defs>
+  <!-- Film frame outer rounded card -->
+  <rect x="14" y="18" width="100" height="82" rx="18" stroke="url(#seTealGold)" stroke-width="6" fill="none"/>
+  <!-- Speech bubble tail from film frame -->
+  <path d="M38 100 L30 116 L54 100" stroke="url(#seTealGold)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Left & right subtle film sprocket slots -->
+  <rect x="22" y="34" width="6" height="9" rx="2.5" fill="#C69749"/>
+  <rect x="22" y="54" width="6" height="9" rx="2.5" fill="#C69749"/>
+  <rect x="22" y="74" width="6" height="9" rx="2.5" fill="#C69749"/>
+  <rect x="100" y="34" width="6" height="9" rx="2.5" fill="#C69749"/>
+  <rect x="100" y="54" width="6" height="9" rx="2.5" fill="#C69749"/>
+  <rect x="100" y="74" width="6" height="9" rx="2.5" fill="#C69749"/>
+  <!-- Central voice dot + echo waves -->
+  <circle cx="48" cy="59" r="6.5" fill="url(#seGold)"/>
+  <path d="M62 46 A18 18 0 0 1 62 72" stroke="#0F5C5C" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+  <path d="M74 37 A30 30 0 0 1 74 81" stroke="url(#seGold)" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+  <path d="M85 29 A40 40 0 0 1 85 89" stroke="#0F5C5C" stroke-width="4.5" stroke-linecap="round" opacity="0.65" fill="none"/>
+</svg>
