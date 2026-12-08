@@ -1,7 +1,47 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import '../../app/constants/app_constants.dart';
 import '../../app/theme/app_colors.dart';
+
+/// Resolves either a network image URL (`http://`/`https://`) or a bundled
+/// local asset (`assets/...`, supporting `.svg` and raster formats), falling
+/// back to [fallback] if unset or on load failure.
+Widget _buildArtworkMedia({
+  required String? reference,
+  required Widget fallback,
+}) {
+  final ref = reference?.trim();
+  if (ref == null || ref.isEmpty) {
+    return fallback;
+  }
+
+  if (ref.startsWith('https://') || ref.startsWith('http://')) {
+    return CachedNetworkImage(
+      imageUrl: ref,
+      fit: BoxFit.cover,
+      placeholder: (context, url) => fallback,
+      errorWidget: (context, url, error) => fallback,
+    );
+  }
+
+  if (ref.startsWith('assets/')) {
+    if (ref.toLowerCase().endsWith('.svg')) {
+      return SvgPicture.asset(
+        ref,
+        fit: BoxFit.cover,
+        placeholderBuilder: (_) => fallback,
+      );
+    }
+    return Image.asset(
+      ref,
+      fit: BoxFit.cover,
+      errorBuilder: (context, error, stackTrace) => fallback,
+    );
+  }
+
+  return fallback;
+}
 
 /// Displays permitted/licensed character artwork when an HTTPS URL is configured,
 /// or a bespoke, copyright-safe cinematic portrait emblem & monogram fallback.
@@ -24,11 +64,6 @@ class CharacterAvatarArt extends StatelessWidget {
   final double size;
   final double borderRadius;
   final Color? accentColor;
-
-  bool get _hasNetworkUrl =>
-      imageReference != null &&
-      (imageReference!.startsWith('https://') ||
-          imageReference!.startsWith('http://'));
 
   @override
   Widget build(BuildContext context) {
@@ -59,28 +94,14 @@ class CharacterAvatarArt extends StatelessWidget {
           ),
         ),
         clipBehavior: Clip.antiAlias,
-        child: _hasNetworkUrl
-            ? CachedNetworkImage(
-                imageUrl: imageReference!,
-                fit: BoxFit.cover,
-                placeholder: (context, url) =>
-                    _IllustratedPortraitFallback(
-                      name: characterName,
-                      collectionId: collectionId,
-                      size: size,
-                    ),
-                errorWidget: (context, url, error) =>
-                    _IllustratedPortraitFallback(
-                      name: characterName,
-                      collectionId: collectionId,
-                      size: size,
-                    ),
-              )
-            : _IllustratedPortraitFallback(
-                name: characterName,
-                collectionId: collectionId,
-                size: size,
-              ),
+        child: _buildArtworkMedia(
+          reference: imageReference,
+          fallback: _IllustratedPortraitFallback(
+            name: characterName,
+            collectionId: collectionId,
+            size: size,
+          ),
+        ),
       ),
     );
   }
@@ -255,15 +276,19 @@ class MoviePosterArt extends StatelessWidget {
   final double height;
   final double borderRadius;
 
-  bool get _hasNetworkUrl =>
-      posterReference != null &&
-      (posterReference!.startsWith('https://') ||
-          posterReference!.startsWith('http://'));
-
   @override
   Widget build(BuildContext context) {
     final gradient = AppColors.collectionGradients[collectionId] ??
         const [AppColors.deepTeal, AppColors.deepCharcoal];
+
+    final fallback = _EditorialPosterFallback(
+      title: title,
+      collectionId: collectionId,
+      releaseYear: releaseYear,
+    );
+
+    final isLocalAsset =
+        posterReference != null && posterReference!.trim().startsWith('assets/');
 
     return Semantics(
       label: '$title poster',
@@ -290,26 +315,60 @@ class MoviePosterArt extends StatelessWidget {
           ],
         ),
         clipBehavior: Clip.antiAlias,
-        child: _hasNetworkUrl
-            ? CachedNetworkImage(
-                imageUrl: posterReference!,
-                fit: BoxFit.cover,
-                placeholder: (context, url) => _EditorialPosterFallback(
-                  title: title,
-                  collectionId: collectionId,
-                  releaseYear: releaseYear,
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            _buildArtworkMedia(
+              reference: posterReference,
+              fallback: fallback,
+            ),
+            if (isLocalAsset)
+              DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: [
+                      Colors.transparent,
+                      Colors.black.withValues(alpha: 0.78),
+                    ],
+                    stops: const [0.45, 1.0],
+                  ),
                 ),
-                errorWidget: (context, url, error) => _EditorialPosterFallback(
-                  title: title,
-                  collectionId: collectionId,
-                  releaseYear: releaseYear,
+                child: Padding(
+                  padding: const EdgeInsets.all(12),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.end,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: AppColors.softWhite,
+                          fontSize: 13.5,
+                          fontWeight: FontWeight.w800,
+                          height: 1.15,
+                        ),
+                      ),
+                      if (releaseYear != null) ...[
+                        const SizedBox(height: 3),
+                        Text(
+                          '$releaseYear',
+                          style: TextStyle(
+                            color: AppColors.darkGold.withValues(alpha: 0.92),
+                            fontSize: 10.5,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ],
+                    ],
+                  ),
                 ),
-              )
-            : _EditorialPosterFallback(
-                title: title,
-                collectionId: collectionId,
-                releaseYear: releaseYear,
               ),
+          ],
+        ),
       ),
     );
   }

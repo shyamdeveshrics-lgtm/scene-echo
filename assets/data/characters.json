@@ -4,7 +4,7 @@
     "name": "Po",
     "movieId": "mov_kung_fu_panda",
     "description": "An enthusiastic panda who discovers that true strength comes from embracing who you are.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0001",
@@ -16,7 +16,7 @@
     "name": "Master Shifu",
     "movieId": "mov_kung_fu_panda",
     "description": "A disciplined kung fu master who learns patience and trust through teaching Po.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0003"
@@ -27,7 +27,7 @@
     "name": "Master Oogway",
     "movieId": "mov_kung_fu_panda",
     "description": "A wise tortoise sage whose calm perspective turns fear into inner peace.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0004",
@@ -39,7 +39,7 @@
     "name": "Tigress",
     "movieId": "mov_kung_fu_panda_2",
     "description": "A fierce, loyal warrior whose quiet strength protects those she cares about.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0006"
@@ -50,7 +50,7 @@
     "name": "Li Shan",
     "movieId": "mov_kung_fu_panda_3",
     "description": "Po's devoted father who teaches the joy of community and belonging.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0007",
@@ -62,7 +62,7 @@
     "name": "Zhen",
     "movieId": "mov_kung_fu_panda_4",
     "description": "A clever fox learning that past mistakes do not define future character.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0009"
@@ -73,7 +73,7 @@
     "name": "Baymax",
     "movieId": "mov_big_hero_6",
     "description": "A gentle healthcare companion robot dedicated to healing both body and heart.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0010",
@@ -85,7 +85,7 @@
     "name": "Hiro Hamada",
     "movieId": "mov_big_hero_6",
     "description": "A young robotics prodigy who channels grief into helping others.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0012"
@@ -96,7 +96,7 @@
     "name": "Tadashi Hamada",
     "movieId": "mov_big_hero_6",
     "description": "An inspiring older brother whose kindness lives on through his invention.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0013",
@@ -108,7 +108,7 @@
     "name": "Simba",
     "movieId": "mov_the_lion_king",
     "description": "A young lion who learns to face his past and step into his responsibility.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0015"
@@ -119,7 +119,7 @@
     "name": "Mufasa",
     "movieId": "mov_the_lion_king",
     "description": "A noble king who teaches respect for the circle of life and true leadership.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0016",
@@ -131,7 +131,7 @@
     "name": "Rafiki",
     "movieId": "mov_the_lion_king",
     "description": "A wise mandrill guide who reminds Simba that the past can teach, not trap.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0018"
@@ -142,7 +142,7 @@
     "name": "Marlin",
     "movieId": "mov_finding_nemo",
     "description": "An overprotective clownfish who crosses the ocean out of love for his son.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0019",
@@ -154,7 +154,7 @@
     "name": "Dory",
     "movieId": "mov_finding_nemo",
     "description": "An optimistic regal blue tang whose spirit keeps hope alive in dark waters.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0021"
@@ -165,7 +165,7 @@
     "name": "Nemo",
     "movieId": "mov_finding_nemo",
     "description": "A brave young fish who proves small fins can overcome big challenges.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0022",
@@ -177,7 +177,7 @@
     "name": "Hank",
     "movieId": "mov_finding_dory",
     "description": "A guarded octopus who discovers the value of friendship and trust.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0024"
@@ -188,7 +188,7 @@
     "name": "Joy",
     "movieId": "mov_inside_out",
     "description": "An energetic emotion who learns that sadness has an essential place in healing.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0025",
@@ -200,7 +200,7 @@
     "name": "Sadness",
     "movieId": "mov_inside_out",
     "description": "A quiet, empathetic emotion who brings connection when someone needs comfort.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0027"
@@ -211,7 +211,7 @@
     "name": "Anxiety",
     "movieId": "mov_inside_out_2",
     "description": "An overthinking emotion learning to let go so the present moment can breathe.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0028",
@@ -223,7 +223,7 @@
     "name": "Remy",
     "movieId": "mov_ratatouille",
     "description": "A gifted rat who proves greatness can come from anywhere when you dare to create.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0030"
@@ -234,7 +234,7 @@
     "name": "Chef Gusteau",
     "movieId": "mov_ratatouille",
     "description": "A warm culinary visionary whose spirit champions fearless curiosity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0031",
@@ -246,7 +246,7 @@
     "name": "Carl Fredricksen",
     "movieId": "mov_up",
     "description": "A grieving widower who discovers that new adventures still await.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0033"
@@ -257,7 +257,7 @@
     "name": "Russell",
     "movieId": "mov_up",
     "description": "An eager young Wilderness Explorer whose kindness melts guarded hearts.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0034",
@@ -269,7 +269,7 @@
     "name": "Woody",
     "movieId": "mov_toy_story",
     "description": "A devoted cowboy doll who learns to share leadership with humility.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0036"
@@ -280,7 +280,7 @@
     "name": "Buzz Lightyear",
     "movieId": "mov_toy_story",
     "description": "A bold space ranger who discovers purpose beyond pride.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0037",
@@ -292,7 +292,7 @@
     "name": "Jessie",
     "movieId": "mov_toy_story_2",
     "description": "A spirited cowgirl who finds courage to trust again.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0039"
@@ -303,7 +303,7 @@
     "name": "Andy Davis",
     "movieId": "mov_toy_story_3",
     "description": "A growing young adult who honors childhood memories while stepping forward.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0040",
@@ -315,7 +315,7 @@
     "name": "Bo Peep",
     "movieId": "mov_toy_story_4",
     "description": "An independent shepherdess who embraces change with resourcefulness.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0042"
@@ -326,7 +326,7 @@
     "name": "Miguel Rivera",
     "movieId": "mov_coco",
     "description": "A passionate young guitarist balancing family roots with personal dreams.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0043",
@@ -338,7 +338,7 @@
     "name": "Hector",
     "movieId": "mov_coco",
     "description": "A heartfelt musician whose deepest wish is simply to be remembered with love.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0045"
@@ -349,7 +349,7 @@
     "name": "Joe Gardner",
     "movieId": "mov_soul",
     "description": "A jazz pianist who realizes life's spark lives in everyday moments.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0046",
@@ -361,7 +361,7 @@
     "name": "22",
     "movieId": "mov_soul",
     "description": "A skeptical soul who discovers wonder in small sensory joys on Earth.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0048"
@@ -372,7 +372,7 @@
     "name": "Judy Hopps",
     "movieId": "mov_zootopia",
     "description": "A determined rabbit officer who refuses to let bias limit her dream.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0049",
@@ -384,7 +384,7 @@
     "name": "Nick Wilde",
     "movieId": "mov_zootopia",
     "description": "A sharp fox who sheds cynicism when someone believes in him.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0051"
@@ -395,7 +395,7 @@
     "name": "Hiccup",
     "movieId": "mov_how_to_train_your_dragon",
     "description": "A thoughtful Viking inventor who chooses understanding over fear.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0052",
@@ -407,7 +407,7 @@
     "name": "Toothless",
     "movieId": "mov_how_to_train_your_dragon",
     "description": "A loyal Night Fury whose trust bridges two divided worlds.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0054"
@@ -418,7 +418,7 @@
     "name": "Stoick the Vast",
     "movieId": "mov_how_to_train_your_dragon_2",
     "description": "A protective chieftain who learns to honor his son's gentler strength.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0055",
@@ -430,7 +430,7 @@
     "name": "Astrid",
     "movieId": "mov_how_to_train_your_dragon_the_hidden_world",
     "description": "A fearless warrior who stands beside Hiccup with wisdom and courage.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0057"
@@ -441,7 +441,7 @@
     "name": "WALL-E",
     "movieId": "mov_wall_e",
     "description": "A small waste-collecting robot whose curiosity and tenderness reawaken humanity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0058",
@@ -453,7 +453,7 @@
     "name": "EVE",
     "movieId": "mov_wall_e",
     "description": "A sleek probe who discovers that care matters as much as her directive.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0060"
@@ -464,7 +464,7 @@
     "name": "Lightning McQueen",
     "movieId": "mov_cars",
     "description": "A flashy racecar who learns that friendship outlasts trophies.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0061",
@@ -476,7 +476,7 @@
     "name": "Doc Hudson",
     "movieId": "mov_cars",
     "description": "A quiet mentor whose past teaches respect for the road.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0063"
@@ -487,7 +487,7 @@
     "name": "Mater",
     "movieId": "mov_cars_2",
     "description": "A warm-hearted tow truck whose honesty makes him a true friend.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0064",
@@ -499,7 +499,7 @@
     "name": "Cruz Ramirez",
     "movieId": "mov_cars_3",
     "description": "A gifted trainer who finally steps onto the starting line with confidence.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0066"
@@ -510,7 +510,7 @@
     "name": "Sulley",
     "movieId": "mov_monsters_inc",
     "description": "A gentle giant who discovers laughter is far stronger than fear.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0067",
@@ -522,7 +522,7 @@
     "name": "Mike Wazowski",
     "movieId": "mov_monsters_inc",
     "description": "A witty, loyal best friend who never gives up on his team.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0069"
@@ -533,7 +533,7 @@
     "name": "Dean Hardscrabble",
     "movieId": "mov_monsters_university",
     "description": "A strict leader who respects authentic effort and character.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0070",
@@ -545,7 +545,7 @@
     "name": "Elsa",
     "movieId": "mov_frozen",
     "description": "A queen who learns that love, not fear, unlocks her true strength.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0072"
@@ -556,7 +556,7 @@
     "name": "Anna",
     "movieId": "mov_frozen",
     "description": "A fearless, warm-hearted sister whose loyalty never wavers.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0073",
@@ -568,7 +568,7 @@
     "name": "Olaf",
     "movieId": "mov_frozen",
     "description": "An innocent snowman who reminds everyone why warm hugs matter.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0075"
@@ -579,7 +579,7 @@
     "name": "Kristoff",
     "movieId": "mov_frozen_2",
     "description": "A steady companion who supports without needing the spotlight.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0076",
@@ -591,7 +591,7 @@
     "name": "Mirabel Madrigal",
     "movieId": "mov_encanto",
     "description": "An ordinary sister whose empathy heals her entire family.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0078"
@@ -602,7 +602,7 @@
     "name": "Luisa Madrigal",
     "movieId": "mov_encanto",
     "description": "A strong protector who learns it is okay to set down heavy burdens.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0079",
@@ -614,7 +614,7 @@
     "name": "Bob Parr",
     "movieId": "mov_the_incredibles",
     "description": "A father who learns his greatest heroism is showing up for his family.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0081"
@@ -625,7 +625,7 @@
     "name": "Helen Parr",
     "movieId": "mov_the_incredibles",
     "description": "A resourceful leader holding her family together with grace.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0082",
@@ -637,7 +637,7 @@
     "name": "Violet Parr",
     "movieId": "mov_incredibles_2",
     "description": "A shy teen growing into confident self-assurance.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0084"
@@ -648,7 +648,7 @@
     "name": "Moana",
     "movieId": "mov_moana",
     "description": "A brave wayfinder who answers the ocean's call to restore her people's future.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0085",
@@ -660,7 +660,7 @@
     "name": "Maui",
     "movieId": "mov_moana",
     "description": "A legendary demigod who learns true worth does not depend on magic hooks.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0087"
@@ -671,7 +671,7 @@
     "name": "Merida",
     "movieId": "mov_brave",
     "description": "A spirited archer who learns to mend pride with compassion.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0088",
@@ -683,7 +683,7 @@
     "name": "Luca Paguro",
     "movieId": "mov_luca",
     "description": "A curious sea monster boy who overcomes fear to explore the world.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0090"
@@ -694,7 +694,7 @@
     "name": "Alberto Scorfano",
     "movieId": "mov_luca",
     "description": "A bold friend who teaches Luca to silence inner doubt.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0091",
@@ -706,7 +706,7 @@
     "name": "Mei Lee",
     "movieId": "mov_turning_red",
     "description": "An energetic teen who learns to honor both her roots and her own voice.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0093"
@@ -717,7 +717,7 @@
     "name": "Ember Lumen",
     "movieId": "mov_elemental",
     "description": "A fiery artisan discovering her own passion beyond family expectations.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0094",
@@ -729,7 +729,7 @@
     "name": "Wade Ripple",
     "movieId": "mov_elemental",
     "description": "An empathetic water inspector who isn't afraid to feel deeply.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0096"
@@ -740,7 +740,7 @@
     "name": "Ian Lightfoot",
     "movieId": "mov_onward",
     "description": "A shy younger brother who realizes his older brother was his guide all along.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0097",
@@ -752,7 +752,7 @@
     "name": "Ralph",
     "movieId": "mov_wreck_it_ralph",
     "description": "A misunderstood arcade giant who proves character is chosen, not programmed.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0099"
@@ -763,7 +763,7 @@
     "name": "Vanellope von Schweetz",
     "movieId": "mov_wreck_it_ralph",
     "description": "A glitchy racer who turns her flaw into her greatest strength.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0100",
@@ -775,7 +775,7 @@
     "name": "Shank",
     "movieId": "mov_ralph_breaks_the_internet",
     "description": "A grounded racer who reminds friends that healthy bonds allow growth.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0102"
@@ -786,7 +786,7 @@
     "name": "Arlo",
     "movieId": "mov_the_good_dinosaur",
     "description": "A timid dinosaur who discovers courage by walking through fear.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0103",
@@ -798,7 +798,7 @@
     "name": "Flik",
     "movieId": "mov_a_bug_s_life",
     "description": "An inventive ant whose unconventional ideas unite the colony.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0105"
@@ -809,7 +809,7 @@
     "name": "Gru",
     "movieId": "mov_despicable_me",
     "description": "A former villain whose guarded heart is transformed by fatherhood.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0106",
@@ -821,7 +821,7 @@
     "name": "Lucy Wilde",
     "movieId": "mov_despicable_me_2",
     "description": "An energetic agent who brings warmth and teamwork into Gru's life.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0108"
@@ -832,7 +832,7 @@
     "name": "Agnes Gru",
     "movieId": "mov_despicable_me_3",
     "description": "A cheerful child whose pure heart sees good in everyone.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0109",
@@ -844,7 +844,7 @@
     "name": "Margo Gru",
     "movieId": "mov_despicable_me_4",
     "description": "A thoughtful big sister stepping up when change arrives.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0111"
@@ -855,7 +855,7 @@
     "name": "Kevin",
     "movieId": "mov_minions",
     "description": "A resourceful Minion who steps forward to lead his friends.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0112",
@@ -867,7 +867,7 @@
     "name": "Eep Crood",
     "movieId": "mov_the_croods",
     "description": "A curious explorer urging her family out of the cave toward the sun.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0114"
@@ -878,7 +878,7 @@
     "name": "Grug Crood",
     "movieId": "mov_the_croods_a_new_age",
     "description": "A protective father who learns that embracing change keeps family strong.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0115",
@@ -890,7 +890,7 @@
     "name": "Megamind",
     "movieId": "mov_megamind",
     "description": "A brilliant outcast who realizes he can choose to become a hero.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0117"
@@ -901,7 +901,7 @@
     "name": "Jack Frost",
     "movieId": "mov_rise_of_the_guardians",
     "description": "A playful spirit who discovers his true center is bringing joy to others.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0118",
@@ -913,7 +913,7 @@
     "name": "Alex",
     "movieId": "mov_madagascar",
     "description": "A charismatic lion who learns loyalty outweighs applause.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0120"
@@ -924,7 +924,7 @@
     "name": "Marty",
     "movieId": "mov_madagascar_escape_2_africa",
     "description": "A spirited zebra searching for what makes him uniquely himself.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0121",
@@ -936,7 +936,7 @@
     "name": "Skipper",
     "movieId": "mov_madagascar_3_europe_s_most_wanted",
     "description": "A decisive penguin leader who improvises under any pressure.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0123"
@@ -947,7 +947,7 @@
     "name": "Mr. Wolf",
     "movieId": "mov_the_bad_guys",
     "description": "A suave trickster who discovers how good it feels to be genuinely trusted.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0124",
@@ -959,7 +959,7 @@
     "name": "Kitty Softpaws",
     "movieId": "mov_puss_in_boots",
     "description": "A nimble feline who values loyalty and mutual respect.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0126"
@@ -970,7 +970,7 @@
     "name": "Puss in Boots",
     "movieId": "mov_puss_in_boots_the_last_wish",
     "description": "A legendary hero who learns that one well-lived life is enough.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0127",
@@ -982,7 +982,7 @@
     "name": "Perrito",
     "movieId": "mov_puss_in_boots_the_last_wish",
     "description": "An endlessly kind therapy dog who heals cynicism with simple presence.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0129"
@@ -993,7 +993,7 @@
     "name": "Shrek",
     "movieId": "mov_shrek",
     "description": "A guarded ogre who learns not to judge himself or others by appearances.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0130",
@@ -1005,7 +1005,7 @@
     "name": "Donkey",
     "movieId": "mov_shrek",
     "description": "An optimistic companion who refuses to let friends isolate themselves.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0132"
@@ -1016,7 +1016,7 @@
     "name": "Princess Fiona",
     "movieId": "mov_shrek_2",
     "description": "A fierce princess who chooses authenticity over fairy-tale illusions.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0133",
@@ -1028,7 +1028,7 @@
     "name": "Arthur Pendragon",
     "movieId": "mov_shrek_the_third",
     "description": "A hesitant teen who learns leadership starts with self-respect.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0135"
@@ -1039,7 +1039,7 @@
     "name": "Gingy",
     "movieId": "mov_shrek_forever_after",
     "description": "A spirited cookie who reminds friends never to give up.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0136",
@@ -1051,7 +1051,7 @@
     "name": "Roz",
     "movieId": "mov_the_wild_robot",
     "description": "A stranded robot who learns that kindness can rewrite any programming.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0138"
@@ -1062,7 +1062,7 @@
     "name": "Brightbill",
     "movieId": "mov_the_wild_robot",
     "description": "A small gosling who proves different wings can still soar.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0139",
@@ -1074,7 +1074,7 @@
     "name": "Miles Morales",
     "movieId": "mov_spider_man_into_the_spider_verse",
     "description": "A creative teen who learns anyone can wear the mask when they take a leap of faith.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0141"
@@ -1085,7 +1085,7 @@
     "name": "Peter B. Parker",
     "movieId": "mov_spider_man_into_the_spider_verse",
     "description": "A weary mentor who rediscovers hope by guiding Miles.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0142",
@@ -1097,7 +1097,7 @@
     "name": "Gwen Stacy",
     "movieId": "mov_spider_man_across_the_spider_verse",
     "description": "A resilient hero finding her voice and standing up for her friends.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0144"
@@ -1108,7 +1108,7 @@
     "name": "Emmet Brickowski",
     "movieId": "mov_the_lego_movie",
     "description": "An ordinary builder who proves everyone carries something extraordinary.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0145",
@@ -1120,7 +1120,7 @@
     "name": "Moses",
     "movieId": "mov_the_prince_of_egypt",
     "description": "A reluctant leader who finds courage to stand for justice.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0147"
@@ -1131,7 +1131,7 @@
     "name": "Spirit",
     "movieId": "mov_spirit_stallion_of_the_cimarron",
     "description": "An untamed mustang whose dignity cannot be broken by captivity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0148",
@@ -1143,7 +1143,7 @@
     "name": "The Iron Giant",
     "movieId": "mov_the_iron_giant",
     "description": "A towering machine who chooses compassion over destruction.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0150"
@@ -1154,7 +1154,7 @@
     "name": "Hogarth Hughes",
     "movieId": "mov_the_iron_giant",
     "description": "A thoughtful boy who teaches a giant what it means to have a soul.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0151",
@@ -1166,7 +1166,7 @@
     "name": "Max",
     "movieId": "mov_the_secret_life_of_pets",
     "description": "A devoted terrier who learns to share home and kindness.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0153"
@@ -1177,7 +1177,7 @@
     "name": "Buster Moon",
     "movieId": "mov_sing",
     "description": "An optimistic theater owner who refuses to let his dream fade.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0154",
@@ -1189,7 +1189,7 @@
     "name": "Johnny",
     "movieId": "mov_sing",
     "description": "A gentle gorilla pursuing music with quiet determination.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0156"
@@ -1200,7 +1200,7 @@
     "name": "Katie Mitchell",
     "movieId": "mov_the_mitchells_vs_the_machines",
     "description": "An eccentric young filmmaker whose quirks save the day.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0157",
@@ -1212,7 +1212,7 @@
     "name": "Coraline Jones",
     "movieId": "mov_coraline",
     "description": "An observant girl who learns courage is acting even when afraid.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0159"
@@ -1223,7 +1223,7 @@
     "name": "Kubo",
     "movieId": "mov_kubo_and_the_two_strings",
     "description": "A young storyteller whose memories of love give him strength.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0160",
@@ -1235,7 +1235,7 @@
     "name": "Jack Skellington",
     "movieId": "mov_the_nightmare_before_christmas",
     "description": "A curious dreamer who learns to value his own true gift.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0162"
@@ -1246,7 +1246,7 @@
     "name": "Totoro",
     "movieId": "mov_my_neighbor_totoro",
     "description": "A gentle forest spirit who brings calm comfort during uncertain times.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0163",
@@ -1258,7 +1258,7 @@
     "name": "Mei Kusakabe",
     "movieId": "mov_my_neighbor_totoro",
     "description": "A fearless young child whose wonder sees magic everywhere.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0165"
@@ -1269,7 +1269,7 @@
     "name": "Chihiro Ogino",
     "movieId": "mov_spirited_away",
     "description": "A young girl whose courage and kindness carry her through an unfamiliar world.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0166",
@@ -1281,7 +1281,7 @@
     "name": "Haku",
     "movieId": "mov_spirited_away",
     "description": "A river spirit who reminds Chihiro never to forget who she truly is.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0168"
@@ -1292,7 +1292,7 @@
     "name": "Sophie Hatter",
     "movieId": "mov_howl_s_moving_castle",
     "description": "A quiet hatmaker who discovers fearless grace under a curse.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0169",
@@ -1304,7 +1304,7 @@
     "name": "Howl",
     "movieId": "mov_howl_s_moving_castle",
     "description": "A gifted wizard who learns to stand up for what he loves.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0171"
@@ -1315,7 +1315,7 @@
     "name": "Ashitaka",
     "movieId": "mov_princess_mononoke",
     "description": "A compassionate prince seeking harmony without hatred.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0172",
@@ -1327,7 +1327,7 @@
     "name": "San",
     "movieId": "mov_princess_mononoke",
     "description": "A fierce protector of the forest defending life with all her heart.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0174"
@@ -1338,7 +1338,7 @@
     "name": "Kiki",
     "movieId": "mov_kiki_s_delivery_service",
     "description": "A young witch navigating self-doubt to rediscover her joy in flying.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0175",
@@ -1350,7 +1350,7 @@
     "name": "Ponyo",
     "movieId": "mov_ponyo",
     "description": "An exuberant goldfish who embraces curiosity and pure affection.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0177"
@@ -1361,7 +1361,7 @@
     "name": "Mahito Maki",
     "movieId": "mov_the_boy_and_the_heron",
     "description": "A reflective boy learning to rebuild life after loss.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0178",
@@ -1373,7 +1373,7 @@
     "name": "Princess Kaguya",
     "movieId": "mov_the_tale_of_the_princess_kaguya",
     "description": "A radiant spirit who treasures simple human joy over gilded cages.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0180"
@@ -1384,7 +1384,7 @@
     "name": "Jiro Horikoshi",
     "movieId": "mov_the_wind_rises",
     "description": "A devoted dreamer who keeps sketching even when winds turn harsh.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0181",
@@ -1396,7 +1396,7 @@
     "name": "Makoto Konno",
     "movieId": "mov_the_girl_who_leapt_through_time",
     "description": "A spirited student who learns that every moment matters once.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0183"
@@ -1407,7 +1407,7 @@
     "name": "Mario",
     "movieId": "mov_the_super_mario_bros_movie",
     "description": "A persistent plumber who never quits when his brother needs him.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_animated_movies.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0184",
@@ -1419,7 +1419,7 @@
     "name": "Nedumaaran Rajangam",
     "movieId": "mov_soorarai_pottru",
     "description": "A relentless dreamer determined to make flying accessible to ordinary people.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0186",
@@ -1431,7 +1431,7 @@
     "name": "Bommi",
     "movieId": "mov_soorarai_pottru",
     "description": "A self-made entrepreneur whose partnership is built on equality and grit.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0188",
@@ -1443,7 +1443,7 @@
     "name": "Advocate Chandru",
     "movieId": "mov_jai_bhim",
     "description": "A principled lawyer who stands unwaveringly for the voiceless.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0190",
@@ -1455,7 +1455,7 @@
     "name": "Sengeni",
     "movieId": "mov_jai_bhim",
     "description": "A courageous mother whose dignity refuses to bow to injustice.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0192",
@@ -1467,7 +1467,7 @@
     "name": "Nallasivam",
     "movieId": "mov_anbe_sivam",
     "description": "A scarred idealist who sees love and service as the truest form of divinity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0194",
@@ -1479,7 +1479,7 @@
     "name": "Anbarasu",
     "movieId": "mov_anbe_sivam",
     "description": "A cynical traveler whose worldview softens through Nallasivam's grace.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0196",
@@ -1491,7 +1491,7 @@
     "name": "Krishnan",
     "movieId": "mov_vaaranam_aayiram",
     "description": "A devoted father whose warmth becomes his son's lifelong compass.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0198",
@@ -1503,7 +1503,7 @@
     "name": "Surya Krishnan",
     "movieId": "mov_vaaranam_aayiram",
     "description": "A son who rises from heartbreak through discipline and love.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0200",
@@ -1515,7 +1515,7 @@
     "name": "Panchavan Parivendan",
     "movieId": "mov_nanban",
     "description": "A brilliant free thinker who inspires friends to learn for joy, not fear.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0202",
@@ -1527,7 +1527,7 @@
     "name": "Ramachandran",
     "movieId": "mov_96",
     "description": "A gentle photographer who carries memories with quiet respect.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0204",
@@ -1539,7 +1539,7 @@
     "name": "Janaki Devi",
     "movieId": "mov_96",
     "description": "A graceful soul who honors the past while living with dignity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0206",
@@ -1551,7 +1551,7 @@
     "name": "Meiyazhagan",
     "movieId": "mov_meiyazhagan",
     "description": "A pure-hearted relative whose unconditional warmth heals unspoken wounds.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0208",
@@ -1563,7 +1563,7 @@
     "name": "Thiru",
     "movieId": "mov_thiruchitrambalam",
     "description": "An ordinary delivery rider who discovers love was standing right beside him.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0210",
@@ -1575,7 +1575,7 @@
     "name": "Shobana",
     "movieId": "mov_thiruchitrambalam",
     "description": "A loyal best friend whose steady presence keeps everyone anchored.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0212",
@@ -1587,7 +1587,7 @@
     "name": "Mohan",
     "movieId": "mov_good_night",
     "description": "An earnest young man learning that insecurity fades when love listens.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0214",
@@ -1599,7 +1599,7 @@
     "name": "Karthik",
     "movieId": "mov_mozhi",
     "description": "A patient musician who learns that love speaks beyond words.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0216",
@@ -1611,7 +1611,7 @@
     "name": "Archana",
     "movieId": "mov_mozhi",
     "description": "An independent woman who refuses pity and chooses respect.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0218",
@@ -1623,7 +1623,7 @@
     "name": "Raghuram",
     "movieId": "mov_abhiyum_naanum",
     "description": "A loving father learning to trust his daughter's wings.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0220",
@@ -1635,7 +1635,7 @@
     "name": "Mayandi",
     "movieId": "mov_kadaisi_vivasayi",
     "description": "An elderly farmer whose quiet devotion to the soil embodies timeless wisdom.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0222",
@@ -1647,7 +1647,7 @@
     "name": "Krishna",
     "movieId": "mov_deiva_thirumagal",
     "description": "A gentle father whose boundless love transcends every limitation.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0224",
@@ -1659,7 +1659,7 @@
     "name": "Anbukkarasu",
     "movieId": "mov_pasanga",
     "description": "A spirited boy learning friendship and forgiveness in rural school days.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0226",
@@ -1671,7 +1671,7 @@
     "name": "Dr. Tamizh Nadan",
     "movieId": "mov_pasanga_2",
     "description": "A compassionate mentor helping children shine in their own way.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0228",
@@ -1683,7 +1683,7 @@
     "name": "Amudhavan",
     "movieId": "mov_peranbu",
     "description": "A father whose quiet patience discovers beauty in every human life.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0230",
@@ -1695,7 +1695,7 @@
     "name": "Kalyani",
     "movieId": "mov_thanga_meenkal",
     "description": "A loving father who defends his daughter's self-worth against narrow measures.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0232",
@@ -1707,7 +1707,7 @@
     "name": "Prabhakar",
     "movieId": "mov_kattradhu_thamizh",
     "description": "A scholar deeply devoted to the beauty of Tamil literature.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0234",
@@ -1719,7 +1719,7 @@
     "name": "Senthil",
     "movieId": "mov_autograph",
     "description": "A filmmaker looking back with gratitude on everyone who shaped his journey.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0236",
@@ -1731,7 +1731,7 @@
     "name": "Karthikeyan",
     "movieId": "mov_rhythm",
     "description": "A quiet soul who finds gentle renewal through shared grief.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0238",
@@ -1743,7 +1743,7 @@
     "name": "Divya",
     "movieId": "mov_mouna_ragam",
     "description": "A young woman learning that patience can open new chapters of affection.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0240",
@@ -1755,7 +1755,7 @@
     "name": "Karthik Varadarajan",
     "movieId": "mov_alaipayuthey",
     "description": "A passionate young man learning that real love thrives in daily patience.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0242",
@@ -1767,7 +1767,7 @@
     "name": "Karthik Sivakumar",
     "movieId": "mov_vinnaithaandi_varuvaayaa",
     "description": "An aspiring filmmaker turning unspoken feelings into art.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0244",
@@ -1779,7 +1779,7 @@
     "name": "Gowtham",
     "movieId": "mov_sillunu_oru_kaadhal",
     "description": "A devoted husband whose integrity honors both past and present.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0246",
@@ -1791,7 +1791,7 @@
     "name": "Adi",
     "movieId": "mov_ok_kanmani",
     "description": "A spirited game designer discovering commitment deepens freedom.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0248",
@@ -1803,7 +1803,7 @@
     "name": "John",
     "movieId": "mov_raja_rani",
     "description": "A kind-hearted husband who learns that empathy heals old scars.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0250",
@@ -1815,7 +1815,7 @@
     "name": "Dr. Maaran",
     "movieId": "mov_mersal",
     "description": "A dedicated doctor serving communities with accessible care.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0252",
@@ -1827,7 +1827,7 @@
     "name": "Dr. Vaseegaran",
     "movieId": "mov_enthiran",
     "description": "A visionary scientist reminded that technology must serve humanity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0254",
@@ -1839,7 +1839,7 @@
     "name": "Sivaji Arumugam",
     "movieId": "mov_sivaji",
     "description": "An ambitious idealist striving to build schools and hospitals.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0256",
@@ -1851,7 +1851,7 @@
     "name": "Ramanujam",
     "movieId": "mov_anniyan",
     "description": "An idealistic lawyer yearning for an honest, disciplined society.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0258",
@@ -1863,7 +1863,7 @@
     "name": "Sanjay Ramaswamy",
     "movieId": "mov_ghajini",
     "description": "A man holding onto purpose even when memory fades.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0260",
@@ -1875,7 +1875,7 @@
     "name": "Jagadish Dhanapal",
     "movieId": "mov_thuppakki",
     "description": "A calm, strategic officer who stays composed under pressure.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0262",
@@ -1887,7 +1887,7 @@
     "name": "Kathiresan",
     "movieId": "mov_kaththi",
     "description": "A clever survivor awakened to stand beside struggling farmers.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0264",
@@ -1899,7 +1899,7 @@
     "name": "John Durairaj",
     "movieId": "mov_master",
     "description": "A flawed professor who finds purpose by protecting young lives.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0266",
@@ -1911,7 +1911,7 @@
     "name": "Vikram",
     "movieId": "mov_vikram",
     "description": "A seasoned commander driven by quiet resolve to protect his family.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0268",
@@ -1923,7 +1923,7 @@
     "name": "Dilli",
     "movieId": "mov_kaithi",
     "description": "A determined father fighting through the night just to meet his daughter.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0270",
@@ -1935,7 +1935,7 @@
     "name": "Sundeep",
     "movieId": "mov_maanagaram",
     "description": "An ordinary young newcomer finding humanity in a bustling city.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0272",
@@ -1947,7 +1947,7 @@
     "name": "Gandhi Mahaan",
     "movieId": "mov_mahaan",
     "description": "A man grappling with identity, rules, and personal freedom.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0274",
@@ -1959,7 +1959,7 @@
     "name": "Chakravarthi",
     "movieId": "mov_don",
     "description": "A restless student who discovers his father's quiet sacrifices.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0276",
@@ -1971,7 +1971,7 @@
     "name": "Dr. Varun",
     "movieId": "mov_doctor",
     "description": "A deadpan surgeon who solves crises with calm focus.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0278",
@@ -1983,7 +1983,7 @@
     "name": "Raghuvaran",
     "movieId": "mov_vip",
     "description": "An unemployed graduate who refuses to compromise his self-respect.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0280",
@@ -1995,7 +1995,7 @@
     "name": "Maara",
     "movieId": "mov_maara",
     "description": "A wandering artist who leaves beauty wherever he travels.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0282",
@@ -2007,7 +2007,7 @@
     "name": "Amudha",
     "movieId": "mov_kannathil_muthamittal",
     "description": "A young girl searching for truth and finding boundless adoptive love.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0284",
@@ -2019,7 +2019,7 @@
     "name": "Suyambulingam",
     "movieId": "mov_papanasam",
     "description": "A humble cable operator who protects his family with quiet wit.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0286",
@@ -2031,7 +2031,7 @@
     "name": "Pandi",
     "movieId": "mov_visaranai",
     "description": "An honest worker enduring hardship with unbreakable dignity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0288",
@@ -2043,7 +2043,7 @@
     "name": "Nelson Mandela",
     "movieId": "mov_mandela",
     "description": "A humble barber who discovers the power of a single honest vote.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0290",
@@ -2055,7 +2055,7 @@
     "name": "Veerayi",
     "movieId": "mov_maamannan",
     "description": "A principled representative standing firm for dignity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0292",
@@ -2067,7 +2067,7 @@
     "name": "Eshwar",
     "movieId": "mov_parking",
     "description": "A young homeowner learning how quickly ego escalates small disputes.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0294",
@@ -2079,7 +2079,7 @@
     "name": "Gethu",
     "movieId": "mov_lubber_pandhu",
     "description": "A seasoned street cricketer whose pride softens into respect.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0296",
@@ -2091,7 +2091,7 @@
     "name": "Major Mukund Varadarajan",
     "movieId": "mov_amaran",
     "description": "A courageous leader remembered for selflessness and devotion.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0298",
@@ -2103,7 +2103,7 @@
     "name": "Dharmadas",
     "movieId": "mov_tourist_family",
     "description": "A warm-hearted father whose kindness wins over an entire neighborhood.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0300",
@@ -2115,7 +2115,7 @@
     "name": "Gunasingam",
     "movieId": "mov_kadaikutty_singam",
     "description": "A proud farmer who cherishes family unity above all.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0302",
@@ -2127,7 +2127,7 @@
     "name": "Arumpon",
     "movieId": "mov_namma_veettu_pillai",
     "description": "A protective brother who holds extended family bonds together.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0304",
@@ -2139,7 +2139,7 @@
     "name": "Seenu",
     "movieId": "mov_thozha",
     "description": "A carefree caretaker who brings laughter back into a quiet mansion.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_tamil_cinema.svg",
     "language": "Bilingual",
     "relatedQuoteIds": [
       "quo_0306",
@@ -2151,7 +2151,7 @@
     "name": "Chris Gardner",
     "movieId": "mov_the_pursuit_of_happyness",
     "description": "A determined father who refuses to surrender his dream despite homelessness.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0308",
@@ -2163,7 +2163,7 @@
     "name": "Forrest Gump",
     "movieId": "mov_forrest_gump",
     "description": "A gentle soul whose sincerity carries him through extraordinary history.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0310"
@@ -2174,7 +2174,7 @@
     "name": "Rocky Balboa",
     "movieId": "mov_rocky",
     "description": "An underdog fighter who measures victory by going the distance.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0311",
@@ -2186,7 +2186,7 @@
     "name": "Andy Dufresne",
     "movieId": "mov_the_shawshank_redemption",
     "description": "A quiet banker who keeps hope alive behind prison walls.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0313"
@@ -2197,7 +2197,7 @@
     "name": "Ellis Boyd Redding",
     "movieId": "mov_the_shawshank_redemption",
     "description": "A reflective friend who learns to believe in freedom again.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0314",
@@ -2209,7 +2209,7 @@
     "name": "Joseph Cooper",
     "movieId": "mov_interstellar",
     "description": "An astronaut father driven across galaxies by love and curiosity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0316"
@@ -2220,7 +2220,7 @@
     "name": "Murphy Cooper",
     "movieId": "mov_interstellar",
     "description": "A brilliant scientist who solves the equation of hope.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0317",
@@ -2232,7 +2232,7 @@
     "name": "John Keating",
     "movieId": "mov_dead_poets_society",
     "description": "An inspiring teacher who urges students to think for themselves.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0319"
@@ -2243,7 +2243,7 @@
     "name": "Ben Whittaker",
     "movieId": "mov_the_intern",
     "description": "A gracious seventy-year-old intern proving purpose never retires.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0320",
@@ -2255,7 +2255,7 @@
     "name": "Sean Maguire",
     "movieId": "mov_good_will_hunting",
     "description": "A compassionate therapist who helps genius heal from past pain.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0322"
@@ -2266,7 +2266,7 @@
     "name": "Will Hunting",
     "movieId": "mov_good_will_hunting",
     "description": "A gifted young man learning to risk vulnerability and trust.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0323",
@@ -2278,7 +2278,7 @@
     "name": "John Coffey",
     "movieId": "mov_the_green_mile",
     "description": "A gentle giant whose empathy feels the weight of the world.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0325"
@@ -2289,7 +2289,7 @@
     "name": "Walter Mitty",
     "movieId": "mov_the_secret_life_of_walter_mitty",
     "description": "A quiet daydreamer who steps into the real world to live boldly.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0326",
@@ -2301,7 +2301,7 @@
     "name": "Mark Watney",
     "movieId": "mov_the_martian",
     "description": "A stranded botanist who survives Mars one solved problem at a time.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0328"
@@ -2312,7 +2312,7 @@
     "name": "Truman Burbank",
     "movieId": "mov_the_truman_show",
     "description": "A kind man who chooses authentic freedom over a comfortable illusion.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0329",
@@ -2324,7 +2324,7 @@
     "name": "Carter Chambers",
     "movieId": "mov_the_bucket_list",
     "description": "A wise mechanic who teaches a billionaire how to savor life.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0331"
@@ -2335,7 +2335,7 @@
     "name": "Eduardo Saverin",
     "movieId": "mov_the_social_network",
     "description": "A loyal co-founder reminding us that trust matters in success.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0332",
@@ -2347,7 +2347,7 @@
     "name": "Michael Oher",
     "movieId": "mov_the_blind_side",
     "description": "A quiet athlete who flourishes when given safety and belief.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0334"
@@ -2358,7 +2358,7 @@
     "name": "John Nash",
     "movieId": "mov_a_beautiful_mind",
     "description": "A brilliant mathematician who perseveres with love and courage.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0335",
@@ -2370,7 +2370,7 @@
     "name": "Homer Hickam",
     "movieId": "mov_october_sky",
     "description": "A coal-town teen who builds rockets to reach beyond expectations.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0337"
@@ -2381,7 +2381,7 @@
     "name": "Ken Carter",
     "movieId": "mov_coach_carter",
     "description": "A principled coach who demands excellence in life, not just basketball.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0338",
@@ -2393,7 +2393,7 @@
     "name": "Herman Boone",
     "movieId": "mov_remember_the_titans",
     "description": "A resolute coach uniting a divided team through mutual respect.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0340"
@@ -2404,7 +2404,7 @@
     "name": "King George VI",
     "movieId": "mov_the_king_s_speech",
     "description": "A hesitant monarch who finds his voice in a moment of crisis.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0341",
@@ -2416,7 +2416,7 @@
     "name": "Lionel Logue",
     "movieId": "mov_the_king_s_speech",
     "description": "An unconventional therapist who builds confidence through trust.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0343"
@@ -2427,7 +2427,7 @@
     "name": "Stephen Hawking",
     "movieId": "mov_the_theory_of_everything",
     "description": "A physicist whose wonder at the cosmos never dimmed.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0344",
@@ -2439,7 +2439,7 @@
     "name": "Pi Patel",
     "movieId": "mov_life_of_pi",
     "description": "A young survivor who finds meaning and grace across a vast ocean.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0346"
@@ -2450,7 +2450,7 @@
     "name": "Chuck Noland",
     "movieId": "mov_cast_away",
     "description": "A survivor who learns tomorrow always brings new tides.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0347",
@@ -2462,7 +2462,7 @@
     "name": "Viktor Navorski",
     "movieId": "mov_the_terminal",
     "description": "A patient traveler whose warmth turns an airport into a community.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0349"
@@ -2473,7 +2473,7 @@
     "name": "P.T. Barnum",
     "movieId": "mov_the_greatest_showman",
     "description": "A dreamer reminded that true wealth is the people who love you.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0350",
@@ -2485,7 +2485,7 @@
     "name": "Alan Turing",
     "movieId": "mov_the_imitation_game",
     "description": "A visionary mathematician whose quiet work changed history.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0352"
@@ -2496,7 +2496,7 @@
     "name": "Billy Beane",
     "movieId": "mov_moneyball",
     "description": "A bold manager who trusts evidence over outdated tradition.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0353",
@@ -2508,7 +2508,7 @@
     "name": "Manoj Kumar Sharma",
     "movieId": "mov_12th_fail",
     "description": "A relentless student who restarts from zero with unwavering honesty.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "Hindi",
     "relatedQuoteIds": [
       "quo_0355"
@@ -2519,7 +2519,7 @@
     "name": "Andrew Neiman",
     "movieId": "mov_whiplash",
     "description": "An intense drummer testing the cost of relentless ambition.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0356",
@@ -2531,7 +2531,7 @@
     "name": "Dick McDonald",
     "movieId": "mov_the_founder",
     "description": "An innovator focused on craft and genuine quality.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0358"
@@ -2542,7 +2542,7 @@
     "name": "Andy Sachs",
     "movieId": "mov_the_devil_wears_prada",
     "description": "A young journalist learning to succeed without losing herself.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0359",
@@ -2554,7 +2554,7 @@
     "name": "Jerry Maguire",
     "movieId": "mov_jerry_maguire",
     "description": "A sports agent rediscovering that people matter more than contracts.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0361"
@@ -2565,7 +2565,7 @@
     "name": "Carl Allen",
     "movieId": "mov_yes_man",
     "description": "A guarded man whose life blooms when he welcomes new experiences.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0362",
@@ -2577,7 +2577,7 @@
     "name": "Michael Newman",
     "movieId": "mov_click",
     "description": "A busy father who learns never to fast-forward through life's small joys.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0364"
@@ -2588,7 +2588,7 @@
     "name": "Edward Bloom",
     "movieId": "mov_big_fish",
     "description": "A joyful storyteller who sees magic in every chapter of life.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0365",
@@ -2600,7 +2600,7 @@
     "name": "Driss",
     "movieId": "mov_the_intouchables",
     "description": "A spirited caretaker who brings vitality and honesty without pity.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "French",
     "relatedQuoteIds": [
       "quo_0367"
@@ -2611,7 +2611,7 @@
     "name": "Philippe",
     "movieId": "mov_the_intouchables",
     "description": "A thoughtful aristocrat who rediscovers laughter through true friendship.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "French",
     "relatedQuoteIds": [
       "quo_0368",
@@ -2623,7 +2623,7 @@
     "name": "Auggie Pullman",
     "movieId": "mov_wonder",
     "description": "A brave boy whose kindness teaches an entire school empathy.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0370"
@@ -2634,7 +2634,7 @@
     "name": "Mr. Miyagi",
     "movieId": "mov_the_karate_kid",
     "description": "A wise sensei teaching that martial arts begin with inner balance.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0371",
@@ -2646,7 +2646,7 @@
     "name": "Daniel LaRusso",
     "movieId": "mov_the_karate_kid",
     "description": "A determined student learning patience through daily practice.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0373"
@@ -2657,7 +2657,7 @@
     "name": "Erin Gruwell",
     "movieId": "mov_freedom_writers",
     "description": "A dedicated teacher who helps students believe their stories matter.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0374",
@@ -2669,7 +2669,7 @@
     "name": "Katherine Johnson",
     "movieId": "mov_hidden_figures",
     "description": "A trailblazing mathematician whose precision guided humanity to orbit.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0376"
@@ -2680,7 +2680,7 @@
     "name": "William Kamkwamba",
     "movieId": "mov_the_boy_who_harnessed_the_wind",
     "description": "A resourceful teenager who builds a windmill from scrap to save his village.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0377",
@@ -2692,7 +2692,7 @@
     "name": "Zak",
     "movieId": "mov_the_peanut_butter_falcon",
     "description": "A spirited dreamer proving labels never define a person's heart.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0379"
@@ -2703,7 +2703,7 @@
     "name": "Owen",
     "movieId": "mov_the_way_way_back",
     "description": "A quiet teen who finds his voice through a kind mentor.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0380",
@@ -2715,7 +2715,7 @@
     "name": "Tim Lake",
     "movieId": "mov_about_time",
     "description": "A thoughtful young man who learns to live every ordinary day fully.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0382"
@@ -2726,7 +2726,7 @@
     "name": "Adaline Bowman",
     "movieId": "mov_the_age_of_adaline",
     "description": "A timeless soul learning that living fully requires letting love in.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0383",
@@ -2738,7 +2738,7 @@
     "name": "Benjamin Button",
     "movieId": "mov_the_curious_case_of_benjamin_button",
     "description": "A gentle observer who learns it is never too late to become who you might be.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0385"
@@ -2749,7 +2749,7 @@
     "name": "Charlie Kelmeckis",
     "movieId": "mov_the_perks_of_being_a_wallflower",
     "description": "A sensitive writer discovering friendship and self-acceptance.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0386",
@@ -2761,7 +2761,7 @@
     "name": "Olive Hoover",
     "movieId": "mov_little_miss_sunshine",
     "description": "A joyful young girl who shines simply by being herself.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0388"
@@ -2772,7 +2772,7 @@
     "name": "The Narrator",
     "movieId": "mov_the_secret",
     "description": "A reflective voice exploring optimism and intentional living.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0389",
@@ -2784,7 +2784,7 @@
     "name": "Bethany Hamilton",
     "movieId": "mov_soul_surfer",
     "description": "A resilient surfer who returns to the waves with unbreakable spirit.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0391"
@@ -2795,7 +2795,7 @@
     "name": "Eddie Edwards",
     "movieId": "mov_eddie_the_eagle",
     "description": "An Olympic dreamer who shows that heartfelt effort is its own triumph.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0392",
@@ -2807,7 +2807,7 @@
     "name": "Katsumoto",
     "movieId": "mov_the_last_samurai",
     "description": "A noble samurai honoring tradition, discipline, and quiet reflection.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0394"
@@ -2818,7 +2818,7 @@
     "name": "Wladyslaw Szpilman",
     "movieId": "mov_the_pianist",
     "description": "A gifted musician whose love of art sustains hope through darkness.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0395",
@@ -2830,7 +2830,7 @@
     "name": "Evan Treborn",
     "movieId": "mov_the_butterfly_effect",
     "description": "A young man discovering how deeply small choices ripple outward.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_hollywood.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0397"
@@ -2841,7 +2841,7 @@
     "name": "Doraemon",
     "movieId": "mov_doraemon",
     "description": "A kind robotic cat from the future who teaches that gadgets can't replace effort.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0398",
@@ -2853,7 +2853,7 @@
     "name": "Nobita Nobi",
     "movieId": "mov_doraemon",
     "description": "A clumsy yet big-hearted boy learning responsibility step by step.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0400"
@@ -2864,7 +2864,7 @@
     "name": "Shinnosuke Nohara",
     "movieId": "mov_shinchan",
     "description": "A mischievous five-year-old whose honesty cuts straight to the heart.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0401",
@@ -2876,7 +2876,7 @@
     "name": "Tom Cat",
     "movieId": "mov_tom_and_jerry",
     "description": "A persistent cat who never stops trying no matter how wild the chase.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0403"
@@ -2887,7 +2887,7 @@
     "name": "Jerry Mouse",
     "movieId": "mov_tom_and_jerry",
     "description": "A quick-thinking mouse proving wit outsmarts brute force.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0404",
@@ -2899,7 +2899,7 @@
     "name": "SpongeBob SquarePants",
     "movieId": "mov_spongebob_squarepants",
     "description": "An endlessly cheerful sea sponge who brings enthusiasm to simple work.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0406"
@@ -2910,7 +2910,7 @@
     "name": "Patrick Star",
     "movieId": "mov_spongebob_squarepants",
     "description": "A loyal best friend whose simple heart values friendship first.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0407",
@@ -2922,7 +2922,7 @@
     "name": "Oggy",
     "movieId": "mov_oggy_and_the_cockroaches",
     "description": "A gentle blue cat who keeps his spirit resilient through daily chaos.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0409"
@@ -2933,7 +2933,7 @@
     "name": "Ben Tennyson",
     "movieId": "mov_ben_10",
     "description": "A resourceful kid who learns true heroism is character, not the watch.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0410",
@@ -2945,7 +2945,7 @@
     "name": "Grandpa Max",
     "movieId": "mov_ben_10",
     "description": "A wise mentor guiding his grandchildren with calm experience.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0412"
@@ -2956,7 +2956,7 @@
     "name": "Ash Ketchum",
     "movieId": "mov_pok_mon",
     "description": "A determined trainer who treats every setback as a step toward mastery.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0413",
@@ -2968,7 +2968,7 @@
     "name": "Pikachu",
     "movieId": "mov_pok_mon",
     "description": "A loyal electric partner whose bond with Ash sparks courage.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0415"
@@ -2979,7 +2979,7 @@
     "name": "Uncle Iroh",
     "movieId": "mov_avatar_the_last_airbender",
     "description": "A gentle tea-loving mentor whose wisdom turns pain into grace.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0416",
@@ -2991,7 +2991,7 @@
     "name": "Aang",
     "movieId": "mov_avatar_the_last_airbender",
     "description": "A playful young Avatar who seeks peace without losing his compassion.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0418"
@@ -3002,7 +3002,7 @@
     "name": "Zuko",
     "movieId": "mov_avatar_the_last_airbender",
     "description": "A conflicted prince whose redemption proves anyone can choose a better path.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0419",
@@ -3014,7 +3014,7 @@
     "name": "Korra",
     "movieId": "mov_the_legend_of_korra",
     "description": "A fearless Avatar who discovers true strength includes humility and healing.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0421"
@@ -3025,7 +3025,7 @@
     "name": "Finn the Human",
     "movieId": "mov_adventure_time",
     "description": "A brave adventurer learning that growing up means caring deeply.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0422",
@@ -3037,7 +3037,7 @@
     "name": "Jake the Dog",
     "movieId": "mov_adventure_time",
     "description": "A laid-back brother whose wisdom reminds you not to rush.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0424"
@@ -3048,7 +3048,7 @@
     "name": "Phineas Flynn",
     "movieId": "mov_phineas_and_ferb",
     "description": "An inventive optimist who turns every ordinary day into possibility.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0425",
@@ -3060,7 +3060,7 @@
     "name": "Dipper Pines",
     "movieId": "mov_gravity_falls",
     "description": "A curious mystery-solver learning courage alongside his twin.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0427"
@@ -3071,7 +3071,7 @@
     "name": "Mabel Pines",
     "movieId": "mov_gravity_falls",
     "description": "A bright, creative sister whose kindness keeps everyone together.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0428",
@@ -3083,7 +3083,7 @@
     "name": "Gumball Watterson",
     "movieId": "mov_the_amazing_world_of_gumball",
     "description": "An imaginative kid who bounces back from every wild misadventure.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0430"
@@ -3094,7 +3094,7 @@
     "name": "Mordecai",
     "movieId": "mov_regular_show",
     "description": "A laid-back friend learning accountability in everyday life.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0431",
@@ -3106,7 +3106,7 @@
     "name": "Grizz",
     "movieId": "mov_we_bare_bears",
     "description": "An enthusiastic older bear brother who brings everyone together.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0433"
@@ -3117,7 +3117,7 @@
     "name": "Ice Bear",
     "movieId": "mov_we_bare_bears",
     "description": "A calm, capable bear of few words and deep loyalty.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0434",
@@ -3129,7 +3129,7 @@
     "name": "Blossom",
     "movieId": "mov_the_powerpuff_girls",
     "description": "A thoughtful leader balancing intelligence with compassion.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0436"
@@ -3140,7 +3140,7 @@
     "name": "Dexter",
     "movieId": "mov_dexter_s_laboratory",
     "description": "A boy genius discovering that curiosity thrives with patience.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0437",
@@ -3152,7 +3152,7 @@
     "name": "Courage",
     "movieId": "mov_courage_the_cowardly_dog",
     "description": "A fearful little dog who faces every monster out of pure love for his family.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0439"
@@ -3163,7 +3163,7 @@
     "name": "Scooby-Doo",
     "movieId": "mov_scooby_doo",
     "description": "A lovable dog who proves even scared friends can solve big mysteries together.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0440",
@@ -3175,7 +3175,7 @@
     "name": "Bugs Bunny",
     "movieId": "mov_looney_tunes",
     "description": "A calm, quick-witted rabbit who stays cool under any pressure.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0442"
@@ -3186,7 +3186,7 @@
     "name": "Fred Flintstone",
     "movieId": "mov_the_flintstones",
     "description": "A spirited family man whose loyalty always shines through.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0443",
@@ -3198,7 +3198,7 @@
     "name": "George Jetson",
     "movieId": "mov_the_jetsons",
     "description": "A busy dad learning that human warmth matters in any century.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0445"
@@ -3209,7 +3209,7 @@
     "name": "Popeye",
     "movieId": "mov_popeye",
     "description": "A humble sailor who stands up for the weak with honest grit.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0446",
@@ -3221,7 +3221,7 @@
     "name": "Mr. Bean",
     "movieId": "mov_mr_bean_the_animated_series",
     "description": "An eccentric problem-solver who finds inventive joy in quiet moments.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0448"
@@ -3232,7 +3232,7 @@
     "name": "Baloo",
     "movieId": "mov_the_jungle_book_animated_series",
     "description": "A relaxed bear mentor who teaches the simple necessities of life.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0449",
@@ -3244,7 +3244,7 @@
     "name": "Tintin",
     "movieId": "mov_the_adventures_of_tintin",
     "description": "A principled young reporter whose curiosity uncovers truth worldwide.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0451"
@@ -3255,7 +3255,7 @@
     "name": "Ord",
     "movieId": "mov_dragon_tales",
     "description": "A gentle blue dragon learning to face fears alongside friends.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0452",
@@ -3267,7 +3267,7 @@
     "name": "Johnny Bravo",
     "movieId": "mov_johnny_bravo",
     "description": "An endlessly confident character reminding us to laugh at ourselves.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0454"
@@ -3278,7 +3278,7 @@
     "name": "Edd",
     "movieId": "mov_ed_edd_n_eddy",
     "description": "A thoughtful, polite inventor trying to keep his friends grounded.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0455",
@@ -3290,7 +3290,7 @@
     "name": "Kim Possible",
     "movieId": "mov_kim_possible",
     "description": "A resourceful hero proving balance and preparation make anything possible.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0457"
@@ -3301,7 +3301,7 @@
     "name": "Luz Noceda",
     "movieId": "mov_the_owl_house",
     "description": "An imaginative teen who finds a home by embracing her true self.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0458",
@@ -3313,7 +3313,7 @@
     "name": "Hilda",
     "movieId": "mov_hilda",
     "description": "A fearless adventurer who approaches the unknown with curiosity and kindness.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0460"
@@ -3324,7 +3324,7 @@
     "name": "Bandit Heeler",
     "movieId": "mov_bluey",
     "description": "A playful, attentive dad who turns everyday games into life lessons.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0461",
@@ -3336,7 +3336,7 @@
     "name": "Bluey Heeler",
     "movieId": "mov_bluey",
     "description": "An imaginative pup learning empathy through joyful play.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0463"
@@ -3347,7 +3347,7 @@
     "name": "Samurai Jack",
     "movieId": "mov_samurai_jack",
     "description": "A disciplined warrior whose quiet resolve never wavers on a long road.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_cartoons.svg",
     "language": "English",
     "relatedQuoteIds": [
       "quo_0464",
@@ -3359,7 +3359,7 @@
     "name": "Naruto Uzumaki",
     "movieId": "mov_naruto",
     "description": "A spirited ninja who turns loneliness into unbreakable determination.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0466"
@@ -3370,7 +3370,7 @@
     "name": "Kakashi Hatake",
     "movieId": "mov_naruto",
     "description": "A calm mentor who values teamwork above individual glory.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0467",
@@ -3382,7 +3382,7 @@
     "name": "Itachi Uchiha",
     "movieId": "mov_naruto_shippuden",
     "description": "A tragic protector who carried silent burdens for peace.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0469"
@@ -3393,7 +3393,7 @@
     "name": "Jiraiya",
     "movieId": "mov_naruto_shippuden",
     "description": "A wise teacher who believed deeply in humanity's capacity for understanding.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0470",
@@ -3405,7 +3405,7 @@
     "name": "Monkey D. Luffy",
     "movieId": "mov_one_piece",
     "description": "A fearless captain whose loyalty and joy inspire his crew to chase impossible seas.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0472"
@@ -3416,7 +3416,7 @@
     "name": "Roronoa Zoro",
     "movieId": "mov_one_piece",
     "description": "A disciplined swordsman whose dedication to his promise never bends.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0473",
@@ -3428,7 +3428,7 @@
     "name": "Tanjiro Kamado",
     "movieId": "mov_demon_slayer",
     "description": "A gentle-hearted swordsman whose empathy remains intact even in fierce battles.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0475"
@@ -3439,7 +3439,7 @@
     "name": "Kyojuro Rengoku",
     "movieId": "mov_demon_slayer",
     "description": "A blazing pillar of courage who inspires others to set their hearts ablaze.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0476",
@@ -3451,7 +3451,7 @@
     "name": "Levi Ackerman",
     "movieId": "mov_attack_on_titan",
     "description": "A resolute captain who makes hard choices without regretting his duty.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0478"
@@ -3462,7 +3462,7 @@
     "name": "Armin Arlert",
     "movieId": "mov_attack_on_titan",
     "description": "A thoughtful strategist who sees beyond walls through curiosity and hope.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0479",
@@ -3474,7 +3474,7 @@
     "name": "L Lawliet",
     "movieId": "mov_death_note",
     "description": "A brilliant detective reminding us that unchecked power corrupts judgment.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0481"
@@ -3485,7 +3485,7 @@
     "name": "Yuji Itadori",
     "movieId": "mov_jujutsu_kaisen",
     "description": "A compassionate fighter determined to help people have a dignified life.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0482",
@@ -3497,7 +3497,7 @@
     "name": "Satoru Gojo",
     "movieId": "mov_jujutsu_kaisen",
     "description": "A confident mentor cultivating a stronger, kinder next generation.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0484"
@@ -3508,7 +3508,7 @@
     "name": "Izuku Midoriya",
     "movieId": "mov_my_hero_academia",
     "description": "A devoted hero-in-training who earns his strength through heart and study.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0485",
@@ -3520,7 +3520,7 @@
     "name": "All Might",
     "movieId": "mov_my_hero_academia",
     "description": "A symbol of peace whose smile reassures others in dark moments.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0487"
@@ -3531,7 +3531,7 @@
     "name": "Gon Freecss",
     "movieId": "mov_hunter_x_hunter",
     "description": "An earnest adventurer who discovers detours hold what we truly seek.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0488",
@@ -3543,7 +3543,7 @@
     "name": "Killua Zoldyck",
     "movieId": "mov_hunter_x_hunter",
     "description": "A loyal friend breaking free from fear to choose his own path.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0490"
@@ -3554,7 +3554,7 @@
     "name": "Shoyo Hinata",
     "movieId": "mov_haikyuu",
     "description": "A small spiker whose relentless leap proves height cannot measure heart.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0491",
@@ -3566,7 +3566,7 @@
     "name": "Tobio Kageyama",
     "movieId": "mov_haikyuu",
     "description": "A gifted setter learning that trust elevates the whole team.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0493"
@@ -3577,7 +3577,7 @@
     "name": "Edward Elric",
     "movieId": "mov_fullmetal_alchemist_brotherhood",
     "description": "A resilient alchemist learning that human connection outweighs any formula.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0494",
@@ -3589,7 +3589,7 @@
     "name": "Alphonse Elric",
     "movieId": "mov_fullmetal_alchemist_brotherhood",
     "description": "A gentle soul whose patience keeps hope steady.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0496"
@@ -3600,7 +3600,7 @@
     "name": "Saitama",
     "movieId": "mov_one_punch_man",
     "description": "An ordinary hero who built extraordinary strength through daily consistency.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0497",
@@ -3612,7 +3612,7 @@
     "name": "Mumen Rider",
     "movieId": "mov_one_punch_man",
     "description": "A humble cyclist who stands up for others regardless of odds.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0499"
@@ -3623,7 +3623,7 @@
     "name": "Thorfinn",
     "movieId": "mov_vinland_saga",
     "description": "A weary warrior who discovers true strength means having no enemies.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0500",
@@ -3635,7 +3635,7 @@
     "name": "Asta",
     "movieId": "mov_black_clover",
     "description": "A magicless boy whose sheer refusal to quit inspires everyone around him.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0502"
@@ -3646,7 +3646,7 @@
     "name": "Ichigo Kurosaki",
     "movieId": "mov_bleach",
     "description": "A protector who steps forward whenever those he loves are threatened.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0503",
@@ -3658,7 +3658,7 @@
     "name": "Goku",
     "movieId": "mov_dragon_ball_z",
     "description": "A joyful martial artist who treats every rival as a chance to grow.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0505"
@@ -3669,7 +3669,7 @@
     "name": "Vegeta",
     "movieId": "mov_dragon_ball_z",
     "description": "A proud warrior who learns love and discipline surpass raw pride.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0506",
@@ -3681,7 +3681,7 @@
     "name": "Whis",
     "movieId": "mov_dragon_ball_super",
     "description": "A serene mentor teaching calm awareness beyond frantic effort.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0508"
@@ -3692,7 +3692,7 @@
     "name": "Ken Kaneki",
     "movieId": "mov_tokyo_ghoul",
     "description": "A gentle reader navigating two worlds to protect those he loves.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0509",
@@ -3704,7 +3704,7 @@
     "name": "Mitsuha Miyamizu",
     "movieId": "mov_your_name",
     "description": "A spirited young woman reaching across time to protect what she loves.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0511"
@@ -3715,7 +3715,7 @@
     "name": "Taki Tachibana",
     "movieId": "mov_your_name",
     "description": "A determined student refusing to let an unspoken bond fade.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0512",
@@ -3727,7 +3727,7 @@
     "name": "Shoya Ishida",
     "movieId": "mov_a_silent_voice",
     "description": "A remorseful young man learning to lift his eyes and seek forgiveness.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0514"
@@ -3738,7 +3738,7 @@
     "name": "Shoko Nishimiya",
     "movieId": "mov_a_silent_voice",
     "description": "A gentle soul whose quiet strength teaches compassion.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0515",
@@ -3750,7 +3750,7 @@
     "name": "Hodaka Morishima",
     "movieId": "mov_weathering_with_you",
     "description": "A runaway youth finding light in human connection.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0517"
@@ -3761,7 +3761,7 @@
     "name": "Seita",
     "movieId": "mov_grave_of_the_fireflies",
     "description": "A devoted brother holding onto tenderness in the hardest of times.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0518",
@@ -3773,7 +3773,7 @@
     "name": "Sakura Yamauchi",
     "movieId": "mov_i_want_to_eat_your_pancreas",
     "description": "A radiant spirit who teaches how to live every day meaningfully.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0520"
@@ -3784,7 +3784,7 @@
     "name": "Takaki Tono",
     "movieId": "mov_5_centimeters_per_second",
     "description": "A reflective soul learning to let memory become gentle gratitude.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0521",
@@ -3796,7 +3796,7 @@
     "name": "Takao Akizuki",
     "movieId": "mov_the_garden_of_words",
     "description": "A young shoemaker finding patience and direction on rainy mornings.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0523"
@@ -3807,7 +3807,7 @@
     "name": "Violet Evergarden",
     "movieId": "mov_violet_evergarden",
     "description": "A former soldier learning the tender meaning of human words and love.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0524",
@@ -3819,7 +3819,7 @@
     "name": "Kousei Arima",
     "movieId": "mov_your_lie_in_april",
     "description": "A quiet pianist rediscovering color in music and life.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0526"
@@ -3830,7 +3830,7 @@
     "name": "Kaori Miyazono",
     "movieId": "mov_your_lie_in_april",
     "description": "A fearless violinist who inspires others to play from the heart.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0527",
@@ -3842,7 +3842,7 @@
     "name": "Satoru Fujinuma",
     "movieId": "mov_erased",
     "description": "A quiet artist given a second chance to protect a friend.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0529"
@@ -3853,7 +3853,7 @@
     "name": "Rintaro Okabe",
     "movieId": "mov_steins_gate",
     "description": "An eccentric scientist whose devotion to his friends anchors him across timelines.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0530",
@@ -3865,7 +3865,7 @@
     "name": "Shigeo Kageyama",
     "movieId": "mov_mob_psycho_100",
     "description": "A gentle psychic who values kindness and personal effort over power.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0532"
@@ -3876,7 +3876,7 @@
     "name": "Reigen Arataka",
     "movieId": "mov_mob_psycho_100",
     "description": "A sharp mentor who reminds Mob that ordinary people are special too.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0533",
@@ -3888,7 +3888,7 @@
     "name": "Senku Ishigami",
     "movieId": "mov_dr_stone",
     "description": "A brilliant scientist rebuilding civilization step by step with patience.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0535"
@@ -3899,7 +3899,7 @@
     "name": "Anya Forger",
     "movieId": "mov_spy_x_family",
     "description": "A cheerful young telepath whose simple wish is a loving family.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0536",
@@ -3911,7 +3911,7 @@
     "name": "Loid Forger",
     "movieId": "mov_spy_x_family",
     "description": "A composed agent learning that real warmth can't be faked.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0538"
@@ -3922,7 +3922,7 @@
     "name": "Tohru Honda",
     "movieId": "mov_fruits_basket",
     "description": "An endlessly gentle soul whose empathy melts generational wounds.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0539",
@@ -3934,7 +3934,7 @@
     "name": "Yoichi Isagi",
     "movieId": "mov_blue_lock",
     "description": "An observant striker who adapts his vision to evolve on the pitch.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0541"
@@ -3945,7 +3945,7 @@
     "name": "Tetsuya Kuroko",
     "movieId": "mov_kuroko_s_basketball",
     "description": "A quiet phantom sixth player proving teamwork multiplies talent.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0542",
@@ -3957,7 +3957,7 @@
     "name": "Hanamichi Sakuragi",
     "movieId": "mov_slam_dunk",
     "description": "A hot-headed beginner who falls in love with basketball through hard fundamentals.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0544"
@@ -3968,7 +3968,7 @@
     "name": "Ippo Makunouchi",
     "movieId": "mov_hajime_no_ippo",
     "description": "A polite, hardworking boxer discovering what it truly means to be strong.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0545",
@@ -3980,7 +3980,7 @@
     "name": "Lelouch Lamperouge",
     "movieId": "mov_code_geass",
     "description": "A brilliant tactician learning the weight of every choice.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0547"
@@ -3991,7 +3991,7 @@
     "name": "Koro-sensei",
     "movieId": "mov_assassination_classroom",
     "description": "An unforgettable teacher who nurtures every student's hidden gift.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0548",
@@ -4003,7 +4003,7 @@
     "name": "Mari Tamaki",
     "movieId": "mov_a_place_further_than_the_universe",
     "description": "A hesitant student taking one bold step toward Antarctica.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0550"
@@ -4014,7 +4014,7 @@
     "name": "Kyuta",
     "movieId": "mov_the_boy_and_the_beast",
     "description": "A young apprentice discovering inner calm alongside an unlikely teacher.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0551",
@@ -4026,7 +4026,7 @@
     "name": "Hana",
     "movieId": "mov_wolf_children",
     "description": "A resilient mother who raises her children with unwavering love and patience.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0553"
@@ -4037,7 +4037,7 @@
     "name": "Suzume Iwato",
     "movieId": "mov_suzume",
     "description": "A brave teenager learning to close doors of grief and step into tomorrow.",
-    "imageReference": null,
+    "imageReference": "assets/images/avatar_anime.svg",
     "language": "Japanese",
     "relatedQuoteIds": [
       "quo_0554",
